@@ -1,0 +1,1001 @@
+customer_id,account_no,name,date_of_birth,email,occupation,annual_income,branch_code,branch_name,city,region,account_opened_on,opening_mode,account_type,kyc_done,balance,status
+CUST00001,223005401501,Naveen Reddy,1987-08-18,user1@example.com,Self-employed,310000,BR006,Connaught Place,Delhi,North,2022-11-16,Offline,Current,Yes,34853.17,Active
+CUST00002,911856239313,Rahul Bhat,1961-10-09,user2@example.com,Student,1275000,BR006,Connaught Place,Delhi,North,2022-02-02,Online,Savings,Yes,10336.07,Active
+CUST00003,367469214295,Harini Gowda,1972-03-31,user3@example.com,Farmer,1665000,BR002,Jayanagar,Bengaluru,South,2026-05-16,Online,Current,Yes,34570.74,Dormant
+CUST00004,251282538206,Ananya Bhat,1987-01-16,user4@example.com,Farmer,1070000,BR002,Jayanagar,Bengaluru,South,2022-09-14,Online,Current,Yes,117057.87,Active
+CUST00005,214832269481,Imran Sharma,1969-10-15,user5@example.com,Farmer,325000,BR006,Connaught Place,Delhi,North,2016-06-23,Online,Current,Yes,42844.11,Active
+CUST00006,914655221101,Kavya Hegde,1981-09-10,user6@example.com,Self-employed,1870000,BR007,Salt Lake,Kolkata,East,2017-11-22,Offline,Savings,Yes,65837.48,Active
+CUST00007,700832336208,Aarav Das,1964-08-10,user7@example.com,Retired,2090000,BR005,Kothrud,Pune,West,2019-01-16,Offline,Salary,Yes,47148.3,Closed
+CUST00008,748913461122,Naveen Sharma,1981-10-16,user8@example.com,Student,1050000,BR006,Connaught Place,Delhi,North,2017-12-09,Offline,Savings,Yes,54003.81,Active
+CUST00009,136171878809,Manoj Hegde,1978-12-15,user9@example.com,Student,1300000,BR008,Anna Nagar,Chennai,South,2020-03-31,Online,Fixed Deposit,Yes,291640.75,Dormant
+CUST00010,198912225902,Naveen Gupta,1990-12-10,user10@example.com,Retired,2295000,BR003,Shivamogga Main,Shivamogga,South,2019-06-24,Offline,Salary,Yes,12604.08,Active
+CUST00011,354342113419,Naveen Nair,1995-11-04,user11@example.com,Salaried,1075000,BR007,Salt Lake,Kolkata,East,2017-01-21,Online,Savings,Yes,18149.5,Active
+CUST00012,763595448017,Bhavana Kulkarni,1956-09-19,,Salaried,165000,BR003,Shivamogga Main,Shivamogga,South,2018-02-01,Online,Salary,Yes,2872.32,Active
+CUST00013,714294294451,Pooja Gupta,1965-08-29,user13@example.com,Retired,1490000,BR002,Jayanagar,Bengaluru,South,2021-06-18,Online,Savings,Yes,21656.66,Active
+CUST00014,886833016361,Lakshmi Rao,1980-08-06,user14@example.com,Retired,1535000,BR006,Connaught Place,Delhi,North,2020-05-24,Offline,Current,Yes,10125.31,Closed
+CUST00015,871590378377,Kavya Khan,1990-05-16,user15@example.com,Farmer,1515000,BR001,MG Road,Bengaluru,South,2023-01-04,Online,Savings,Yes,16723.98,Active
+CUST00016,561902006518,Priya Bhat,1991-05-27,user16@example.com,Farmer,910000,BR008,Anna Nagar,Chennai,South,2019-02-02,Online,Salary,No,410956.91,Active
+CUST00017,590573056992,Pooja Naik,1988-10-15,user17@example.com,Student,2395000,BR005,Kothrud,Pune,West,2015-10-27,Offline,Savings,No,26738.68,Active
+CUST00018,407473554860,Kiran Kulkarni,1986-01-16,user18@example.com,Business,1515000,BR003,Shivamogga Main,Shivamogga,South,2026-02-16,Online,Fixed Deposit,Yes,24483.42,Active
+CUST00019,933251567391,Imran Hegde,1982-01-12,user19@example.com,Student,820000,BR005,Kothrud,Pune,West,2024-12-31,Offline,Savings,Yes,114396.37,Active
+CUST00020,275259659197,Ananya Gowda,1978-01-06,,Salaried,720000,BR007,Salt Lake,Kolkata,East,2023-02-24,Offline,Current,No,77189.58,Active
+CUST00021,566854953850,Kiran Sharma,1971-08-22,user21@example.com,Salaried,185000,BR003,Shivamogga Main,Shivamogga,South,2025-02-02,Online,Salary,Yes,81395.1,Active
+CUST00022,406404042870,Kiran Shetty,1986-07-31,user22@example.com,Student,560000,BR005,Kothrud,Pune,West,2020-11-02,Offline,Fixed Deposit,Yes,124564.66,Dormant
+CUST00023,336890980656,Arjun Kulkarni,1979-09-03,user23@example.com,Retired,690000,BR006,Connaught Place,Delhi,North,2016-06-15,Offline,Salary,No,16107.65,Active
+CUST00024,941629821539,Chetan Iyer,1971-03-10,user24@example.com,Self-employed,1960000,BR008,Anna Nagar,Chennai,South,2015-08-04,Offline,Savings,Yes,34128.27,Active
+CUST00025,213114812281,Lakshmi Gowda,1983-10-25,user25@example.com,Business,1225000,BR003,Shivamogga Main,Shivamogga,South,2022-02-10,Online,Savings,Yes,37694.85,Active
+CUST00026,517010168081,Bhavana Nair,1962-04-07,user26@example.com,Self-employed,1530000,BR005,Kothrud,Pune,West,2018-09-10,Offline,Salary,Yes,12940.41,Dormant
+CUST00027,491257417623,Sneha Gowda,1962-09-05,,Salaried,1760000,BR003,Shivamogga Main,Shivamogga,South,2018-06-17,Offline,Salary,Yes,68342.3,Active
+CUST00028,481597082643,Farhan Gupta,1994-11-17,user28@example.com,Salaried,1880000,BR001,MG Road,Bengaluru,South,2026-03-03,Online,Savings,No,9440.54,Active
+CUST00029,390355792387,Meera Bhat,1982-03-19,user29@example.com,Retired,1555000,BR004,Andheri,Mumbai,West,2022-08-18,Online,Salary,Yes,14898.44,Closed
+CUST00030,150711229823,Bhavana Khan,1961-04-27,user30@example.com,Farmer,1595000,BR008,Anna Nagar,Chennai,South,2020-07-23,Online,Savings,Yes,58002.41,Active
+CUST00031,605645347792,Deepa Naik,1994-06-07,user31@example.com,Salaried,840000,BR008,Anna Nagar,Chennai,South,2026-03-09,Online,Savings,No,33710.2,Active
+CUST00032,235447068293,Suresh Naik,1993-01-01,user32@example.com,Retired,615000,BR005,kothrud,Pune,West,2015-03-08,Online,Savings,Yes,26068.37,Active
+CUST00033,187525138707,Kiran Bhat,1960-10-09,user33@example.com,Retired,1145000,BR005,Kothrud,Pune,West,2017-08-31,Offline,Savings,Yes,36320.59,Active
+CUST00034,424493543665,Chetan Kulkarni,1975-07-02,user34@example.com,Farmer,1635000,BR008,Anna Nagar,Chennai,South,2026-08-25,Online,Salary,Yes,7081.48,Dormant
+CUST00035,790757033266,Pooja Naik,1991-08-05,user35@example.com,Self-employed,185000,BR005,Kothrud,Pune,West,2025-08-26,Online,Savings,Yes,45540.41,Active
+CUST00036,498837994177,Suresh Iyer,1962-08-25,user36@example.com,Self-employed,400000,BR001,MG Road,Bengaluru,South,2025-10-10,Online,Salary,Yes,14058.4,Active
+CUST00037,312933106111,Lakshmi Nair,1973-05-29,user37@example.com,Retired,950000,BR007,Salt Lake,Kolkata,East,2019-07-29,Offline,Current,Yes,31312.84,Active
+CUST00038,176040557040,Pooja Das,1963-08-17,user38@example.com,Self-employed,1920000,BR005,Kothrud,Pune,West,2025-11-10,Offline,Savings,Yes,35022.08,Dormant
+CUST00039,826046287257,Pooja Khan,1980-09-21,user39@example.com,Farmer,1945000,BR005,Kothrud,Pune,West,2017-09-25,Offline,Savings,No,104717.67,Active
+CUST00040,947087372942,Farhan Reddy,1961-02-27,user40@example.com,Salaried,1175000,BR005,Kothrud,Pune,West,2021-02-03,Online,Salary,Yes,20914.21,Active
+CUST00041,517045625552,Priya Nair,1973-04-02,user41@example.com,Salaried,2440000,BR001,MG Road,Bengaluru,South,2018-07-17,Offline,Salary,Yes,136743.98,Active
+CUST00042,599410093881,Divya Sharma,1994-07-29,user42@example.com,Farmer,2360000,BR003,Shivamogga Main,Shivamogga,South,2024-05-16,Offline,Fixed Deposit,Yes,11719.87,Active
+CUST00043,277660601409,Sneha Shetty,1975-05-20,user43@example.com,Salaried,965000,BR006,Connaught Place,Delhi,North,2021-05-20,Offline,Savings,Yes,12455.63,Dormant
+CUST00044,488136971784,Ganesh Patil,1990-06-21,user44@example.com,Farmer,340000,BR001,MG Road,Bengaluru,South,2022-07-24,Online,Current,Yes,30089.71,Active
+CUST00045,835339233454,Chetan Naik,1955-04-22,,Self-employed,1040000,BR006,Connaught Place,Delhi,North,2020-07-25,Online,Savings,Yes,51668.58,Dormant
+CUST00046,869945806981,Bhavana Bhat,1973-03-09,user46@example.com,Farmer,1690000,BR005,Kothrud,Pune,West,2018-08-01,Offline,Fixed Deposit,No,33905.23,Active
+CUST00047,851347210313,Sneha Das,1988-12-21,user47@example.com,Student,1470000,BR007,Salt Lake,Kolkata,East,2025-07-24,Online,Current,Yes,53060.16,Active
+CUST00048,180092702123,Rahul Shetty,1964-01-26,user48@example.com,Salaried,2420000,BR001,MG Road,Bengaluru,South,2026-05-03,Online,Savings,Yes,39856.45,Active
+CUST00049,798400899699,Manoj Nair,1980-04-18,user49@example.com,Retired,305000,BR007,Salt Lake,Kolkata,East,2025-03-31,Online,Savings,Yes,11046.98,Active
+CUST00050,684850587137,Arjun Sharma,1956-06-03,user50@example.com,Student,1265000,BR002,Jayanagar,Bengaluru,South,2025-08-03,Online,Savings,Yes,18538.33,Active
+CUST00051,369419548116,Priya Nair,1963-01-03,user51@example.com,Student,1840000,BR006,Connaught Place,Delhi,North,2017-08-29,Offline,Savings,Yes,69750.71,Closed
+CUST00052,607507949295,  KIRAN IYER ,1970-07-12,user52@example.com,Salaried,735000,BR004,Andheri,Mumbai,West,2025-05-01,Online,Savings,No,20726.97,Active
+CUST00053,397982492151,Ananya Bhat,1988-03-21,user53@example.com,Business,2205000,BR001,MG Road,Bengaluru,South,2020-06-27,Online,Savings,Yes,195869.57,Active
+CUST00054,858663022120,Rahul Kulkarni,1994-04-22,user54@example.com,Business,1720000,BR004,Andheri,Mumbai,West,2021-10-08,Online,Current,Yes,72433.4,Active
+CUST00055,342910249529,Ananya Das,1969-04-19,user55@example.com,Self-employed,485000,BR007,Salt Lake,Kolkata,East,2026-10-06,Online,Savings,Yes,1006840.15,Active
+CUST00056,459422681391,Pooja Nair,1966-06-09,user56@example.com,Farmer,1085000,BR007,Salt Lake,Kolkata,East,2020-06-12,Online,Current,No,76905.2,Active
+CUST00057,945433611429,Arjun Reddy,1964-05-15,user57@example.com,Student,2460000,BR004,Andheri,Mumbai,West,2025-10-02,Offline,Savings,No,11893.48,Active
+CUST00058,163462436409,Farhan Fernandes,1989-10-15,user58@example.com,Self-employed,1320000,BR004,Andheri,Mumbai,West,2022-03-19,Online,Savings,Yes,70282.16,Active
+CUST00059,984901132451,Farhan Das,1957-01-19,user59@example.com,Business,620000,BR006,Connaught Place,Delhi,North,2024-04-13,Online,Savings,Yes,22682.8,Active
+CUST00060,539441524732,Divya Naik,1989-03-29,user60@example.com,Self-employed,1515000,BR006,Connaught Place,Delhi,North,2020-10-09,Offline,Fixed Deposit,Yes,28532.59,Active
+CUST00061,169869415070,Pooja Sharma,1991-09-11,,Retired,1285000,BR001,MG Road,Bengaluru,South,2016-08-31,Offline,Salary,Yes,20553.8,Active
+CUST00062,726820024292,Priya Naik,1955-04-19,user62@example.com,Self-employed,1845000,BR008,Anna Nagar,Chennai,South,2015-05-09,Offline,Savings,Yes,5036.29,Active
+CUST00063,889742985454,Deepa Shetty,1961-09-05,user63@example.com,Student,1565000,BR002,Jayanagar,Bengaluru,South,2026-10-05,Online,Current,Yes,8475.69,Active
+CUST00064,333279765207,Harini Gowda,1973-03-07,user64@example.com,Farmer,1565000,BR001,MG Road,Bengaluru,South,2017-02-04,Offline,Current,Yes,77765.74,Active
+CUST00065,648275934229,  GANESH SHARMA ,1995-05-05,user65@example.com,Self-employed,2220000,BR002,Jayanagar,Bengaluru,South,2021-04-15,Online,Current,Yes,30060.92,Dormant
+CUST00066,808302588517,Deepa Iyer,1972-03-20,user66@example.com,Student,710000,BR007,Salt Lake,Kolkata,East,2022-06-10,Offline,Savings,No,87649.67,Active
+CUST00067,256589576361,Sneha Fernandes,1983-06-12,user67@example.com,Self-employed,1090000,BR006,Connaught Place,Delhi,North,2015-08-31,Online,Fixed Deposit,Yes,5632.93,Active
+CUST00068,251461507038,Divya Gowda,1961-12-01,user68@example.com,Student,1040000,BR002,Jayanagar,Bengaluru,South,2021-01-04,Online,Salary,Yes,59838.33,Active
+CUST00069,917103043320,Arjun Patil,1979-12-26,user69@example.com,Student,150000,BR007,Salt Lake,Kolkata,East,2025-01-24,Online,Savings,Yes,20266.16,Active
+CUST00070,690821577339,Arjun Iyer,1962-08-09,user70@example.com,Salaried,1040000,BR003,Shivamogga Main,Shivamogga,South,2023-07-16,Online,Savings,Yes,20632.36,Active
+CUST00071,921467220156,Suresh Naik,1959-10-19,user71@example.com,Student,2205000,BR004,Andheri,Mumbai,West,2025-04-08,Online,Savings,Yes,178175.16,Active
+CUST00072,570662212985,Sneha Nair,1982-01-22,user72@example.com,Student,1590000,BR005,Kothrud,Pune,West,2022-03-11,Offline,Savings,Yes,74427.92,Closed
+CUST00073,743806247029,Ganesh Fernandes,1996-10-22,user73@example.com,Self-employed,655000,BR006,Connaught Place,Delhi,North,2017-07-21,Offline,Current,Yes,31288.73,Active
+CUST00074,496852403351,Vikram Gowda,1961-03-30,user74@example.com,Student,1610000,BR007,Salt Lake,Kolkata,East,2026-03-14,Online,Savings,Yes,25721.83,Active
+CUST00075,254608246768,Vikram Gupta,1986-06-22,user75@example.com,Self-employed,1685000,BR001,MG Road,Bengaluru,South,2023-01-24,Offline,Savings,Yes,60301.18,Active
+CUST00076,643354278056,Imran Gupta,1959-06-04,user76@example.com,Self-employed,1625000,BR002,Jayanagar,Bengaluru,South,2015-03-28,Online,Savings,Yes,53353.28,Active
+CUST00077,929319141080,Aarav Naik,1973-08-29,user77@example.com,Retired,1355000,BR002,Jayanagar,Bengaluru,South,2021-08-17,Offline,Savings,Yes,27217.09,Active
+CUST00078,267974663989,Joseph Bhat,1968-06-20,user78@example.com,Self-employed,740000,BR006,Connaught Place,Delhi,North,2016-07-04,Online,Salary,Yes,38608.71,Active
+CUST00079,274493552068,  IMRAN GUPTA ,1990-10-14,user79@example.com,Retired,1215000,BR008,Anna Nagar,Chennai,South,2020-03-14,Offline,Savings,Yes,19036.63,Active
+CUST00080,850726264460,Farhan Khan,1990-11-12,user80@example.com,Self-employed,920000,BR002,Jayanagar,Bengaluru,South,2017-04-13,Offline,Savings,Yes,55714.19,Active
+CUST00081,754648192232,Rahul Shetty,1992-12-04,user81@example.com,Farmer,420000,BR006,Connaught Place,Delhi,North,2022-11-23,Online,Savings,Yes,21853.54,Active
+CUST00082,521179644432,Kavya Nair,1981-10-02,user82@example.com,Retired,545000,BR007,Salt Lake,Kolkata,East,2024-05-19,Online,Savings,Yes,35572.59,Active
+CUST00083,754474071330,Imran Bhat,1955-06-07,user83@example.com,Self-employed,2270000,BR001,MG Road,Bengaluru,South,2023-01-20,Online,Savings,Yes,32348.72,Active
+CUST00084,615379416985,Rahul Rao,1956-06-19,user84@example.com,Salaried,1585000,BR004,Andheri,Mumbai,West,2021-07-20,Online,Savings,Yes,87199.6,Active
+CUST00085,377150435753,  ANANYA BHAT ,1959-08-05,user85@example.com,Salaried,1240000,BR004,Andheri,Mumbai,West,2024-07-14,Offline,Current,Yes,71480.45,Dormant
+CUST00086,709761138617,Joseph Das,1982-08-22,user86@example.com,Farmer,1920000,BR007,Salt Lake,Kolkata,East,2018-09-21,Online,Savings,Yes,15794.21,Active
+CUST00087,847373620112,Naveen Shetty,1996-03-19,user87@example.com,Business,2065000,BR003,Shivamogga Main,Shivamogga,South,2024-03-25,Online,Savings,Yes,95845.46,Active
+CUST00088,227649528249,Chetan Khan,1975-04-11,user88@example.com,Student,1365000,BR007,Salt Lake,Kolkata,East,2023-06-01,Online,Salary,Yes,210987.62,Active
+CUST00089,926939990836,Joseph Bhat,1990-09-10,user89@example.com,Retired,450000,BR006,Connaught Place,Delhi,North,2016-06-02,Offline,Savings,Yes,45273.27,Active
+CUST00090,942959595464,Imran Sharma,1983-02-02,user90@example.com,Business,1880000,BR001,mg road,Bengaluru,South,2017-03-26,Offline,Savings,Yes,2424.17,Dormant
+CUST00091,476415064723,Ganesh Gowda,1958-09-12,user91@example.com,Self-employed,350000,BR006,Connaught Place,Delhi,North,2020-08-13,Offline,Fixed Deposit,Yes,34687.11,Active
+CUST00092,422601660137,Divya Bhat,1986-03-15,user92@example.com,Salaried,380000,BR001,MG Road,Bengaluru,South,2015-03-08,Offline,Savings,No,2463.86,Active
+CUST00093,273665994394,Chetan Fernandes,1958-01-25,user93@example.com,Student,1695000,BR003,Shivamogga Main,Shivamogga,South,2018-03-16,Offline,Savings,Yes,357012.87,Active
+CUST00094,101948728483,Arjun Shetty,1981-06-12,user94@example.com,Retired,1655000,BR003,Shivamogga Main,Shivamogga,South,2017-10-05,Offline,Savings,Yes,61736.23,Active
+CUST00095,894370590668,Vikram Rao,1978-03-23,user95@example.com,Student,405000,BR005,Kothrud,Pune,West,2019-08-11,Offline,Savings,Yes,10643.45,Active
+CUST00096,894035742189,Arjun Rao,1960-12-02,user96@example.com,Salaried,160000,BR006,Connaught Place,Delhi,North,2022-02-05,Online,Salary,Yes,42275.83,Active
+CUST00097,939668623711,Farhan Sharma,1977-09-22,user97@example.com,Business,830000,BR001,MG Road,Bengaluru,South,2023-12-05,Online,Salary,Yes,15091.03,Active
+CUST00098,654818085172,Rahul Gowda,1987-09-29,user98@example.com,Self-employed,2015000,BR005,Kothrud,Pune,West,2024-10-23,Offline,Savings,Yes,50458.98,Dormant
+CUST00099,219883823727,Aarav Nair,1977-04-08,user99@example.com,Farmer,1995000,BR001,MG Road,Bengaluru,South,2018-09-04,Offline,Savings,Yes,23912.02,Active
+CUST00100,790933616150,Vikram Gowda,1977-11-29,user100@example.com,Self-employed,415000,BR008,Anna Nagar,Chennai,South,2025-03-17,Online,Savings,Yes,14064.34,Active
+CUST00101,656795048359,  ANANYA RAO ,1976-02-29,user101@example.com,Self-employed,1190000,BR004,Andheri,Mumbai,West,2016-01-12,Offline,Fixed Deposit,Yes,19366.89,Closed
+CUST00102,317363871943,Joseph Kulkarni,1980-08-21,user102@example.com,Salaried,2365000,BR005,Kothrud,Pune,West,2016-09-30,Offline,Savings,No,33408.42,Active
+CUST00103,508678332797,Harini Kulkarni,1955-05-11,user103@example.com,Business,1995000,BR002,Jayanagar,Bengaluru,South,2025-03-30,Online,Savings,Yes,29696.39,Active
+CUST00104,279368618081,Kavya Rao,1989-01-16,user104@example.com,Salaried,480000,BR006,Connaught Place,Delhi,North,2015-01-12,Offline,Salary,Yes,54194.67,Active
+CUST00105,757132452561,Divya Gupta,1988-07-19,user105@example.com,Business,725000,BR006,Connaught Place,Delhi,North,2025-04-13,Online,Savings,Yes,3303.8,Active
+CUST00106,638263151675,Kiran Kulkarni,1967-03-14,user106@example.com,Farmer,1160000,BR006,Connaught Place,Delhi,North,2025-02-25,Online,Fixed Deposit,Yes,13175.22,Active
+CUST00107,220342736258,Farhan Bhat,1966-11-20,user107@example.com,Farmer,495000,BR005,Kothrud,Pune,West,2025-05-23,Offline,Savings,Yes,14287.89,Active
+CUST00108,499127439409,Kavya Fernandes,1966-09-02,user108@example.com,Salaried,2175000,BR001,MG Road,Bengaluru,South,2021-09-14,Offline,Savings,No,64454.76,Dormant
+CUST00109,988335239225,Ananya Iyer,1991-12-13,user109@example.com,Salaried,625000,BR003,Shivamogga Main,Shivamogga,South,2019-06-12,Offline,Current,No,125570.84,Active
+CUST00110,363313768191,Chetan Gowda,1956-11-30,user110@example.com,Student,560000,BR006,Connaught Place,Delhi,North,2017-09-30,Offline,Savings,No,2362.41,Active
+CUST00111,362241791770,Ganesh Khan,1956-07-21,user111@example.com,Student,470000,BR008,Anna Nagar,Chennai,South,2018-05-02,Offline,Current,Yes,24643.5,Active
+CUST00112,726541280440,Naveen Iyer,1990-01-27,user112@example.com,Salaried,935000,BR001,MG Road,Bengaluru,South,2023-07-31,Offline,Savings,Yes,43115.39,Active
+CUST00113,189966462838,Ganesh Sharma,1971-01-13,user113@example.com,Self-employed,260000,BR008,Anna Nagar,Chennai,South,2026-11-16,Offline,Fixed Deposit,No,1892.78,Active
+CUST00114,903526763113,Deepa Patil,1991-03-01,user114@example.com,Business,2260000,BR004,Andheri,Mumbai,West,2022-02-18,Offline,Savings,Yes,35621.33,Active
+CUST00115,995440510689,Meera Sharma,1965-06-08,user115@example.com,Business,2470000,BR002,Jayanagar,Bengaluru,South,2016-04-05,Offline,Savings,Yes,54672.41,Active
+CUST00116,687382313669,Bhavana Das,1986-08-09,user116@example.com,Self-employed,1365000,BR002,Jayanagar,Bengaluru,South,2023-05-19,Offline,Savings,Yes,49509.01,Active
+CUST00117,240728187316,Pooja Das,1971-12-22,user117@example.com,Retired,200000,BR004,Andheri,Mumbai,West,2018-12-07,Offline,Current,Yes,16318.3,Active
+CUST00118,822105942877,Sneha Iyer,1961-04-23,user118@example.com,Self-employed,1755000,BR002,Jayanagar,Bengaluru,South,2026-02-16,Online,Savings,Yes,65654.78,Active
+CUST00119,282750014896,Aarav Khan,1986-02-03,user119@example.com,Student,1380000,BR004,Andheri,Mumbai,West,2020-08-06,Online,Savings,Yes,99658.97,Active
+CUST00120,680958994499,Kiran Shetty,1962-04-18,user120@example.com,Student,530000,BR008,Anna Nagar,Chennai,South,2020-01-22,Offline,Salary,Yes,87432.8,Active
+CUST00121,769467002266,Arjun Kulkarni,1974-05-07,user121@example.com,Self-employed,1535000,BR008,Anna Nagar,Chennai,South,2015-09-11,Offline,Savings,No,148843.6,Active
+CUST00122,931244947195,Ganesh Hegde,1959-04-21,user122@example.com,Self-employed,1720000,BR005,Kothrud,Pune,West,2020-04-29,Online,Current,Yes,45017.92,Active
+CUST00123,859049274154,Aarav Reddy,1958-09-04,user123@example.com,Student,590000,BR003,Shivamogga Main,Shivamogga,South,2021-07-18,Online,Savings,Yes,25394.36,Active
+CUST00124,882547985119,Deepa Bhat,1974-09-22,user124@example.com,Farmer,2185000,BR001,MG Road,Bengaluru,South,2020-11-26,Offline,Savings,Yes,411397.87,Active
+CUST00125,539425475482,Rahul Iyer,1991-09-17,user125@example.com,Student,2430000,BR001,MG Road,Bengaluru,South,2023-09-07,Online,Fixed Deposit,Yes,46763.8,Dormant
+CUST00126,838713541566,  RAHUL NAIR ,1962-10-03,user126@example.com,Business,2225000,BR002,Jayanagar,Bengaluru,South,2025-01-26,Offline,Savings,Yes,135357.78,Active
+CUST00127,510813098126,Ganesh Kulkarni,1972-05-29,user127@example.com,Retired,1455000,BR002,jayanagar,Bengaluru,South,2016-12-13,Offline,Current,No,62599.14,Active
+CUST00128,596144210356,Chetan Nair,1980-03-29,user128@example.com,Retired,1675000,BR002,Jayanagar,Bengaluru,South,2017-05-15,Offline,Salary,No,34342.6,Dormant
+CUST00129,371102648727,Kiran Nair,1972-10-02,,Farmer,915000,BR007,Salt Lake,Kolkata,East,2015-11-14,Offline,Savings,Yes,17305.53,Active
+CUST00130,169684544463,Vikram Shetty,1968-06-24,user130@example.com,Business,2455000,BR004,Andheri,Mumbai,West,2018-01-05,Offline,Savings,Yes,310334.47,Active
+CUST00131,122926902939,Naveen Das,1990-07-03,,Business,2360000,BR001,MG Road,Bengaluru,South,2026-07-23,Online,Savings,Yes,16470.97,Active
+CUST00132,708117155426,Kavya Reddy,1991-12-10,user132@example.com,Student,1620000,BR005,Kothrud,Pune,West,2023-04-06,Online,Savings,No,41535.16,Active
+CUST00133,745233429651,Ganesh Gowda,1972-05-04,user133@example.com,Self-employed,1165000,BR005,Kothrud,Pune,West,2015-08-13,Online,Salary,Yes,42972.32,Active
+CUST00134,105240793782,Priya Rao,1984-01-15,user134@example.com,Farmer,1200000,BR008,Anna Nagar,Chennai,South,2017-12-19,Online,Salary,Yes,33190.77,Active
+CUST00135,877693993558,Harini Fernandes,1977-12-11,user135@example.com,Student,280000,BR002,Jayanagar,Bengaluru,South,2015-03-02,Offline,Fixed Deposit,Yes,24632.27,Active
+CUST00136,167135076022,Imran Khan,1963-06-14,user136@example.com,Self-employed,475000,BR005,Kothrud,Pune,West,2021-09-13,Online,Salary,No,109274.63,Active
+CUST00137,173997741524,Harini Khan,1972-06-01,user137@example.com,Self-employed,2125000,BR007,Salt Lake,Kolkata,East,2024-01-28,Offline,Current,No,18005.04,Active
+CUST00138,138248487718,Kavya Hegde,1968-03-06,user138@example.com,Farmer,1795000,BR003,Shivamogga Main,Shivamogga,South,2019-01-23,Online,Savings,Yes,12175.33,Active
+CUST00139,464469358785,Joseph Hegde,1971-09-03,user139@example.com,Salaried,1325000,BR007,Salt Lake,Kolkata,East,2022-06-07,Online,Savings,No,138333.03,Active
+CUST00140,662945045779,Priya Fernandes,1957-06-04,user140@example.com,Business,925000,BR005,Kothrud,Pune,West,2024-04-07,Offline,Savings,No,77535.95,Active
+CUST00141,405964900141,Arjun Naik,1969-01-21,user141@example.com,Salaried,450000,BR006,Connaught Place,Delhi,North,2018-12-19,Offline,Savings,Yes,62059.14,Active
+CUST00142,635449182375,Kiran Gupta,1955-03-18,user142@example.com,Self-employed,130000,BR008,Anna Nagar,Chennai,South,2023-08-07,Online,Savings,Yes,48500.33,Active
+CUST00143,693625626938,Vikram Das,1959-08-10,user143@example.com,Retired,1460000,BR005,Kothrud,Pune,West,2017-11-22,Offline,Current,Yes,3031.04,Active
+CUST00144,895137224815,Chetan Kulkarni,1988-08-24,user144@example.com,Self-employed,175000,BR008,Anna Nagar,Chennai,South,2023-01-21,Online,Fixed Deposit,No,43702.46,Active
+CUST00145,733812803930,Kavya Sharma,1989-08-06,user145@example.com,Student,1255000,BR007,salt lake,Kolkata,East,2020-09-26,Offline,Savings,No,23068.74,Active
+CUST00146,368318078969,Meera Nair,1968-07-04,user146@example.com,Retired,1960000,BR004,Andheri,Mumbai,West,2015-03-18,Offline,Savings,Yes,48121.99,Active
+CUST00147,623060957599,Bhavana Naik,1989-11-24,user147@example.com,Business,1880000,BR004,andheri,Mumbai,West,2019-06-25,Online,Savings,Yes,110195.38,Active
+CUST00148,550144771997,Aarav Rao,1992-06-19,user148@example.com,Self-employed,710000,BR002,Jayanagar,Bengaluru,South,2017-06-23,Offline,Savings,No,1384.13,Active
+CUST00149,203897019487,Ganesh Bhat,1991-06-24,user149@example.com,Salaried,140000,BR001,MG Road,Bengaluru,South,2017-03-28,Online,Savings,Yes,218331.5,Active
+CUST00150,821970820395,Deepa Kulkarni,1982-11-22,user150@example.com,Student,1885000,BR006,Connaught Place,Delhi,North,2024-10-25,Online,Salary,Yes,127685.18,Active
+CUST00151,488398407379,Bhavana Nair,1959-08-27,user151@example.com,Salaried,2325000,BR001,MG Road,Bengaluru,South,2018-07-29,Offline,Current,Yes,257791.42,Active
+CUST00152,552790822417,Chetan Naik,1994-10-25,user152@example.com,Retired,1970000,BR008,Anna Nagar,Chennai,South,2017-07-14,Offline,Savings,Yes,56406.52,Active
+CUST00153,158965931802,Naveen Shetty,1976-08-13,user153@example.com,Self-employed,520000,BR007,Salt Lake,Kolkata,East,2020-07-29,Offline,Current,Yes,36975.0,Active
+CUST00154,820151617123,Meera Patil,1969-05-20,user154@example.com,Student,1255000,BR002,Jayanagar,Bengaluru,South,2026-01-10,Online,Fixed Deposit,Yes,92636.56,Active
+CUST00155,812896561232,Meera Bhat,1977-04-23,user155@example.com,Retired,1750000,BR006,Connaught Place,Delhi,North,2017-08-30,Offline,Savings,Yes,18364.88,Active
+CUST00156,164847210990,Farhan Bhat,1992-01-08,user156@example.com,Self-employed,1275000,BR006,Connaught Place,Delhi,North,2023-02-24,Online,Savings,Yes,17592.91,Active
+CUST00157,900593162298,Suresh Hegde,1957-01-20,user157@example.com,Salaried,2300000,BR006,Connaught Place,Delhi,North,2017-05-20,Offline,Savings,Yes,25889.52,Active
+CUST00158,977630621959,Farhan Kulkarni,1957-01-31,user158@example.com,Business,1395000,BR002,Jayanagar,Bengaluru,South,2024-04-18,Offline,Salary,Yes,42658.8,Active
+CUST00159,219664972382,Rahul Naik,1987-10-08,user159@example.com,Retired,2460000,BR003,Shivamogga Main,Shivamogga,South,2018-11-23,Offline,Savings,Yes,56349.16,Active
+CUST00160,311521368324,Kiran Kulkarni,1991-02-06,user160@example.com,Self-employed,2005000,BR005,Kothrud,Pune,West,2025-02-26,Online,Savings,Yes,9271.27,Active
+CUST00161,689227460591,Harini Das,1977-08-08,user161@example.com,Self-employed,1185000,BR003,Shivamogga Main,Shivamogga,South,2018-12-27,Offline,Current,Yes,607091.79,Active
+CUST00162,252250635901,Pooja Hegde,1978-06-13,user162@example.com,Self-employed,760000,BR007,Salt Lake,Kolkata,East,2015-04-15,Online,Savings,Yes,67026.52,Active
+CUST00163,299380463457,Pooja Sharma,1959-08-07,user163@example.com,Self-employed,855000,BR006,Connaught Place,Delhi,North,2025-02-24,Online,Current,Yes,51395.38,Active
+CUST00164,608002483225,Kiran Fernandes,1979-10-08,user164@example.com,Self-employed,1920000,BR007,Salt Lake,Kolkata,East,2022-01-05,Online,Salary,Yes,64123.5,Dormant
+CUST00165,185569774204,Rahul Reddy,1975-02-18,user165@example.com,Retired,795000,BR004,Andheri,Mumbai,West,2021-08-06,Online,Current,Yes,7899.03,Active
+CUST00166,986666495028,Ganesh Rao,1986-11-01,user166@example.com,Farmer,1375000,BR006,Connaught Place,Delhi,North,2025-06-17,Offline,Savings,No,109711.1,Active
+CUST00167,209737811619,Arjun Kulkarni,1978-05-09,user167@example.com,Farmer,965000,BR004,Andheri,Mumbai,West,2019-02-15,Online,Savings,Yes,26754.25,Active
+CUST00168,813181846360,Sneha Naik,1985-01-02,user168@example.com,Student,2460000,BR001,mg road,Bengaluru,South,2017-07-28,Offline,Savings,Yes,64416.72,Dormant
+CUST00169,696997372373,Ganesh Hegde,1991-11-17,user169@example.com,Salaried,365000,BR001,MG Road,Bengaluru,South,2026-08-05,Offline,Savings,Yes,38778.76,Active
+CUST00170,116475613040,Arjun Reddy,1992-06-26,user170@example.com,Self-employed,1875000,BR004,Andheri,Mumbai,West,2024-07-07,Online,Savings,Yes,12107.59,Closed
+CUST00171,202946055043,Imran Sharma,1957-06-08,user171@example.com,Student,1225000,BR002,Jayanagar,Bengaluru,South,2016-08-23,Online,Savings,Yes,21678.74,Active
+CUST00172,928612436713,Bhavana Rao,1986-06-10,user172@example.com,Student,1095000,BR002,Jayanagar,Bengaluru,South,2016-01-08,Offline,Savings,Yes,21367.96,Active
+CUST00173,361343158181,Meera Patil,1988-06-30,user173@example.com,Self-employed,1775000,BR004,Andheri,Mumbai,West,2018-01-22,Offline,Salary,Yes,44639.5,Closed
+CUST00174,547390899554,Bhavana Sharma,1979-02-04,user174@example.com,Retired,480000,BR001,MG Road,Bengaluru,South,2023-11-03,Online,Savings,Yes,17215.25,Active
+CUST00175,630366790167,Ganesh Reddy,1985-02-05,user175@example.com,Farmer,1835000,BR002,Jayanagar,Bengaluru,South,2019-01-25,Offline,Salary,No,77240.18,Dormant
+CUST00176,280640463568,Imran Das,1959-06-28,user176@example.com,Business,1565000,BR003,Shivamogga Main,Shivamogga,South,2020-04-05,Online,Savings,Yes,65938.71,Active
+CUST00177,101627677155,Lakshmi Patil,1966-01-16,user177@example.com,Student,1300000,BR001,MG Road,Bengaluru,South,2022-01-09,Offline,Salary,Yes,23952.05,Active
+CUST00178,529433631560,Meera Shetty,1992-10-04,user178@example.com,Salaried,2290000,BR003,Shivamogga Main,Shivamogga,South,2016-11-02,Online,Salary,No,36780.06,Active
+CUST00179,962361016774,Rahul Fernandes,1979-09-29,user179@example.com,Retired,1995000,BR004,Andheri,Mumbai,West,2015-10-28,Online,Salary,Yes,73676.39,Active
+CUST00180,415486858682,Naveen Gowda,1977-07-11,user180@example.com,Business,575000,BR007,Salt Lake,Kolkata,East,2023-02-28,Online,Savings,No,47201.72,Closed
+CUST00181,866320981994,Chetan Naik,1964-10-25,user181@example.com,Student,1320000,BR006,Connaught Place,Delhi,North,2015-11-28,Offline,Savings,Yes,49781.45,Active
+CUST00182,907270532291,Joseph Khan,1984-04-27,user182@example.com,Student,1020000,BR003,Shivamogga Main,Shivamogga,South,2023-06-13,Online,Current,No,83360.03,Active
+CUST00183,963268767101,Meera Rao,1962-06-06,user183@example.com,Self-employed,705000,BR003,Shivamogga Main,Shivamogga,South,2024-11-12,Online,Savings,Yes,29181.67,Active
+CUST00184,828236479796,Bhavana Naik,1964-06-14,user184@example.com,Retired,220000,BR008,Anna Nagar,Chennai,South,2025-09-29,Online,Current,Yes,79684.96,Active
+CUST00185,635661484746,Deepa Khan,1973-03-09,user185@example.com,Student,1670000,BR003,Shivamogga Main,Shivamogga,South,2026-08-03,Online,Current,Yes,84312.39,Active
+CUST00186,306823277527,Deepa Khan,1996-05-16,user186@example.com,Retired,1870000,BR003,Shivamogga Main,Shivamogga,South,2022-09-08,Online,Current,Yes,30890.64,Active
+CUST00187,337497551698,Bhavana Patil,1994-05-17,user187@example.com,Self-employed,1780000,BR008,Anna Nagar,Chennai,South,2015-11-16,Offline,Savings,Yes,29647.75,Active
+CUST00188,164290117190,Ananya Gupta,1990-06-02,user188@example.com,Farmer,1340000,BR004,Andheri,Mumbai,West,2025-10-24,Offline,Savings,Yes,6140.47,Dormant
+CUST00189,909941412032,  POOJA GUPTA ,1955-03-31,user189@example.com,Farmer,1165000,BR005,Kothrud,Pune,West,2019-03-29,Offline,Salary,Yes,27459.07,Active
+CUST00190,166753220112,Suresh Khan,1980-04-30,user190@example.com,Farmer,1550000,BR005,Kothrud,Pune,West,2024-07-01,Online,Savings,Yes,41201.85,Active
+CUST00191,446809914267,Harini Das,1993-05-09,user191@example.com,Farmer,2170000,BR007,Salt Lake,Kolkata,East,2018-02-05,Offline,Savings,Yes,48358.97,Active
+CUST00192,151785130539,Vikram Sharma,1983-07-11,user192@example.com,Salaried,1675000,BR003,Shivamogga Main,Shivamogga,South,2023-09-23,Online,Savings,Yes,10016.52,Dormant
+CUST00193,626495033786,Kiran Hegde,1983-09-21,user193@example.com,Retired,1440000,BR001,MG Road,Bengaluru,South,2018-12-06,Offline,Savings,No,87966.56,Dormant
+CUST00194,683482989002,Priya Sharma,1984-05-19,user194@example.com,Retired,155000,BR006,Connaught Place,Delhi,North,2020-05-13,Online,Savings,No,56184.53,Active
+CUST00195,160805710565,Arjun Hegde,1991-08-01,user195@example.com,Salaried,1550000,BR006,Connaught Place,Delhi,North,2022-10-17,Online,Current,Yes,12843.06,Dormant
+CUST00196,662472262434,Bhavana Khan,1971-12-01,user196@example.com,Salaried,1350000,BR005,Kothrud,Pune,West,2024-12-06,Online,Salary,Yes,53858.68,Closed
+CUST00197,173812556182,Imran Gupta,1979-01-11,user197@example.com,Business,1335000,BR006,Connaught Place,Delhi,North,2026-08-02,Online,Salary,Yes,24134.17,Active
+CUST00198,175570100353,Rahul Khan,1977-05-20,user198@example.com,Farmer,515000,BR003,Shivamogga Main,Shivamogga,South,2019-04-07,Offline,Savings,Yes,62548.98,Active
+CUST00199,543391824534,Arjun Naik,1993-01-14,user199@example.com,Retired,835000,BR001,MG Road,Bengaluru,South,2015-12-13,Offline,Current,Yes,18011.44,Closed
+CUST00200,726594012825,Chetan Sharma,1979-04-04,user200@example.com,Farmer,1880000,BR007,Salt Lake,Kolkata,East,2025-09-23,Online,Savings,No,28853.35,Active
+CUST00201,736712646676,Kavya Khan,1965-08-21,user201@example.com,Farmer,2305000,BR003,Shivamogga Main,Shivamogga,South,2020-11-23,Online,Fixed Deposit,Yes,26622.79,Active
+CUST00202,145503113302,Rahul Nair,1987-05-02,user202@example.com,Salaried,570000,BR004,Andheri,Mumbai,West,2017-03-29,Online,Savings,Yes,31084.03,Active
+CUST00203,188559569253,Suresh Kulkarni,1966-04-04,user203@example.com,Self-employed,365000,BR008,Anna Nagar,Chennai,South,2021-09-23,Online,Current,Yes,31910.97,Active
+CUST00204,823355063011,Kavya Das,1955-11-21,user204@example.com,Farmer,1025000,BR005,Kothrud,Pune,West,2022-09-20,Online,Savings,Yes,19674.36,Active
+CUST00205,720982144012,Joseph Bhat,1982-07-12,user205@example.com,Retired,1155000,BR002,Jayanagar,Bengaluru,South,2023-07-19,Online,Current,Yes,17131.73,Active
+CUST00206,445842718357,Imran Hegde,1967-03-03,user206@example.com,Salaried,440000,BR005,Kothrud,Pune,West,2023-11-14,Offline,Salary,No,115397.96,Active
+CUST00207,387482374357,  JOSEPH GOWDA ,1972-10-23,user207@example.com,Salaried,385000,BR004,Andheri,Mumbai,West,2018-09-29,Online,Savings,No,22416.92,Active
+CUST00208,835316694200,Suresh Fernandes,1966-02-05,user208@example.com,Farmer,2330000,BR005,kothrud,Pune,West,2020-02-22,Offline,Savings,Yes,7079.22,Active
+CUST00209,446673404045,Pooja Khan,1986-04-17,user209@example.com,Retired,910000,BR008,Anna Nagar,Chennai,South,2018-01-11,Offline,Current,Yes,140557.76,Active
+CUST00210,388787957213,Divya Gowda,1971-05-29,user210@example.com,Retired,140000,BR008,Anna Nagar,Chennai,South,2021-11-27,Online,Savings,Yes,68460.91,Active
+CUST00211,243433808038,Meera Hegde,1990-10-17,user211@example.com,Business,1950000,BR001,MG Road,Bengaluru,South,2024-08-27,Online,Savings,Yes,70724.96,Active
+CUST00212,811554491388,Kiran Iyer,1973-12-09,user212@example.com,Retired,2190000,BR005,Kothrud,Pune,West,2016-10-10,Offline,Savings,Yes,22283.14,Active
+CUST00213,603799651266,Arjun Patil,1959-12-14,user213@example.com,Retired,175000,BR003,shivamogga main,Shivamogga,South,2021-06-30,Online,Current,Yes,19927.11,Active
+CUST00214,108901504899,Ganesh Nair,1965-06-11,user214@example.com,Self-employed,2145000,BR008,Anna Nagar,Chennai,South,2015-03-09,Online,Savings,Yes,60078.04,Active
+CUST00215,784868121383,Ganesh Fernandes,1963-02-23,user215@example.com,Student,750000,BR002,Jayanagar,Bengaluru,South,2025-07-18,Online,Salary,Yes,27081.39,Active
+CUST00216,722763619778,Naveen Reddy,1985-07-26,user216@example.com,Student,1750000,BR008,Anna Nagar,Chennai,South,2023-09-23,Offline,Fixed Deposit,Yes,21170.34,Active
+CUST00217,211652384077,Ananya Reddy,1983-05-23,user217@example.com,Retired,2125000,BR002,Jayanagar,Bengaluru,South,2020-04-17,Offline,Savings,Yes,103799.09,Active
+CUST00218,688725171936,Chetan Das,1962-01-27,user218@example.com,Business,1915000,BR002,Jayanagar,Bengaluru,South,2020-07-30,Offline,Current,Yes,38943.55,Closed
+CUST00219,654966271979,Meera Iyer,1991-02-18,,Self-employed,1240000,BR006,Connaught Place,Delhi,North,2022-10-16,Offline,Salary,Yes,45317.28,Active
+CUST00220,242872947887,Meera Reddy,1969-07-09,user220@example.com,Farmer,2215000,BR003,Shivamogga Main,Shivamogga,South,2022-10-19,Offline,Savings,Yes,19120.68,Dormant
+CUST00221,486260407870,Aarav Fernandes,1982-10-19,user221@example.com,Retired,1865000,BR003,Shivamogga Main,Shivamogga,South,2015-06-03,Offline,Salary,Yes,35976.68,Active
+CUST00222,176797726849,Sneha Hegde,1983-10-01,,Salaried,1360000,BR006,Connaught Place,Delhi,North,2024-03-11,Online,Savings,Yes,54054.08,Active
+CUST00223,370064409283,Meera Khan,1964-11-25,user223@example.com,Self-employed,275000,BR001,MG Road,Bengaluru,South,2023-03-21,Online,Savings,No,14327.34,Active
+CUST00224,410824752082,Lakshmi Das,1978-09-24,user224@example.com,Retired,1105000,BR001,MG Road,Bengaluru,South,2020-12-17,Online,Savings,Yes,11797.25,Dormant
+CUST00225,581713854648,Divya Patil,1989-05-16,user225@example.com,Student,1410000,BR007,Salt Lake,Kolkata,East,2017-05-14,Offline,Savings,Yes,26078.65,Active
+CUST00226,700581361458,Sneha Bhat,1979-09-04,user226@example.com,Retired,1515000,BR006,Connaught Place,Delhi,North,2022-01-25,Offline,Savings,Yes,4470.83,Active
+CUST00227,433734162755,  JOSEPH KHAN ,1975-01-27,user227@example.com,Salaried,885000,BR006,Connaught Place,Delhi,North,2025-02-23,Offline,Savings,Yes,9047.15,Active
+CUST00228,989003396697,Vikram Khan,1956-09-10,user228@example.com,Retired,1140000,BR003,Shivamogga Main,Shivamogga,South,2017-02-11,Offline,Savings,Yes,42251.86,Dormant
+CUST00229,682629391846,Arjun Kulkarni,1976-11-25,user229@example.com,Retired,1095000,BR008,Anna Nagar,Chennai,South,2018-11-17,Offline,Current,Yes,74066.13,Dormant
+CUST00230,830178040304,Lakshmi Gupta,1988-07-15,user230@example.com,Retired,1565000,BR002,Jayanagar,Bengaluru,South,2020-02-01,Offline,Current,Yes,10849.64,Active
+CUST00231,709099824282,Divya Nair,1974-12-27,user231@example.com,Student,1580000,BR001,MG Road,Bengaluru,South,2023-10-24,Offline,Current,Yes,92169.68,Active
+CUST00232,214518382535,Ganesh Gowda,1974-06-28,user232@example.com,Retired,2000000,BR007,Salt Lake,Kolkata,East,2026-04-03,Offline,Savings,Yes,38365.01,Active
+CUST00233,388339584783,Ganesh Gupta,1960-01-18,user233@example.com,Farmer,1695000,BR006,connaught place,Delhi,North,2017-01-03,Offline,Savings,Yes,52980.22,Active
+CUST00234,916503502249,Divya Reddy,1988-12-27,user234@example.com,Farmer,155000,BR006,Connaught Place,Delhi,North,2018-07-01,Offline,Savings,Yes,9193.34,Active
+CUST00235,269879802007,Harini Bhat,1969-11-20,user235@example.com,Business,1895000,BR008,Anna Nagar,Chennai,South,2015-07-06,Online,Savings,Yes,55448.36,Active
+CUST00236,410407371993,Ananya Khan,1967-09-28,user236@example.com,Self-employed,2300000,BR003,Shivamogga Main,Shivamogga,South,2016-05-07,Online,Current,Yes,109872.83,Active
+CUST00237,330230991019,Bhavana Rao,1965-05-15,user237@example.com,Business,1400000,BR005,Kothrud,Pune,West,2023-09-02,Offline,Savings,Yes,53081.63,Dormant
+CUST00238,476744275623,Naveen Hegde,1972-08-24,user238@example.com,Farmer,2195000,BR006,Connaught Place,Delhi,North,2025-12-27,Offline,Savings,Yes,13197.59,Active
+CUST00239,852493720587,Kiran Rao,1961-10-21,user239@example.com,Self-employed,700000,BR005,Kothrud,Pune,West,2020-01-22,Offline,Savings,Yes,26054.74,Active
+CUST00240,655184583398,Lakshmi Hegde,1979-04-28,user240@example.com,Retired,2445000,BR006,Connaught Place,Delhi,North,2025-01-27,Online,Current,Yes,17902.69,Active
+CUST00241,376976135264,Joseph Shetty,1992-08-28,user241@example.com,Self-employed,2010000,BR003,Shivamogga Main,Shivamogga,South,2022-02-14,Offline,Salary,Yes,6268.04,Dormant
+CUST00242,159468562624,Bhavana Nair,1989-03-14,,Salaried,1880000,BR003,Shivamogga Main,Shivamogga,South,2015-08-03,Offline,Current,Yes,63220.59,Active
+CUST00243,796181120841,Sneha Naik,1993-03-23,user243@example.com,Student,685000,BR006,Connaught Place,Delhi,North,2019-02-16,Offline,Savings,Yes,58310.72,Active
+CUST00244,148432972787,Manoj Naik,1994-10-25,user244@example.com,Self-employed,1580000,BR006,Connaught Place,Delhi,North,2025-04-06,Online,Savings,Yes,50968.19,Active
+CUST00245,465087448782,Vikram Sharma,1975-06-30,user245@example.com,Retired,2075000,BR002,Jayanagar,Bengaluru,South,2025-02-16,Offline,Savings,No,45970.39,Active
+CUST00246,245045852621,Harini Bhat,1989-09-14,user246@example.com,Self-employed,1275000,BR007,Salt Lake,Kolkata,East,2021-10-30,Offline,Savings,Yes,8892.19,Active
+CUST00247,277218748445,Deepa Nair,1969-07-05,user247@example.com,Self-employed,1780000,BR007,Salt Lake,Kolkata,East,2024-04-10,Online,Savings,Yes,55683.27,Active
+CUST00248,588514866975,Bhavana Bhat,1978-07-01,user248@example.com,Business,2455000,BR006,Connaught Place,Delhi,North,2016-11-29,Offline,Salary,No,4036.32,Active
+CUST00249,875463562649,Chetan Patil,1989-07-02,user249@example.com,Business,635000,BR003,Shivamogga Main,Shivamogga,South,2019-01-05,Offline,Savings,Yes,35878.83,Active
+CUST00250,716017224649,  SNEHA NAIK ,1981-05-31,user250@example.com,Self-employed,1545000,BR004,Andheri,Mumbai,West,2019-11-12,Offline,Savings,Yes,72626.73,Active
+CUST00251,220300615334,Deepa Nair,1956-08-24,user251@example.com,Business,530000,BR001,MG Road,Bengaluru,South,2022-10-30,Online,Savings,Yes,77583.57,Active
+CUST00252,859707157168,Vikram Patil,1996-10-13,user252@example.com,Salaried,865000,BR008,Anna Nagar,Chennai,South,2023-01-29,Online,Salary,Yes,34302.63,Dormant
+CUST00253,267091100906,Ganesh Kulkarni,1964-05-31,user253@example.com,Self-employed,1665000,BR007,Salt Lake,Kolkata,East,2026-10-07,Online,Current,Yes,14280.45,Active
+CUST00254,140997998139,Imran Khan,1982-07-22,user254@example.com,Business,120000,BR006,Connaught Place,Delhi,North,2017-11-28,Offline,Savings,Yes,10678.71,Active
+CUST00255,507311484139,Bhavana Reddy,1957-01-15,user255@example.com,Farmer,885000,BR007,Salt Lake,Kolkata,East,2024-04-14,Online,Current,Yes,36937.21,Active
+CUST00256,708092248272,Aarav Shetty,1972-10-06,user256@example.com,Student,2160000,BR006,Connaught Place,Delhi,North,2022-08-28,Offline,Current,Yes,12136.12,Active
+CUST00257,573082460535,Pooja Kulkarni,1996-08-13,user257@example.com,Self-employed,965000,BR008,Anna Nagar,Chennai,South,2024-04-14,Offline,Salary,Yes,142798.18,Active
+CUST00258,143497047298,Kiran Patil,1986-08-21,user258@example.com,Farmer,670000,BR002,Jayanagar,Bengaluru,South,2021-11-30,Offline,Salary,Yes,38261.34,Active
+CUST00259,500755918055,Kavya Sharma,1974-11-27,user259@example.com,Farmer,2105000,BR004,Andheri,Mumbai,West,2017-01-28,Offline,Salary,No,10047.13,Active
+CUST00260,146646362417,  BHAVANA NAIR ,1975-08-10,user260@example.com,Farmer,1315000,BR004,Andheri,Mumbai,West,2015-10-27,Offline,Salary,Yes,218523.14,Active
+CUST00261,494702875840,Aarav Hegde,1963-12-30,user261@example.com,Salaried,1710000,BR004,Andheri,Mumbai,West,2022-03-13,Online,Savings,Yes,40698.88,Active
+CUST00262,848226581356,Pooja Das,1961-05-08,user262@example.com,Salaried,450000,BR006,Connaught Place,Delhi,North,2021-01-29,Offline,Salary,Yes,10392.68,Active
+CUST00263,831216162375,Arjun Gupta,1986-08-11,user263@example.com,Self-employed,2060000,BR007,Salt Lake,Kolkata,East,2019-01-06,Offline,Current,Yes,68073.66,Active
+CUST00264,486988551875,Manoj Nair,1959-05-13,user264@example.com,Retired,780000,BR002,Jayanagar,Bengaluru,South,2025-07-03,Online,Current,Yes,116433.35,Active
+CUST00265,717530897084,Vikram Kulkarni,1976-11-13,user265@example.com,Business,1420000,BR006,Connaught Place,Delhi,North,2025-03-02,Online,Savings,Yes,77279.94,Active
+CUST00266,923004474410,Suresh Gowda,1972-12-23,user266@example.com,Self-employed,1630000,BR005,Kothrud,Pune,West,2025-05-04,Online,Savings,Yes,43273.06,Active
+CUST00267,361691846325,Vikram Iyer,1988-03-01,user267@example.com,Business,905000,BR003,Shivamogga Main,Shivamogga,South,2016-09-30,Offline,Current,Yes,76840.36,Active
+CUST00268,279807112340,Meera Sharma,1991-08-26,user268@example.com,Farmer,1115000,BR002,Jayanagar,Bengaluru,South,2019-11-18,Online,Current,Yes,51981.02,Active
+CUST00269,980366101353,Farhan Kulkarni,1996-03-14,user269@example.com,Student,2285000,BR005,kothrud,Pune,West,2021-10-30,Offline,Savings,No,14687.49,Active
+CUST00270,296755766362,Kavya Sharma,1959-12-03,user270@example.com,Student,1230000,BR001,MG Road,Bengaluru,South,2023-01-21,Offline,Salary,Yes,45676.19,Active
+CUST00271,554757219856,Meera Nair,1992-10-30,user271@example.com,Salaried,485000,BR004,Andheri,Mumbai,West,2023-08-17,Offline,Salary,Yes,76096.06,Closed
+CUST00272,293379984954,Lakshmi Nair,1983-10-23,user272@example.com,Student,1530000,BR002,Jayanagar,Bengaluru,South,2018-01-29,Offline,Salary,No,88647.01,Active
+CUST00273,960420184902,Divya Patil,1980-12-03,,Salaried,1570000,BR007,Salt Lake,Kolkata,East,2015-03-02,Offline,Salary,Yes,34701.59,Active
+CUST00274,554969389865,Rahul Naik,1987-10-03,user274@example.com,Salaried,745000,BR002,Jayanagar,Bengaluru,South,2018-03-09,Offline,Fixed Deposit,No,30243.72,Active
+CUST00275,837884981282,Priya Gowda,1995-07-14,user275@example.com,Farmer,860000,BR005,Kothrud,Pune,West,2016-03-08,Offline,Salary,Yes,5594.42,Active
+CUST00276,911164978375,Sneha Hegde,1983-03-25,user276@example.com,Salaried,440000,BR005,Kothrud,Pune,West,2016-05-18,Offline,Savings,Yes,38739.87,Closed
+CUST00277,374065081450,Ganesh Khan,1967-05-07,user277@example.com,Business,785000,BR003,Shivamogga Main,Shivamogga,South,2021-04-20,Offline,Savings,Yes,68498.42,Active
+CUST00278,272944613643,Deepa Sharma,1961-07-04,user278@example.com,Self-employed,1750000,BR006,Connaught Place,Delhi,North,2016-11-22,Offline,Salary,Yes,9397.57,Active
+CUST00279,872180893759,Kavya Sharma,1957-05-10,user279@example.com,Self-employed,1115000,BR005,Kothrud,Pune,West,2017-08-08,Online,Savings,Yes,34510.05,Active
+CUST00280,517076094887,Lakshmi Rao,1972-02-19,user280@example.com,Student,1680000,BR005,Kothrud,Pune,West,2025-01-24,Online,Fixed Deposit,Yes,24679.0,Active
+CUST00281,142400633488,Bhavana Khan,1989-09-06,user281@example.com,Farmer,1520000,BR007,Salt Lake,Kolkata,East,2025-05-05,Online,Savings,Yes,10312.17,Active
+CUST00282,619083705463,Naveen Shetty,1964-11-03,user282@example.com,Business,1650000,BR008,Anna Nagar,Chennai,South,2022-11-19,Offline,Savings,Yes,81753.08,Active
+CUST00283,319998677633,Bhavana Gowda,1984-06-11,user283@example.com,Self-employed,310000,BR003,Shivamogga Main,Shivamogga,South,2023-06-07,Offline,Current,Yes,789999.9,Active
+CUST00284,484229076692,Ganesh Gupta,1962-04-07,user284@example.com,Business,1245000,BR006,Connaught Place,Delhi,North,2020-10-09,Offline,Savings,Yes,15592.23,Active
+CUST00285,345790651066,Suresh Naik,1979-04-02,user285@example.com,Retired,1980000,BR002,Jayanagar,Bengaluru,South,2018-03-24,Offline,Savings,Yes,16778.54,Dormant
+CUST00286,821656143707,  MEERA NAIR ,1984-10-23,user286@example.com,Student,1235000,BR001,MG Road,Bengaluru,South,2015-11-06,Offline,Savings,Yes,19820.8,Active
+CUST00287,538916150327,Arjun Iyer,1985-12-01,user287@example.com,Self-employed,1775000,BR001,MG Road,Bengaluru,South,2023-08-16,Offline,Savings,Yes,8030.94,Dormant
+CUST00288,406352552364,Imran Gowda,1984-01-22,user288@example.com,Self-employed,1035000,BR008,Anna Nagar,Chennai,South,2021-07-03,Online,Current,No,29681.79,Active
+CUST00289,176726811657,Manoj Reddy,1963-08-30,user289@example.com,Student,160000,BR003,Shivamogga Main,Shivamogga,South,2015-10-20,Online,Fixed Deposit,Yes,61694.42,Active
+CUST00290,950261314384,Priya Nair,1956-08-27,user290@example.com,Salaried,560000,BR004,Andheri,Mumbai,West,2016-08-13,Offline,Savings,Yes,395197.52,Dormant
+CUST00291,483450922072,Bhavana Bhat,1991-09-07,user291@example.com,Self-employed,1855000,BR003,Shivamogga Main,Shivamogga,South,2016-06-07,Offline,Savings,Yes,29995.27,Active
+CUST00292,661100891573,Priya Nair,1989-04-13,user292@example.com,Business,1240000,BR006,Connaught Place,Delhi,North,2019-10-13,Online,Savings,Yes,12681.75,Active
+CUST00293,844745947806,Chetan Shetty,1955-09-14,user293@example.com,Self-employed,2185000,BR007,Salt Lake,Kolkata,East,2018-07-16,Offline,Savings,Yes,94541.29,Dormant
+CUST00294,463080281895,Chetan Reddy,1978-06-19,user294@example.com,Salaried,1725000,BR003,Shivamogga Main,Shivamogga,South,2021-01-28,Online,Savings,Yes,80943.34,Active
+CUST00295,134098763897,Lakshmi Rao,1960-04-09,user295@example.com,Self-employed,1805000,BR004,Andheri,Mumbai,West,2019-04-22,Offline,Fixed Deposit,Yes,16630.63,Dormant
+CUST00296,387635680418,Meera Naik,1985-01-22,user296@example.com,Student,230000,BR003,Shivamogga Main,Shivamogga,South,2018-08-01,Offline,Savings,Yes,39187.94,Active
+CUST00297,736422102747,Aarav Naik,1995-02-24,user297@example.com,Salaried,950000,BR002,Jayanagar,Bengaluru,South,2016-08-03,Online,Savings,Yes,19689.7,Active
+CUST00298,139794875013,Lakshmi Reddy,1958-04-19,user298@example.com,Business,1290000,BR007,Salt Lake,Kolkata,East,2019-12-13,Offline,Savings,No,101195.81,Active
+CUST00299,753300614396,Ganesh Reddy,1956-06-09,user299@example.com,Farmer,1665000,BR006,Connaught Place,Delhi,North,2017-11-08,Offline,Savings,Yes,49003.95,Dormant
+CUST00300,479823559180,  DIVYA GOWDA ,1976-12-11,user300@example.com,Business,955000,BR007,Salt Lake,Kolkata,East,2026-09-14,Offline,Savings,Yes,31411.82,Active
+CUST00301,966417503705,Rahul Nair,1956-12-25,user301@example.com,Salaried,1275000,BR001,MG Road,Bengaluru,South,2024-05-15,Online,Savings,Yes,35996.55,Active
+CUST00302,578088603679,Aarav Gupta,1971-01-29,user302@example.com,Self-employed,1610000,BR004,Andheri,Mumbai,West,2017-12-23,Online,Current,Yes,8130.73,Active
+CUST00303,226750596909,Chetan Fernandes,1983-02-12,,Student,2045000,BR003,Shivamogga Main,Shivamogga,South,2023-04-23,Online,Current,No,51751.8,Active
+CUST00304,308634857005,Priya Gowda,1978-02-02,user304@example.com,Business,1775000,BR006,Connaught Place,Delhi,North,2016-03-25,Offline,Current,No,40461.25,Active
+CUST00305,148338665100,Vikram Reddy,1965-09-14,user305@example.com,Business,940000,BR003,Shivamogga Main,Shivamogga,South,2022-07-06,Online,Current,Yes,25722.34,Active
+CUST00306,579785579472,Priya Gupta,1957-11-04,user306@example.com,Farmer,1275000,BR005,Kothrud,Pune,West,2016-03-22,Offline,Savings,Yes,102434.4,Active
+CUST00307,671237914339,Vikram Gowda,1958-12-01,user307@example.com,Student,505000,BR004,Andheri,Mumbai,West,2025-04-08,Online,Salary,Yes,138989.59,Dormant
+CUST00308,988738578038,Suresh Rao,1985-08-11,user308@example.com,Business,2255000,BR005,Kothrud,Pune,West,2024-05-05,Online,Savings,Yes,28839.07,Active
+CUST00309,853931910508,Suresh Kulkarni,1992-10-06,user309@example.com,Farmer,855000,BR008,Anna Nagar,Chennai,South,2026-11-22,Online,Savings,Yes,22853.8,Dormant
+CUST00310,910640502954,Deepa Patil,1962-11-13,user310@example.com,Business,1245000,BR005,kothrud,Pune,West,2019-02-02,Offline,Current,Yes,21938.15,Active
+CUST00311,317628692291,Pooja Sharma,1961-08-20,user311@example.com,Business,1290000,BR006,Connaught Place,Delhi,North,2022-09-17,Online,Savings,Yes,214727.32,Active
+CUST00312,574010721878,Naveen Kulkarni,1995-03-11,user312@example.com,Student,985000,BR005,Kothrud,Pune,West,2025-08-18,Online,Fixed Deposit,No,121680.03,Active
+CUST00313,784317998415,Ananya Nair,1956-02-11,user313@example.com,Business,2120000,BR002,Jayanagar,Bengaluru,South,2021-11-28,Online,Salary,Yes,102239.1,Active
+CUST00314,827197730438,Aarav Gowda,1977-12-16,user314@example.com,Self-employed,2305000,BR008,Anna Nagar,Chennai,South,2016-12-16,Offline,Savings,Yes,29666.95,Active
+CUST00315,236786184083,Aarav Hegde,1968-10-26,user315@example.com,Farmer,535000,BR006,Connaught Place,Delhi,North,2022-11-18,Offline,Salary,Yes,10284.31,Active
+CUST00316,655340655504,Chetan Gowda,1968-08-08,user316@example.com,Student,1755000,BR003,Shivamogga Main,Shivamogga,South,2019-08-30,Offline,Salary,No,122303.49,Active
+CUST00317,831472807830,Pooja Bhat,1963-05-06,user317@example.com,Self-employed,1305000,BR003,Shivamogga Main,Shivamogga,South,2019-06-21,Offline,Savings,Yes,3775.96,Active
+CUST00318,458236319765,Chetan Khan,1960-07-27,user318@example.com,Farmer,1380000,BR005,Kothrud,Pune,West,2025-08-07,Online,Salary,Yes,99268.78,Active
+CUST00319,866232475190,Rahul Gupta,1986-02-21,user319@example.com,Student,2365000,BR005,Kothrud,Pune,West,2025-09-04,Offline,Savings,Yes,60839.2,Active
+CUST00320,706860218144,Ananya Khan,1983-07-17,user320@example.com,Business,2075000,BR006,Connaught Place,Delhi,North,2024-05-29,Offline,Savings,Yes,65374.82,Active
+CUST00321,311000094454,Priya Hegde,1959-04-20,user321@example.com,Business,380000,BR005,Kothrud,Pune,West,2023-02-17,Online,Savings,Yes,13703.74,Active
+CUST00322,831950243582,Farhan Shetty,1996-02-03,user322@example.com,Retired,1455000,BR007,Salt Lake,Kolkata,East,2025-04-30,Online,Salary,No,72205.67,Active
+CUST00323,520650658919,Vikram Hegde,1964-12-22,user323@example.com,Salaried,315000,BR001,MG Road,Bengaluru,South,2017-08-29,Online,Current,Yes,7327.58,Active
+CUST00324,923247811948,Lakshmi Sharma,1956-06-21,user324@example.com,Salaried,2120000,BR004,Andheri,Mumbai,West,2017-06-02,Offline,Savings,Yes,7181.46,Active
+CUST00325,292856081318,Rahul Reddy,1956-04-24,user325@example.com,Self-employed,1685000,BR003,Shivamogga Main,Shivamogga,South,2022-11-19,Online,Salary,No,12957.26,Dormant
+CUST00326,725413874351,Bhavana Rao,1967-08-23,user326@example.com,Student,1055000,BR004,Andheri,Mumbai,West,2019-04-19,Online,Salary,Yes,55111.99,Active
+CUST00327,543674201370,Priya Shetty,1972-01-11,user327@example.com,Student,2070000,BR003,Shivamogga Main,Shivamogga,South,2022-12-16,Online,Savings,Yes,25992.48,Active
+CUST00328,430714225291,Joseph Sharma,1977-02-22,user328@example.com,Farmer,2305000,BR002,Jayanagar,Bengaluru,South,2022-05-11,Online,Savings,Yes,15323.5,Active
+CUST00329,328865551724,Meera Das,1985-03-29,user329@example.com,Retired,380000,BR003,Shivamogga Main,Shivamogga,South,2015-04-15,Offline,Savings,Yes,14865.98,Active
+CUST00330,965134782024,Farhan Kulkarni,1960-07-04,user330@example.com,Self-employed,1140000,BR004,Andheri,Mumbai,West,2024-01-25,Online,Savings,Yes,17315.72,Active
+CUST00331,768210946534,Kiran Naik,1989-06-13,user331@example.com,Salaried,1395000,BR005,kothrud,Pune,West,2018-04-22,Offline,Savings,Yes,19386.91,Active
+CUST00332,454999257514,Chetan Hegde,1984-08-27,user332@example.com,Farmer,2190000,BR002,Jayanagar,Bengaluru,South,2016-09-18,Offline,Salary,Yes,141626.82,Active
+CUST00333,587328413513,Ananya Gupta,1975-03-11,user333@example.com,Self-employed,540000,BR002,Jayanagar,Bengaluru,South,2023-08-09,Online,Savings,Yes,35707.35,Active
+CUST00334,840633436777,Vikram Fernandes,1980-07-08,user334@example.com,Student,790000,BR008,Anna Nagar,Chennai,South,2017-06-15,Offline,Current,Yes,26564.77,Active
+CUST00335,659263589018,Sneha Das,1957-10-03,user335@example.com,Farmer,1090000,BR005,kothrud,Pune,West,2022-03-10,Online,Savings,Yes,12647.04,Active
+CUST00336,973910680258,Kavya Gupta,1984-08-29,user336@example.com,Business,170000,BR006,Connaught Place,Delhi,North,2016-04-07,Online,Savings,Yes,38888.9,Active
+CUST00337,910872751961,Priya Gupta,1955-12-01,user337@example.com,Salaried,1885000,BR007,Salt Lake,Kolkata,East,2020-12-24,Offline,Current,No,57090.9,Active
+CUST00338,822283324709,Naveen Kulkarni,1971-04-19,user338@example.com,Farmer,240000,BR003,Shivamogga Main,Shivamogga,South,2021-09-19,Offline,Savings,Yes,16070.07,Closed
+CUST00339,409601839368,Divya Gowda,1967-04-06,user339@example.com,Farmer,1225000,BR002,Jayanagar,Bengaluru,South,2022-07-22,Online,Salary,Yes,54632.4,Active
+CUST00340,828063322537,Lakshmi Fernandes,1975-05-01,user340@example.com,Self-employed,2225000,BR005,Kothrud,Pune,West,2026-07-23,Online,Savings,No,79221.99,Active
+CUST00341,781323293047,Suresh Gupta,1964-01-01,user341@example.com,Salaried,1740000,BR001,MG Road,Bengaluru,South,2026-09-18,Online,Savings,Yes,15282.54,Active
+CUST00342,200223870427,Harini Patil,1973-03-16,user342@example.com,Student,1775000,BR005,Kothrud,Pune,West,2020-04-18,Online,Savings,Yes,86860.76,Active
+CUST00343,360924151492,Ganesh Nair,1990-06-03,,Salaried,920000,BR001,MG Road,Bengaluru,South,2020-10-17,Offline,Current,Yes,134887.97,Dormant
+CUST00344,442192051776,Lakshmi Das,1992-09-02,user344@example.com,Retired,760000,BR002,Jayanagar,Bengaluru,South,2023-11-26,Offline,Savings,Yes,36073.28,Active
+CUST00345,985728087295,Sneha Shetty,1992-05-02,user345@example.com,Farmer,1245000,BR006,Connaught Place,Delhi,North,2022-05-21,Online,Savings,Yes,11539.22,Active
+CUST00346,259769046504,Ananya Naik,1969-03-13,user346@example.com,Farmer,2220000,BR006,Connaught Place,Delhi,North,2017-07-14,Offline,Savings,Yes,14356.44,Active
+CUST00347,147349546511,Sneha Sharma,1966-05-07,user347@example.com,Student,1110000,BR001,MG Road,Bengaluru,South,2020-05-17,Offline,Savings,No,67963.27,Active
+CUST00348,772055593219,Deepa Bhat,1990-05-29,user348@example.com,Self-employed,1200000,BR006,Connaught Place,Delhi,North,2024-02-11,Online,Salary,Yes,229974.59,Dormant
+CUST00349,945463185629,Naveen Gowda,1982-01-04,user349@example.com,Student,2145000,BR006,Connaught Place,Delhi,North,2024-06-09,Offline,Savings,Yes,17310.81,Active
+CUST00350,598529001200,Rahul Gowda,1966-03-13,user350@example.com,Farmer,1275000,BR002,Jayanagar,Bengaluru,South,2018-07-16,Offline,Fixed Deposit,Yes,31566.57,Active
+CUST00351,734065014236,Ganesh Patil,1963-11-29,,Salaried,2480000,BR006,Connaught Place,Delhi,North,2021-04-27,Online,Savings,Yes,47041.73,Active
+CUST00352,886814108140,Divya Gowda,1966-09-29,user352@example.com,Retired,420000,BR008,Anna Nagar,Chennai,South,2019-06-13,Offline,Savings,Yes,110177.84,Active
+CUST00353,523897613735,Divya Reddy,1967-12-01,user353@example.com,Business,1190000,BR004,Andheri,Mumbai,West,2020-12-20,Offline,Savings,Yes,15890.46,Active
+CUST00354,540209997973,Divya Das,1955-06-19,user354@example.com,Retired,775000,BR008,Anna Nagar,Chennai,South,2016-12-03,Offline,Salary,No,6951.05,Active
+CUST00355,259961695156,Ananya Kulkarni,1995-09-28,,Retired,1705000,BR004,Andheri,Mumbai,West,2025-07-24,Online,Current,Yes,50948.86,Active
+CUST00356,858731991785,Pooja Sharma,1962-08-15,user356@example.com,Salaried,920000,BR003,Shivamogga Main,Shivamogga,South,2020-11-02,Offline,Fixed Deposit,No,81840.97,Active
+CUST00357,955156280853,Ganesh Kulkarni,1969-02-25,user357@example.com,Business,500000,BR007,Salt Lake,Kolkata,East,2018-09-13,Offline,Savings,No,34165.73,Active
+CUST00358,342344157587,Manoj Gupta,1956-10-30,user358@example.com,Farmer,355000,BR002,Jayanagar,Bengaluru,South,2026-02-06,Online,Fixed Deposit,Yes,17854.91,Active
+CUST00359,981223723215,Deepa Khan,1978-08-06,user359@example.com,Farmer,1860000,BR004,Andheri,Mumbai,West,2015-02-03,Offline,Savings,No,1700.15,Active
+CUST00360,868618611504,Bhavana Kulkarni,1958-08-21,user360@example.com,Salaried,1795000,BR003,Shivamogga Main,Shivamogga,South,2015-08-25,Offline,Salary,Yes,53307.81,Active
+CUST00361,609030752531,Joseph Nair,1990-12-15,user361@example.com,Business,730000,BR004,Andheri,Mumbai,West,2016-02-03,Offline,Savings,Yes,8175.9,Active
+CUST00362,710101042340,Suresh Nair,1977-01-07,user362@example.com,Farmer,1430000,BR002,Jayanagar,Bengaluru,South,2021-09-11,Offline,Salary,No,14350.64,Dormant
+CUST00363,236787563047,Kiran Naik,1959-01-18,user363@example.com,Student,1850000,BR005,kothrud,Pune,West,2024-06-27,Offline,Salary,Yes,8040.17,Active
+CUST00364,247989376703,Chetan Naik,1976-01-02,user364@example.com,Retired,1210000,BR002,Jayanagar,Bengaluru,South,2021-07-09,Online,Fixed Deposit,Yes,25123.48,Active
+CUST00365,610248199023,Arjun Sharma,1974-01-22,user365@example.com,Salaried,410000,BR002,Jayanagar,Bengaluru,South,2026-06-15,Online,Savings,Yes,78291.33,Active
+CUST00366,682687809473,Deepa Fernandes,1973-09-02,user366@example.com,Business,660000,BR001,MG Road,Bengaluru,South,2016-11-13,Offline,Savings,Yes,4291.58,Active
+CUST00367,718423289092,Sneha Khan,1978-12-21,user367@example.com,Self-employed,1660000,BR002,Jayanagar,Bengaluru,South,2024-09-23,Online,Savings,Yes,63314.95,Active
+CUST00368,450449799205,Sneha Das,1958-12-06,user368@example.com,Self-employed,490000,BR007,Salt Lake,Kolkata,East,2021-10-15,Online,Savings,Yes,57256.43,Active
+CUST00369,933009077155,Suresh Reddy,1989-07-12,user369@example.com,Student,170000,BR002,Jayanagar,Bengaluru,South,2021-10-01,Online,Savings,Yes,160835.69,Active
+CUST00370,589159949649,Farhan Hegde,1969-12-22,user370@example.com,Retired,860000,BR007,Salt Lake,Kolkata,East,2016-02-22,Online,Current,Yes,9671.5,Closed
+CUST00371,995984519250,Naveen Naik,1978-09-12,user371@example.com,Retired,1770000,BR004,Andheri,Mumbai,West,2016-05-12,Online,Current,Yes,15228.63,Active
+CUST00372,570319440963,Aarav Patil,1976-01-19,user372@example.com,Self-employed,1315000,BR005,Kothrud,Pune,West,2019-04-24,Offline,Savings,Yes,14831.54,Dormant
+CUST00373,591979363867,Vikram Fernandes,1990-09-15,user373@example.com,Business,630000,BR007,Salt Lake,Kolkata,East,2023-01-30,Online,Fixed Deposit,Yes,11372.35,Active
+CUST00374,275652171321,Lakshmi Naik,1964-05-24,user374@example.com,Retired,200000,BR005,Kothrud,Pune,West,2020-04-06,Offline,Fixed Deposit,Yes,80400.29,Active
+CUST00375,595959950216,Bhavana Iyer,1976-10-25,user375@example.com,Self-employed,2355000,BR002,Jayanagar,Bengaluru,South,2020-01-10,Online,Savings,Yes,39334.93,Active
+CUST00376,925746940063,Vikram Sharma,1992-10-01,user376@example.com,Retired,385000,BR008,Anna Nagar,Chennai,South,2025-04-02,Offline,Fixed Deposit,Yes,19002.91,Active
+CUST00377,403386445743,Farhan Das,1986-10-07,user377@example.com,Business,1240000,BR003,Shivamogga Main,Shivamogga,South,2021-07-21,Online,Savings,Yes,34086.4,Active
+CUST00378,957987636625,Deepa Gowda,1987-01-30,user378@example.com,Student,1175000,BR005,Kothrud,Pune,West,2023-05-09,Offline,Savings,Yes,180241.57,Active
+CUST00379,634814910355,Priya Das,1961-07-13,user379@example.com,Student,275000,BR001,MG Road,Bengaluru,South,2024-12-04,Offline,Salary,Yes,30026.68,Active
+CUST00380,364684869097,Suresh Nair,1968-04-07,user380@example.com,Farmer,2420000,BR001,MG Road,Bengaluru,South,2026-08-29,Online,Salary,Yes,66127.79,Dormant
+CUST00381,582215724207,Vikram Fernandes,1994-10-25,user381@example.com,Business,2375000,BR008,Anna Nagar,Chennai,South,2019-08-08,Offline,Salary,Yes,25500.44,Active
+CUST00382,882016836343,Imran Fernandes,1979-04-05,,Retired,1635000,BR003,Shivamogga Main,Shivamogga,South,2026-09-03,Online,Savings,Yes,3079.45,Active
+CUST00383,358925230833,Harini Gupta,1992-10-01,user383@example.com,Self-employed,130000,BR002,Jayanagar,Bengaluru,South,2016-05-06,Offline,Current,Yes,105350.2,Active
+CUST00384,466239227673,Suresh Iyer,1967-10-06,user384@example.com,Retired,1610000,BR006,Connaught Place,Delhi,North,2021-09-17,Online,Salary,Yes,3355.29,Active
+CUST00385,188219282055,Manoj Shetty,1992-02-29,user385@example.com,Student,1625000,BR003,Shivamogga Main,Shivamogga,South,2024-07-19,Online,Savings,Yes,57376.15,Active
+CUST00386,263803069319,Ganesh Naik,1985-11-27,user386@example.com,Business,1920000,BR007,Salt Lake,Kolkata,East,2024-11-14,Offline,Savings,No,38102.68,Active
+CUST00387,521900055512,Vikram Reddy,1956-06-18,user387@example.com,Retired,860000,BR008,Anna Nagar,Chennai,South,2025-08-13,Offline,Fixed Deposit,Yes,18834.69,Dormant
+CUST00388,270484216305,  CHETAN NAIR ,1995-02-11,user388@example.com,Salaried,1185000,BR007,Salt Lake,Kolkata,East,2016-02-03,Offline,Savings,Yes,34655.78,Active
+CUST00389,334962281102,Manoj Kulkarni,1992-06-06,user389@example.com,Self-employed,950000,BR007,Salt Lake,Kolkata,East,2025-08-29,Offline,Current,Yes,5554.55,Active
+CUST00390,555542394193,Sneha Gupta,1995-05-20,user390@example.com,Self-employed,180000,BR007,Salt Lake,Kolkata,East,2020-03-22,Offline,Savings,No,66563.27,Dormant
+CUST00391,462527878842,Vikram Hegde,1963-08-19,user391@example.com,Salaried,425000,BR002,Jayanagar,Bengaluru,South,2016-11-28,Offline,Savings,Yes,64856.49,Dormant
+CUST00392,613431605339,Aarav Khan,1992-03-20,user392@example.com,Salaried,990000,BR004,Andheri,Mumbai,West,2020-07-02,Offline,Salary,Yes,30191.69,Active
+CUST00393,166210246191,Naveen Kulkarni,1959-01-31,user393@example.com,Student,1855000,BR007,Salt Lake,Kolkata,East,2020-10-07,Online,Savings,Yes,8332.75,Active
+CUST00394,527006264991,Imran Patil,1968-05-14,user394@example.com,Business,730000,BR001,MG Road,Bengaluru,South,2016-04-24,Offline,Savings,Yes,103245.18,Active
+CUST00395,949994808961,Meera Fernandes,1957-09-20,,Retired,1620000,BR002,Jayanagar,Bengaluru,South,2021-01-15,Online,Current,Yes,54098.14,Active
+CUST00396,124462084974,Pooja Nair,1975-01-02,user396@example.com,Retired,1200000,BR005,Kothrud,Pune,West,2024-02-15,Online,Current,Yes,215168.3,Closed
+CUST00397,734648396163,Ananya Rao,1984-04-17,user397@example.com,Farmer,2275000,BR008,Anna Nagar,Chennai,South,2021-06-27,Offline,Savings,No,62738.27,Active
+CUST00398,625619734196,Naveen Hegde,1988-02-27,user398@example.com,Student,655000,BR001,MG Road,Bengaluru,South,2018-08-15,Offline,Savings,Yes,13622.6,Active
+CUST00399,427928307068,Imran Khan,1966-01-12,user399@example.com,Salaried,1675000,BR008,Anna Nagar,Chennai,South,2021-02-14,Online,Savings,Yes,24135.62,Dormant
+CUST00400,528437913341,Priya Patil,1989-03-15,user400@example.com,Student,1840000,BR007,Salt Lake,Kolkata,East,2025-12-19,Online,Savings,No,21334.01,Active
+CUST00401,690210202253,Kiran Patil,1975-10-03,user401@example.com,Business,350000,BR001,MG Road,Bengaluru,South,2017-10-19,Offline,Savings,Yes,154479.41,Active
+CUST00402,910664407007,  VIKRAM IYER ,1971-04-14,user402@example.com,Salaried,2345000,BR004,Andheri,Mumbai,West,2026-01-28,Online,Savings,Yes,16908.46,Active
+CUST00403,978518948769,Deepa Reddy,1981-05-20,user403@example.com,Business,2290000,BR003,Shivamogga Main,Shivamogga,South,2016-06-19,Online,Savings,Yes,73780.22,Active
+CUST00404,633523151180,Ganesh Bhat,1983-10-02,user404@example.com,Retired,1310000,BR001,MG Road,Bengaluru,South,2024-07-30,Online,Current,No,35748.87,Active
+CUST00405,397295152191,Ananya Iyer,1996-03-12,,Self-employed,695000,BR001,MG Road,Bengaluru,South,2021-03-26,Online,Savings,Yes,150766.92,Active
+CUST00406,634447845982,Arjun Iyer,1969-10-08,user406@example.com,Farmer,2270000,BR004,Andheri,Mumbai,West,2018-09-09,Offline,Current,Yes,22472.87,Active
+CUST00407,525326422970,Divya Kulkarni,1978-04-24,user407@example.com,Salaried,275000,BR001,MG Road,Bengaluru,South,2022-06-25,Offline,Fixed Deposit,Yes,114486.98,Active
+CUST00408,835883073006,Vikram Gowda,1996-03-24,user408@example.com,Student,1145000,BR003,Shivamogga Main,Shivamogga,South,2016-05-22,Offline,Savings,Yes,11574.71,Active
+CUST00409,979090220563,Priya Rao,1975-10-28,user409@example.com,Farmer,1620000,BR008,Anna Nagar,Chennai,South,2023-08-12,Offline,Salary,Yes,20172.36,Active
+CUST00410,896305476639,Sneha Gowda,1983-08-04,user410@example.com,Business,915000,BR004,Andheri,Mumbai,West,2017-10-29,Offline,Savings,Yes,48914.0,Active
+CUST00411,686788125561,Suresh Das,1961-08-12,user411@example.com,Business,1415000,BR005,Kothrud,Pune,West,2018-04-07,Offline,Current,Yes,125859.35,Closed
+CUST00412,750232365798,Ananya Gupta,1963-12-27,user412@example.com,Self-employed,965000,BR006,Connaught Place,Delhi,North,2019-05-20,Offline,Savings,Yes,146055.34,Active
+CUST00413,828273518134,Imran Hegde,1962-04-12,user413@example.com,Student,1715000,BR007,Salt Lake,Kolkata,East,2022-05-16,Online,Salary,No,14076.44,Active
+CUST00414,190310715647,Imran Fernandes,1963-04-07,user414@example.com,Self-employed,1615000,BR004,Andheri,Mumbai,West,2023-12-24,Offline,Savings,Yes,109766.87,Active
+CUST00415,570912023998,Aarav Reddy,1962-10-24,user415@example.com,Farmer,2450000,BR004,Andheri,Mumbai,West,2021-05-16,Online,Savings,Yes,5984.1,Active
+CUST00416,299551475357,Bhavana Kulkarni,1975-06-19,user416@example.com,Self-employed,285000,BR004,Andheri,Mumbai,West,2021-11-04,Online,Salary,Yes,16620.52,Dormant
+CUST00417,383683812395,Pooja Fernandes,1981-11-23,user417@example.com,Business,955000,BR006,Connaught Place,Delhi,North,2022-02-17,Online,Current,No,11265.01,Active
+CUST00418,458110524275,Ganesh Nair,1987-08-17,user418@example.com,Retired,1075000,BR008,Anna Nagar,Chennai,South,2019-09-11,Online,Savings,Yes,36151.65,Active
+CUST00419,599125280348,  IMRAN DAS ,1976-04-02,user419@example.com,Business,1130000,BR008,Anna Nagar,Chennai,South,2026-02-05,Online,Savings,No,15683.8,Active
+CUST00420,470770979513,Kiran Patil,1979-09-12,user420@example.com,Farmer,1210000,BR006,connaught place,Delhi,North,2020-09-16,Online,Salary,Yes,31329.98,Active
+CUST00421,406571012708,Kavya Naik,1972-02-25,user421@example.com,Retired,1765000,BR006,Connaught Place,Delhi,North,2021-02-14,Online,Savings,Yes,13357.79,Active
+CUST00422,563134588274,Divya Shetty,1971-02-28,user422@example.com,Farmer,605000,BR002,Jayanagar,Bengaluru,South,2016-08-07,Online,Savings,Yes,27510.15,Active
+CUST00423,615747860109,Rahul Rao,1989-02-21,user423@example.com,Retired,2055000,BR008,Anna Nagar,Chennai,South,2026-07-01,Offline,Salary,Yes,27202.04,Active
+CUST00424,920422004102,Imran Gowda,1974-03-27,user424@example.com,Business,900000,BR006,Connaught Place,Delhi,North,2019-03-19,Offline,Current,Yes,22627.49,Active
+CUST00425,158151362046,Priya Fernandes,1981-04-30,user425@example.com,Retired,2455000,BR005,Kothrud,Pune,West,2022-04-25,Online,Salary,No,145857.24,Active
+CUST00426,346316204099,Kiran Reddy,1978-12-23,user426@example.com,Self-employed,1535000,BR007,Salt Lake,Kolkata,East,2016-06-05,Offline,Savings,Yes,43573.92,Closed
+CUST00427,175806791671,Farhan Gowda,1964-03-27,user427@example.com,Student,1120000,BR007,Salt Lake,Kolkata,East,2021-05-14,Online,Current,Yes,18739.0,Active
+CUST00428,145748937891,Pooja Gupta,1972-06-13,user428@example.com,Retired,1590000,BR008,Anna Nagar,Chennai,South,2016-07-17,Offline,Salary,Yes,225560.42,Active
+CUST00429,133304178029,Naveen Bhat,1955-05-02,user429@example.com,Student,1295000,BR005,Kothrud,Pune,West,2019-07-11,Offline,Savings,Yes,33975.67,Active
+CUST00430,374661490981,Arjun Hegde,1986-05-31,user430@example.com,Retired,1995000,BR008,Anna Nagar,Chennai,South,2022-10-11,Offline,Salary,Yes,30050.44,Active
+CUST00431,782987331574,Priya Patil,1986-05-04,user431@example.com,Self-employed,1975000,BR002,Jayanagar,Bengaluru,South,2023-10-29,Offline,Savings,No,59127.44,Active
+CUST00432,362647482251,Meera Gupta,1958-06-07,user432@example.com,Salaried,305000,BR002,Jayanagar,Bengaluru,South,2023-04-09,Offline,Savings,Yes,75691.39,Active
+CUST00433,620233157780,Manoj Fernandes,1993-05-21,user433@example.com,Student,290000,BR006,Connaught Place,Delhi,North,2023-12-16,Online,Savings,Yes,69678.42,Active
+CUST00434,227429355441,Meera Khan,1992-08-11,user434@example.com,Self-employed,815000,BR003,Shivamogga Main,Shivamogga,South,2018-10-29,Online,Savings,Yes,14385.29,Active
+CUST00435,612037258811,Farhan Sharma,1986-04-03,user435@example.com,Student,250000,BR004,Andheri,Mumbai,West,2024-11-30,Online,Current,Yes,43351.31,Active
+CUST00436,382177053424,Kiran Reddy,1995-10-07,user436@example.com,Business,2375000,BR004,Andheri,Mumbai,West,2023-05-28,Online,Savings,Yes,100719.03,Closed
+CUST00437,507020728093,Ananya Gupta,1969-06-22,user437@example.com,Farmer,945000,BR002,Jayanagar,Bengaluru,South,2022-05-03,Online,Savings,Yes,14235.23,Active
+CUST00438,766440579767,  IMRAN RAO ,1975-07-31,user438@example.com,Retired,1395000,BR007,Salt Lake,Kolkata,East,2019-10-09,Online,Current,Yes,75030.66,Active
+CUST00439,889191331391,Bhavana Kulkarni,1969-11-23,,Retired,1265000,BR007,Salt Lake,Kolkata,East,2017-12-24,Online,Salary,Yes,20713.37,Closed
+CUST00440,955190406827,Divya Rao,1982-08-25,user440@example.com,Student,875000,BR004,Andheri,Mumbai,West,2015-06-23,Offline,Savings,Yes,16011.92,Active
+CUST00441,279612530880,  SURESH SHARMA ,1988-02-28,user441@example.com,Farmer,2040000,BR004,Andheri,Mumbai,West,2024-12-14,Offline,Savings,Yes,24785.16,Active
+CUST00442,443445860556,Pooja Sharma,1982-04-11,user442@example.com,Salaried,1740000,BR004,Andheri,Mumbai,West,2019-12-28,Offline,Savings,Yes,16691.07,Active
+CUST00443,736119440405,Pooja Reddy,1958-07-04,user443@example.com,Retired,1265000,BR004,Andheri,Mumbai,West,2026-05-19,Online,Savings,Yes,120375.71,Active
+CUST00444,732700038683,Kavya Fernandes,1976-02-12,,Student,1210000,BR007,Salt Lake,Kolkata,East,2018-10-06,Offline,Savings,Yes,216721.0,Active
+CUST00445,516432181410,Chetan Patil,1975-10-19,user445@example.com,Business,130000,BR005,Kothrud,Pune,West,2023-07-14,Online,Savings,Yes,77666.48,Active
+CUST00446,317819329568,Lakshmi Fernandes,1976-12-16,user446@example.com,Business,615000,BR006,Connaught Place,Delhi,North,2023-08-13,Online,Fixed Deposit,Yes,236406.33,Dormant
+CUST00447,748866464070,Kavya Naik,1984-03-13,user447@example.com,Salaried,1905000,BR006,Connaught Place,Delhi,North,2016-04-17,Offline,Savings,Yes,50693.23,Active
+CUST00448,368981957930,Sneha Bhat,1966-02-05,user448@example.com,Student,1925000,BR003,Shivamogga Main,Shivamogga,South,2020-09-14,Offline,Fixed Deposit,Yes,161614.77,Active
+CUST00449,864941841452,Naveen Reddy,1992-03-21,user449@example.com,Self-employed,2345000,BR007,Salt Lake,Kolkata,East,2018-09-20,Offline,Current,Yes,5226.02,Active
+CUST00450,434030261940,Kavya Nair,1996-09-19,user450@example.com,Student,1460000,BR005,Kothrud,Pune,West,2019-09-13,Offline,Current,Yes,29718.95,Active
+CUST00451,855271258456,Lakshmi Patil,1963-05-12,user451@example.com,Salaried,2035000,BR003,Shivamogga Main,Shivamogga,South,2023-05-28,Offline,Savings,Yes,3789.56,Dormant
+CUST00452,987342011216,Ganesh Gupta,1993-12-14,user452@example.com,Student,1840000,BR008,anna nagar,Chennai,South,2017-06-13,Offline,Savings,Yes,139450.89,Active
+CUST00453,972398288617,Ananya Shetty,1990-07-08,user453@example.com,Student,980000,BR004,Andheri,Mumbai,West,2026-09-18,Online,Current,No,4827.15,Active
+CUST00454,722700869939,  IMRAN IYER ,1971-12-23,user454@example.com,Business,185000,BR006,Connaught Place,Delhi,North,2023-12-09,Online,Fixed Deposit,No,137946.18,Active
+CUST00455,146311066182,  GANESH IYER ,1982-09-27,user455@example.com,Farmer,160000,BR006,Connaught Place,Delhi,North,2025-02-19,Online,Salary,Yes,222632.96,Active
+CUST00456,685606781064,Joseph Kulkarni,1982-03-21,user456@example.com,Self-employed,2310000,BR008,Anna Nagar,Chennai,South,2020-03-28,Offline,Salary,Yes,53128.43,Active
+CUST00457,827689342568,Kiran Hegde,1994-01-07,user457@example.com,Self-employed,1520000,BR004,Andheri,Mumbai,West,2018-03-18,Offline,Current,No,174137.16,Active
+CUST00458,174606033855,Manoj Shetty,1965-12-01,user458@example.com,Farmer,2430000,BR008,Anna Nagar,Chennai,South,2020-05-27,Online,Salary,Yes,27508.65,Active
+CUST00459,810842688886,Joseph Khan,1984-11-07,user459@example.com,Retired,285000,BR008,Anna Nagar,Chennai,South,2017-10-05,Online,Savings,Yes,53986.86,Active
+CUST00460,114350478636,Vikram Fernandes,1965-01-10,user460@example.com,Retired,1060000,BR007,Salt Lake,Kolkata,East,2020-03-26,Online,Savings,Yes,14315.65,Active
+CUST00461,563210400205,Kiran Rao,1981-06-20,user461@example.com,Retired,1815000,BR005,Kothrud,Pune,West,2016-05-21,Offline,Salary,No,45438.39,Active
+CUST00462,640402796396,Kiran Rao,1961-06-28,user462@example.com,Self-employed,205000,BR008,Anna Nagar,Chennai,South,2022-02-01,Offline,Savings,Yes,46418.3,Active
+CUST00463,572899688547,Vikram Shetty,1983-04-23,user463@example.com,Business,2290000,BR005,Kothrud,Pune,West,2025-09-23,Offline,Savings,Yes,298143.66,Active
+CUST00464,499263542423,Vikram Sharma,1987-08-18,user464@example.com,Self-employed,1330000,BR003,Shivamogga Main,Shivamogga,South,2025-12-07,Online,Fixed Deposit,Yes,24445.2,Active
+CUST00465,606070444418,Harini Hegde,1959-05-14,user465@example.com,Business,1595000,BR004,Andheri,Mumbai,West,2023-10-31,Online,Salary,Yes,4698.46,Active
+CUST00466,270541592056,Harini Nair,1991-01-30,user466@example.com,Business,1080000,BR004,Andheri,Mumbai,West,2019-11-22,Offline,Salary,Yes,139906.08,Active
+CUST00467,295143931370,Deepa Sharma,1976-04-03,user467@example.com,Student,745000,BR002,Jayanagar,Bengaluru,South,2022-12-22,Online,Savings,No,34113.99,Active
+CUST00468,674382277186,  DEEPA FERNANDES ,1993-10-18,user468@example.com,Self-employed,1830000,BR002,Jayanagar,Bengaluru,South,2025-05-26,Offline,Savings,Yes,89691.0,Active
+CUST00469,817111249233,Rahul Naik,1990-08-19,user469@example.com,Self-employed,2445000,BR005,Kothrud,Pune,West,2017-02-13,Offline,Savings,No,139185.26,Active
+CUST00470,775469860518,Kiran Rao,1976-11-30,user470@example.com,Self-employed,2415000,BR007,Salt Lake,Kolkata,East,2026-11-21,Online,Salary,Yes,31824.27,Active
+CUST00471,952714959642,Ananya Nair,1958-12-09,user471@example.com,Student,1800000,BR004,Andheri,Mumbai,West,2018-08-13,Offline,Salary,Yes,178604.66,Closed
+CUST00472,613177714207,Harini Bhat,1986-03-07,user472@example.com,Salaried,725000,BR003,Shivamogga Main,Shivamogga,South,2025-12-31,Online,Fixed Deposit,No,79094.18,Active
+CUST00473,751679795363,Chetan Reddy,1960-10-06,user473@example.com,Farmer,1850000,BR006,Connaught Place,Delhi,North,2021-03-22,Offline,Savings,Yes,23878.8,Active
+CUST00474,453340068343,Pooja Reddy,1983-05-27,user474@example.com,Business,925000,BR002,Jayanagar,Bengaluru,South,2021-01-15,Online,Savings,Yes,161395.7,Active
+CUST00475,369946052512,Aarav Iyer,1960-08-03,user475@example.com,Business,2340000,BR002,Jayanagar,Bengaluru,South,2021-01-21,Online,Current,Yes,73427.76,Active
+CUST00476,405314892324,Bhavana Fernandes,1959-09-17,user476@example.com,Farmer,1910000,BR004,Andheri,Mumbai,West,2023-06-29,Offline,Savings,Yes,43148.7,Dormant
+CUST00477,597707816158,Ganesh Shetty,1969-04-07,user477@example.com,Student,1340000,BR001,MG Road,Bengaluru,South,2018-10-30,Offline,Savings,Yes,44969.04,Active
+CUST00478,925681106315,Priya Nair,1971-12-29,user478@example.com,Student,1925000,BR003,Shivamogga Main,Shivamogga,South,2018-03-14,Offline,Savings,No,31917.87,Active
+CUST00479,724766165589,Kavya Bhat,1974-03-10,user479@example.com,Farmer,2280000,BR005,Kothrud,Pune,West,2021-03-09,Online,Salary,No,92651.82,Active
+CUST00480,837060762325,Meera Rao,1996-10-29,user480@example.com,Retired,605000,BR007,Salt Lake,Kolkata,East,2026-05-30,Offline,Savings,Yes,124907.73,Closed
+CUST00481,470994934123,Joseph Das,1985-09-07,user481@example.com,Salaried,1055000,BR004,Andheri,Mumbai,West,2026-11-05,Online,Current,No,120246.58,Active
+CUST00482,641289144833,Ananya Gupta,1962-08-25,user482@example.com,Farmer,1355000,BR008,Anna Nagar,Chennai,South,2023-07-03,Online,Savings,No,23154.05,Active
+CUST00483,460137100173,Joseph Fernandes,1996-09-04,user483@example.com,Farmer,135000,BR004,Andheri,Mumbai,West,2021-11-02,Offline,Current,Yes,48784.89,Active
+CUST00484,633356940935,Kavya Shetty,1994-12-06,user484@example.com,Student,435000,BR001,MG Road,Bengaluru,South,2022-11-04,Offline,Savings,Yes,67267.82,Active
+CUST00485,487458104455,Meera Fernandes,1971-05-08,user485@example.com,Farmer,2030000,BR006,Connaught Place,Delhi,North,2021-09-17,Online,Savings,Yes,30430.18,Active
+CUST00486,386894505438,Vikram Reddy,1967-10-12,user486@example.com,Self-employed,800000,BR002,Jayanagar,Bengaluru,South,2019-04-02,Online,Savings,Yes,10097.48,Dormant
+CUST00487,406404422214,Meera Nair,1977-07-06,user487@example.com,Farmer,1400000,BR006,Connaught Place,Delhi,North,2023-12-20,Offline,Salary,Yes,26917.37,Active
+CUST00488,756615974502,Aarav Gupta,1967-08-29,user488@example.com,Farmer,1910000,BR008,Anna Nagar,Chennai,South,2021-06-29,Online,Salary,Yes,3241.94,Active
+CUST00489,711071920529,Farhan Naik,1982-05-31,,Business,2495000,BR002,Jayanagar,Bengaluru,South,2026-04-08,Online,Fixed Deposit,Yes,23574.09,Active
+CUST00490,666979281770,Vikram Iyer,1974-02-10,user490@example.com,Student,750000,BR004,Andheri,Mumbai,West,2022-07-16,Online,Savings,Yes,26252.07,Active
+CUST00491,310230327999,Ananya Rao,1964-07-05,user491@example.com,Salaried,365000,BR001,MG Road,Bengaluru,South,2022-03-19,Online,Savings,Yes,90598.46,Active
+CUST00492,362360709927,Chetan Kulkarni,1988-04-29,user492@example.com,Business,1730000,BR006,Connaught Place,Delhi,North,2023-02-08,Offline,Savings,Yes,58285.34,Active
+CUST00493,549769295925,Rahul Reddy,1996-07-07,user493@example.com,Business,230000,BR004,Andheri,Mumbai,West,2024-12-30,Online,Fixed Deposit,Yes,12119.62,Active
+CUST00494,711983781912,Vikram Khan,1975-02-12,user494@example.com,Business,1650000,BR006,Connaught Place,Delhi,North,2023-03-18,Online,Savings,Yes,35658.7,Active
+CUST00495,365249297449,Naveen Gowda,1988-09-03,user495@example.com,Retired,1900000,BR003,shivamogga main,Shivamogga,South,2024-10-26,Online,Current,Yes,37958.19,Active
+CUST00496,622657187359,Joseph Khan,1968-04-17,user496@example.com,Farmer,2490000,BR005,kothrud,Pune,West,2019-12-10,Offline,Current,Yes,5574.62,Active
+CUST00497,884458179683,Suresh Das,1986-08-24,user497@example.com,Salaried,2225000,BR006,Connaught Place,Delhi,North,2016-11-12,Offline,Savings,Yes,14474.5,Dormant
+CUST00498,591734333317,Ganesh Patil,1979-02-08,user498@example.com,Farmer,2345000,BR005,Kothrud,Pune,West,2015-05-09,Offline,Salary,No,62775.29,Active
+CUST00499,120585489939,Farhan Bhat,1967-01-21,user499@example.com,Business,2425000,BR004,Andheri,Mumbai,West,2022-04-10,Online,Current,No,33811.24,Active
+CUST00500,422522208302,Manoj Patil,1980-07-21,user500@example.com,Retired,600000,BR003,Shivamogga Main,Shivamogga,South,2019-03-28,Offline,Salary,Yes,42964.57,Active
+CUST00501,543333380796,Aarav Shetty,1955-12-06,user501@example.com,Self-employed,1655000,BR007,Salt Lake,Kolkata,East,2023-08-12,Online,Savings,Yes,66988.71,Dormant
+CUST00502,369259175565,Vikram Gowda,1976-07-20,user502@example.com,Farmer,1725000,BR004,Andheri,Mumbai,West,2018-02-14,Offline,Salary,Yes,39200.32,Active
+CUST00503,827164617915,Ananya Shetty,1977-12-12,user503@example.com,Farmer,695000,BR005,Kothrud,Pune,West,2017-04-20,Offline,Savings,Yes,111706.87,Active
+CUST00504,506224688058,Bhavana Naik,1965-01-26,user504@example.com,Salaried,1665000,BR003,Shivamogga Main,Shivamogga,South,2017-06-21,Online,Fixed Deposit,Yes,12739.29,Active
+CUST00505,707623027059,Imran Patil,1995-01-23,user505@example.com,Farmer,2195000,BR007,Salt Lake,Kolkata,East,2018-05-15,Offline,Savings,Yes,17828.97,Active
+CUST00506,480237414389,Manoj Naik,1980-12-02,user506@example.com,Student,1205000,BR002,Jayanagar,Bengaluru,South,2017-07-16,Offline,Salary,Yes,11133.66,Active
+CUST00507,704499189734,Sneha Kulkarni,1972-03-10,user507@example.com,Student,1465000,BR003,Shivamogga Main,Shivamogga,South,2020-07-07,Offline,Savings,Yes,56155.78,Active
+CUST00508,487967794459,Joseph Iyer,1971-03-24,user508@example.com,Farmer,1040000,BR002,Jayanagar,Bengaluru,South,2020-04-10,Online,Fixed Deposit,Yes,78900.13,Active
+CUST00509,601234945339,Chetan Gupta,1992-02-19,user509@example.com,Student,1070000,BR004,Andheri,Mumbai,West,2019-09-23,Online,Salary,Yes,47457.8,Active
+CUST00510,436171026274,Sneha Patil,1971-05-21,user510@example.com,Business,2035000,BR001,MG Road,Bengaluru,South,2018-04-18,Online,Savings,Yes,91047.57,Active
+CUST00511,354482841033,Meera Gupta,1990-01-19,user511@example.com,Business,145000,BR006,Connaught Place,Delhi,North,2024-12-16,Online,Savings,Yes,26678.64,Active
+CUST00512,890792195524,Manoj Khan,1974-01-02,user512@example.com,Salaried,680000,BR005,Kothrud,Pune,West,2020-02-06,Offline,Savings,Yes,12822.66,Active
+CUST00513,444424526913,Pooja Gowda,1969-01-18,user513@example.com,Salaried,315000,BR008,Anna Nagar,Chennai,South,2025-09-15,Online,Savings,Yes,12521.33,Active
+CUST00514,916557269948,Imran Rao,1962-04-20,user514@example.com,Salaried,735000,BR004,Andheri,Mumbai,West,2021-04-30,Online,Savings,Yes,46854.55,Active
+CUST00515,859187823548,Meera Sharma,1959-03-08,user515@example.com,Self-employed,1030000,BR001,MG Road,Bengaluru,South,2022-01-21,Offline,Savings,Yes,11323.9,Active
+CUST00516,311248610042,Joseph Shetty,1981-05-04,user516@example.com,Self-employed,355000,BR003,Shivamogga Main,Shivamogga,South,2015-07-14,Offline,Savings,No,99799.81,Active
+CUST00517,912678183898,Farhan Nair,1978-02-28,user517@example.com,Retired,2310000,BR003,Shivamogga Main,Shivamogga,South,2026-04-02,Offline,Current,Yes,114801.52,Active
+CUST00518,402727327810,Divya Reddy,1980-06-06,user518@example.com,Salaried,1395000,BR002,Jayanagar,Bengaluru,South,2018-06-02,Offline,Savings,Yes,13165.94,Active
+CUST00519,747357163267,Harini Patil,1980-11-10,user519@example.com,Student,1780000,BR002,Jayanagar,Bengaluru,South,2021-04-13,Online,Savings,Yes,176527.51,Active
+CUST00520,937418150636,Kavya Hegde,1993-06-11,user520@example.com,Student,1415000,BR007,Salt Lake,Kolkata,East,2024-03-04,Online,Current,Yes,18062.58,Active
+CUST00521,755088327187,Priya Sharma,1986-05-22,user521@example.com,Student,2355000,BR001,MG Road,Bengaluru,South,2020-06-28,Offline,Savings,No,33813.42,Active
+CUST00522,422956275865,Manoj Bhat,1958-11-07,user522@example.com,Farmer,1665000,BR008,Anna Nagar,Chennai,South,2017-06-12,Online,Savings,No,33557.85,Active
+CUST00523,496114023998,Meera Shetty,1956-09-19,user523@example.com,Salaried,2185000,BR005,Kothrud,Pune,West,2025-03-12,Online,Fixed Deposit,Yes,23933.99,Active
+CUST00524,431483177363,Meera Reddy,1993-12-08,user524@example.com,Salaried,880000,BR001,MG Road,Bengaluru,South,2019-09-29,Online,Salary,Yes,116877.27,Active
+CUST00525,877449847333,Lakshmi Reddy,1992-04-03,user525@example.com,Student,1335000,BR005,Kothrud,Pune,West,2019-02-16,Online,Salary,Yes,48137.37,Closed
+CUST00526,239733046225,Vikram Gupta,1991-12-02,user526@example.com,Self-employed,2020000,BR006,Connaught Place,Delhi,North,2023-09-23,Online,Salary,Yes,293810.48,Active
+CUST00527,148422798459,Aarav Nair,1977-05-27,user527@example.com,Business,1740000,BR008,anna nagar,Chennai,South,2018-04-23,Offline,Savings,No,2108.78,Active
+CUST00528,160019139722,Bhavana Sharma,1973-11-06,user528@example.com,Salaried,1065000,BR004,Andheri,Mumbai,West,2019-03-18,Offline,Salary,Yes,142435.49,Active
+CUST00529,420204238564,Bhavana Naik,1973-05-29,user529@example.com,Farmer,570000,BR008,Anna Nagar,Chennai,South,2024-04-14,Online,Salary,Yes,40460.45,Closed
+CUST00530,800622035522,Lakshmi Fernandes,1983-06-12,user530@example.com,Self-employed,160000,BR005,Kothrud,Pune,West,2024-10-23,Online,Current,No,50959.28,Dormant
+CUST00531,928363733258,Meera Shetty,1981-01-26,user531@example.com,Student,435000,BR008,Anna Nagar,Chennai,South,2026-04-16,Offline,Current,No,10482.27,Active
+CUST00532,213777457648,Manoj Gupta,1971-10-22,user532@example.com,Self-employed,735000,BR007,Salt Lake,Kolkata,East,2015-03-04,Offline,Savings,Yes,41180.71,Active
+CUST00533,116633204627,Imran Kulkarni,1965-11-06,user533@example.com,Self-employed,1115000,BR003,Shivamogga Main,Shivamogga,South,2024-08-23,Online,Savings,Yes,152720.83,Active
+CUST00534,411703232379,Lakshmi Iyer,1977-08-14,user534@example.com,Farmer,640000,BR002,Jayanagar,Bengaluru,South,2017-10-31,Online,Current,Yes,7642.39,Active
+CUST00535,626002054624,Pooja Gowda,1988-04-19,user535@example.com,Business,1490000,BR007,Salt Lake,Kolkata,East,2015-07-27,Offline,Fixed Deposit,Yes,306830.86,Active
+CUST00536,475553953855,Kiran Khan,1958-09-21,user536@example.com,Salaried,480000,BR001,MG Road,Bengaluru,South,2021-03-02,Offline,Current,Yes,9124.28,Active
+CUST00537,375098568281,Kavya Reddy,1977-01-10,user537@example.com,Self-employed,2445000,BR007,Salt Lake,Kolkata,East,2017-04-04,Offline,Savings,Yes,32844.76,Active
+CUST00538,226605882836,Harini Rao,1960-04-04,user538@example.com,Salaried,610000,BR003,Shivamogga Main,Shivamogga,South,2015-09-15,Offline,Fixed Deposit,Yes,53759.74,Active
+CUST00539,172250436572,Naveen Nair,1960-02-24,user539@example.com,Business,355000,BR004,Andheri,Mumbai,West,2023-03-09,Offline,Savings,Yes,20347.54,Active
+CUST00540,638591937347,Harini Bhat,1977-12-30,user540@example.com,Salaried,1610000,BR008,Anna Nagar,Chennai,South,2024-10-12,Offline,Fixed Deposit,Yes,122935.49,Active
+CUST00541,731678373015,Deepa Reddy,1994-08-08,user541@example.com,Farmer,1075000,BR008,Anna Nagar,Chennai,South,2024-09-20,Online,Current,Yes,16561.53,Active
+CUST00542,854322725516,  NAVEEN KHAN ,1982-02-02,user542@example.com,Business,1035000,BR007,Salt Lake,Kolkata,East,2021-08-01,Offline,Current,No,20812.13,Active
+CUST00543,263439006465,Kavya Das,1960-06-26,user543@example.com,Salaried,1105000,BR003,Shivamogga Main,Shivamogga,South,2022-01-19,Online,Current,Yes,22670.26,Active
+CUST00544,989699029003,Farhan Shetty,1980-09-29,user544@example.com,Student,235000,BR005,Kothrud,Pune,West,2016-09-04,Offline,Savings,Yes,155312.31,Active
+CUST00545,191499276830,Bhavana Bhat,1981-07-08,user545@example.com,Farmer,455000,BR003,Shivamogga Main,Shivamogga,South,2022-05-01,Online,Current,Yes,96899.28,Active
+CUST00546,374851785492,Pooja Sharma,1958-02-11,user546@example.com,Farmer,1380000,BR006,Connaught Place,Delhi,North,2015-05-14,Offline,Salary,Yes,49892.03,Active
+CUST00547,710394101616,  VIKRAM BHAT ,1992-10-25,user547@example.com,Self-employed,1970000,BR008,Anna Nagar,Chennai,South,2017-09-21,Offline,Current,Yes,31793.95,Active
+CUST00548,558549792976,Farhan Das,1966-08-25,user548@example.com,Student,810000,BR001,MG Road,Bengaluru,South,2016-03-06,Offline,Savings,Yes,42730.61,Active
+CUST00549,755439143467,Imran Nair,1984-12-22,user549@example.com,Business,355000,BR007,Salt Lake,Kolkata,East,2025-01-08,Online,Savings,Yes,20419.77,Active
+CUST00550,782001038753,Arjun Das,1986-03-05,user550@example.com,Salaried,990000,BR004,Andheri,Mumbai,West,2019-08-14,Online,Fixed Deposit,Yes,10715.21,Active
+CUST00551,951372843466,Naveen Kulkarni,1984-05-24,user551@example.com,Retired,635000,BR005,Kothrud,Pune,West,2025-03-08,Online,Savings,No,65615.81,Active
+CUST00552,518856259659,Ganesh Gupta,1994-01-07,user552@example.com,Farmer,190000,BR003,shivamogga main,Shivamogga,South,2021-11-21,Online,Savings,Yes,33293.33,Active
+CUST00553,428318986734,Kavya Khan,1970-11-24,user553@example.com,Self-employed,1095000,BR002,Jayanagar,Bengaluru,South,2016-11-19,Offline,Savings,Yes,72351.54,Active
+CUST00554,747939482105,  HARINI REDDY ,1981-08-24,user554@example.com,Salaried,255000,BR007,Salt Lake,Kolkata,East,2018-12-18,Online,Current,Yes,179070.17,Active
+CUST00555,572403587152,Divya Gowda,1965-02-27,user555@example.com,Student,645000,BR002,Jayanagar,Bengaluru,South,2021-03-06,Offline,Current,Yes,17879.04,Active
+CUST00556,724081856069,Suresh Hegde,1959-03-25,user556@example.com,Self-employed,295000,BR005,Kothrud,Pune,West,2015-01-26,Online,Fixed Deposit,Yes,15424.23,Active
+CUST00557,167091801483,Manoj Nair,1974-03-13,user557@example.com,Student,1610000,BR001,MG Road,Bengaluru,South,2025-08-23,Online,Savings,Yes,34569.03,Active
+CUST00558,210552841781,Aarav Hegde,1977-07-27,user558@example.com,Retired,775000,BR004,Andheri,Mumbai,West,2026-10-13,Online,Savings,Yes,52867.65,Active
+CUST00559,941588491630,Manoj Rao,1986-11-09,user559@example.com,Retired,1980000,BR006,Connaught Place,Delhi,North,2021-10-02,Online,Savings,Yes,48120.29,Dormant
+CUST00560,788087209613,Lakshmi Iyer,1977-05-01,user560@example.com,Student,1755000,BR003,Shivamogga Main,Shivamogga,South,2023-01-05,Online,Current,Yes,14380.74,Active
+CUST00561,388669155156,Suresh Bhat,1995-11-01,user561@example.com,Retired,1915000,BR003,Shivamogga Main,Shivamogga,South,2020-12-13,Offline,Salary,Yes,18149.29,Active
+CUST00562,188735863186,Lakshmi Bhat,1959-12-11,user562@example.com,Self-employed,535000,BR006,Connaught Place,Delhi,North,2021-06-20,Offline,Savings,Yes,22622.98,Active
+CUST00563,362667560128,Harini Rao,1964-09-30,,Farmer,470000,BR008,Anna Nagar,Chennai,South,2015-12-02,Online,Current,Yes,25374.31,Active
+CUST00564,706336912249,Naveen Nair,1961-05-26,user564@example.com,Self-employed,1750000,BR002,Jayanagar,Bengaluru,South,2021-01-26,Offline,Savings,Yes,26244.67,Active
+CUST00565,272121093022,Bhavana Khan,1962-10-10,user565@example.com,Retired,630000,BR005,Kothrud,Pune,West,2021-12-20,Online,Current,Yes,25003.45,Active
+CUST00566,546688090938,Rahul Bhat,1990-02-04,user566@example.com,Student,1025000,BR003,Shivamogga Main,Shivamogga,South,2023-06-07,Offline,Savings,Yes,29315.53,Active
+CUST00567,857849142762,Lakshmi Bhat,1989-05-24,user567@example.com,Retired,2420000,BR001,MG Road,Bengaluru,South,2015-08-05,Offline,Salary,Yes,42582.27,Active
+CUST00568,617946475170,Kiran Nair,1975-10-05,user568@example.com,Farmer,1640000,BR007,Salt Lake,Kolkata,East,2015-02-18,Offline,Salary,Yes,13717.53,Active
+CUST00569,135610687504,Meera Kulkarni,1988-03-19,user569@example.com,Business,690000,BR001,MG Road,Bengaluru,South,2017-09-21,Offline,Savings,Yes,238191.62,Active
+CUST00570,414526795461,Chetan Hegde,1991-02-20,user570@example.com,Business,385000,BR005,Kothrud,Pune,West,2015-02-22,Offline,Current,Yes,27742.11,Active
+CUST00571,412273997497,Manoj Fernandes,1968-06-14,user571@example.com,Self-employed,1695000,BR001,MG Road,Bengaluru,South,2017-09-24,Offline,Fixed Deposit,Yes,17032.07,Active
+CUST00572,179259461026,Aarav Patil,1962-08-29,user572@example.com,Farmer,1825000,BR003,Shivamogga Main,Shivamogga,South,2020-05-25,Offline,Current,Yes,19380.75,Active
+CUST00573,356355366221,Bhavana Bhat,1961-08-24,user573@example.com,Retired,1255000,BR007,Salt Lake,Kolkata,East,2024-07-12,Online,Savings,Yes,161475.46,Active
+CUST00574,391730976567,Joseph Bhat,1962-02-06,user574@example.com,Self-employed,505000,BR005,Kothrud,Pune,West,2015-03-16,Offline,Salary,Yes,14690.59,Active
+CUST00575,970967089400,Imran Bhat,1990-03-18,user575@example.com,Self-employed,580000,BR003,Shivamogga Main,Shivamogga,South,2021-03-30,Offline,Savings,Yes,219058.24,Dormant
+CUST00576,746929698088,  PRIYA KHAN ,1981-05-31,user576@example.com,Salaried,1820000,BR003,Shivamogga Main,Shivamogga,South,2022-04-08,Offline,Savings,Yes,30682.97,Active
+CUST00577,983308055200,Joseph Iyer,1987-08-31,user577@example.com,Salaried,1250000,BR002,Jayanagar,Bengaluru,South,2018-11-26,Offline,Salary,Yes,114487.76,Active
+CUST00578,318758440317,Aarav Patil,1986-05-05,user578@example.com,Business,635000,BR006,Connaught Place,Delhi,North,2017-05-31,Offline,Savings,Yes,75662.84,Active
+CUST00579,226380009561,  NAVEEN REDDY ,1983-03-22,user579@example.com,Salaried,990000,BR002,Jayanagar,Bengaluru,South,2015-07-18,Offline,Savings,Yes,4917.99,Active
+CUST00580,347152013493,Joseph Naik,1980-08-01,user580@example.com,Self-employed,1080000,BR004,Andheri,Mumbai,West,2019-08-27,Offline,Savings,Yes,160987.64,Dormant
+CUST00581,265990327202,Chetan Hegde,1977-05-15,user581@example.com,Self-employed,1035000,BR002,Jayanagar,Bengaluru,South,2017-08-24,Online,Current,Yes,87604.87,Active
+CUST00582,395959373593,Sneha Hegde,1979-06-28,user582@example.com,Farmer,630000,BR007,salt lake,Kolkata,East,2016-04-09,Offline,Savings,Yes,10867.02,Dormant
+CUST00583,258169176459,Chetan Reddy,1965-07-27,user583@example.com,Salaried,1185000,BR006,Connaught Place,Delhi,North,2016-05-25,Offline,Salary,Yes,56074.73,Active
+CUST00584,164731212366,Arjun Naik,1987-06-13,user584@example.com,Business,170000,BR003,Shivamogga Main,Shivamogga,South,2021-01-25,Online,Savings,Yes,66268.29,Active
+CUST00585,968296026728,Sneha Fernandes,1957-05-04,user585@example.com,Retired,2430000,BR001,MG Road,Bengaluru,South,2025-10-24,Online,Savings,Yes,27406.86,Active
+CUST00586,754156211651,Lakshmi Sharma,1959-02-16,user586@example.com,Salaried,2355000,BR004,Andheri,Mumbai,West,2020-03-15,Offline,Savings,Yes,271742.46,Dormant
+CUST00587,582275910205,Arjun Sharma,1963-02-06,user587@example.com,Self-employed,430000,BR003,Shivamogga Main,Shivamogga,South,2024-11-01,Online,Savings,Yes,48574.28,Dormant
+CUST00588,611635203107,Pooja Reddy,1995-04-07,user588@example.com,Retired,2405000,BR008,Anna Nagar,Chennai,South,2023-01-03,Offline,Savings,Yes,9705.7,Dormant
+CUST00589,433670331254,Naveen Shetty,1995-05-23,user589@example.com,Farmer,2015000,BR001,MG Road,Bengaluru,South,2022-10-10,Online,Fixed Deposit,Yes,40278.7,Active
+CUST00590,545386964769,Joseph Nair,1986-04-29,user590@example.com,Farmer,2235000,BR001,MG Road,Bengaluru,South,2020-04-09,Offline,Salary,No,97476.69,Active
+CUST00591,400401507048,Aarav Fernandes,1956-12-28,user591@example.com,Salaried,2445000,BR007,salt lake,Kolkata,East,2024-12-16,Online,Savings,Yes,208184.02,Active
+CUST00592,694854998490,Ganesh Reddy,1987-07-23,user592@example.com,Student,1965000,BR001,MG Road,Bengaluru,South,2022-08-25,Offline,Savings,Yes,102864.78,Active
+CUST00593,583157171469,Pooja Bhat,1966-09-01,user593@example.com,Farmer,335000,BR007,salt lake,Kolkata,East,2026-08-21,Online,Savings,Yes,16048.44,Dormant
+CUST00594,757475491416,Ananya Khan,1984-07-27,user594@example.com,Business,1255000,BR006,Connaught Place,Delhi,North,2021-01-10,Online,Current,Yes,32397.17,Active
+CUST00595,909309400638,Manoj Sharma,1983-08-10,user595@example.com,Salaried,1245000,BR006,Connaught Place,Delhi,North,2025-10-08,Offline,Savings,Yes,3473.0,Dormant
+CUST00596,762809324231,Ganesh Khan,1965-03-15,user596@example.com,Student,1600000,BR008,anna nagar,Chennai,South,2017-11-08,Offline,Savings,Yes,18003.35,Active
+CUST00597,126845125742,Divya Sharma,1955-09-22,user597@example.com,Student,405000,BR005,Kothrud,Pune,West,2020-10-09,Offline,Salary,Yes,37227.82,Active
+CUST00598,349500349165,Imran Das,1983-10-17,user598@example.com,Farmer,1320000,BR007,Salt Lake,Kolkata,East,2016-08-07,Offline,Savings,Yes,106434.88,Active
+CUST00599,842865751617,Aarav Patil,1968-01-18,user599@example.com,Retired,2125000,BR006,Connaught Place,Delhi,North,2016-01-01,Offline,Fixed Deposit,Yes,44941.42,Active
+CUST00600,746715555757,Farhan Fernandes,1972-02-04,user600@example.com,Self-employed,1520000,BR001,MG Road,Bengaluru,South,2018-05-14,Offline,Current,No,86729.17,Dormant
+CUST00601,125558432468,Bhavana Sharma,1978-05-05,user601@example.com,Farmer,710000,BR008,Anna Nagar,Chennai,South,2026-10-06,Online,Savings,Yes,26876.86,Active
+CUST00602,941811753545,Bhavana Iyer,1971-03-27,user602@example.com,Business,1575000,BR008,Anna Nagar,Chennai,South,2024-03-12,Online,Current,Yes,95535.36,Active
+CUST00603,732517733550,Lakshmi Nair,1970-04-28,user603@example.com,Business,2360000,BR005,Kothrud,Pune,West,2021-06-08,Online,Savings,Yes,33038.65,Closed
+CUST00604,937691416447,Lakshmi Khan,1960-09-01,user604@example.com,Student,2430000,BR008,Anna Nagar,Chennai,South,2017-04-07,Offline,Salary,Yes,31174.27,Active
+CUST00605,292226710924,Vikram Iyer,1970-02-09,user605@example.com,Farmer,1265000,BR005,kothrud,Pune,West,2017-09-02,Offline,Salary,Yes,244851.61,Active
+CUST00606,668956468715,Joseph Gupta,1986-05-28,user606@example.com,Retired,1635000,BR005,Kothrud,Pune,West,2025-09-13,Online,Savings,Yes,19211.59,Dormant
+CUST00607,588129516415,Kiran Kulkarni,1977-10-26,user607@example.com,Retired,1600000,BR008,anna nagar,Chennai,South,2018-12-18,Offline,Savings,Yes,44185.98,Active
+CUST00608,408877180672,Harini Kulkarni,1988-12-20,user608@example.com,Retired,2370000,BR007,Salt Lake,Kolkata,East,2022-02-22,Online,Savings,Yes,45251.27,Active
+CUST00609,579255341440,Harini Patil,1967-04-14,user609@example.com,Business,1825000,BR002,Jayanagar,Bengaluru,South,2021-06-16,Online,Savings,Yes,23858.91,Dormant
+CUST00610,996079577156,  POOJA PATIL ,1994-12-14,user610@example.com,Retired,1210000,BR001,MG Road,Bengaluru,South,2015-11-22,Offline,Salary,Yes,83369.6,Active
+CUST00611,615787958669,Manoj Hegde,1974-12-08,user611@example.com,Salaried,2025000,BR002,Jayanagar,Bengaluru,South,2017-09-09,Offline,Savings,Yes,229960.89,Active
+CUST00612,548171080147,Imran Patil,1975-05-05,user612@example.com,Self-employed,2150000,BR006,Connaught Place,Delhi,North,2021-03-11,Online,Savings,Yes,37991.87,Active
+CUST00613,453618866942,Pooja Sharma,1961-02-20,user613@example.com,Student,840000,BR001,MG Road,Bengaluru,South,2020-07-07,Offline,Salary,Yes,6441.21,Active
+CUST00614,214547351220,Arjun Reddy,1958-01-07,user614@example.com,Business,1750000,BR001,MG Road,Bengaluru,South,2024-09-27,Online,Current,Yes,20894.0,Active
+CUST00615,279777594736,Deepa Hegde,1984-12-18,user615@example.com,Farmer,1190000,BR004,Andheri,Mumbai,West,2021-07-21,Online,Salary,Yes,119802.11,Active
+CUST00616,552388062042,Priya Gupta,1975-11-06,user616@example.com,Student,1655000,BR002,Jayanagar,Bengaluru,South,2018-12-14,Offline,Current,Yes,29813.03,Active
+CUST00617,644145185035,Harini Khan,1957-09-23,user617@example.com,Salaried,805000,BR004,Andheri,Mumbai,West,2024-03-04,Online,Savings,Yes,35177.56,Active
+CUST00618,827087359039,Suresh Sharma,1973-05-20,user618@example.com,Business,1665000,BR005,Kothrud,Pune,West,2025-01-15,Online,Salary,Yes,143212.2,Active
+CUST00619,542146239550,Aarav Fernandes,1995-12-02,user619@example.com,Retired,1130000,BR002,Jayanagar,Bengaluru,South,2022-06-23,Online,Salary,Yes,80882.71,Active
+CUST00620,936717894940,Deepa Das,1964-09-02,user620@example.com,Student,225000,BR006,Connaught Place,Delhi,North,2024-04-09,Online,Savings,Yes,15638.53,Active
+CUST00621,141017352624,Divya Iyer,1988-08-21,user621@example.com,Salaried,1410000,BR001,MG Road,Bengaluru,South,2021-02-09,Online,Salary,Yes,180522.83,Active
+CUST00622,196442742929,Lakshmi Rao,1959-04-15,user622@example.com,Salaried,890000,BR001,MG Road,Bengaluru,South,2018-05-28,Offline,Salary,Yes,22333.64,Active
+CUST00623,376228747842,Ganesh Naik,1974-04-08,user623@example.com,Salaried,1390000,BR007,Salt Lake,Kolkata,East,2021-07-13,Online,Fixed Deposit,Yes,176127.53,Active
+CUST00624,225942501921,Manoj Iyer,1989-08-05,user624@example.com,Salaried,1555000,BR001,MG Road,Bengaluru,South,2023-11-30,Online,Savings,Yes,35478.99,Active
+CUST00625,950275468961,Chetan Fernandes,1987-06-08,user625@example.com,Salaried,940000,BR008,Anna Nagar,Chennai,South,2026-09-27,Offline,Salary,Yes,81471.73,Active
+CUST00626,104243939720,Aarav Khan,1979-06-22,user626@example.com,Self-employed,325000,BR004,Andheri,Mumbai,West,2025-12-17,Online,Fixed Deposit,Yes,127808.5,Active
+CUST00627,609136562669,Arjun Fernandes,1962-04-09,user627@example.com,Self-employed,2175000,BR003,Shivamogga Main,Shivamogga,South,2015-04-22,Offline,Savings,Yes,38140.91,Dormant
+CUST00628,157609459666,Pooja Gupta,1968-04-23,user628@example.com,Retired,1780000,BR007,Salt Lake,Kolkata,East,2015-03-17,Online,Fixed Deposit,Yes,16197.66,Dormant
+CUST00629,667741343954,Priya Reddy,1982-02-12,user629@example.com,Retired,1950000,BR006,Connaught Place,Delhi,North,2026-08-25,Online,Savings,No,30669.0,Dormant
+CUST00630,784453630589,Arjun Rao,1963-12-09,user630@example.com,Retired,2380000,BR005,Kothrud,Pune,West,2019-03-18,Offline,Savings,Yes,10236.87,Active
+CUST00631,648709745211,Farhan Khan,1981-03-20,user631@example.com,Retired,510000,BR005,Kothrud,Pune,West,2024-07-23,Offline,Savings,Yes,15225.91,Dormant
+CUST00632,588017414546,Deepa Khan,1990-09-30,user632@example.com,Self-employed,2350000,BR002,Jayanagar,Bengaluru,South,2017-11-03,Offline,Current,Yes,324561.25,Active
+CUST00633,159098709360,Farhan Patil,1964-09-16,user633@example.com,Salaried,470000,BR001,MG Road,Bengaluru,South,2020-03-14,Online,Salary,Yes,37640.6,Active
+CUST00634,392932052116,Priya Naik,1977-06-12,user634@example.com,Farmer,1475000,BR006,Connaught Place,Delhi,North,2021-10-14,Offline,Savings,Yes,5804.02,Active
+CUST00635,244092801172,Farhan Patil,1992-09-03,user635@example.com,Business,180000,BR005,Kothrud,Pune,West,2018-03-16,Offline,Savings,Yes,73879.44,Active
+CUST00636,417516936790,Lakshmi Reddy,1971-10-14,user636@example.com,Salaried,2450000,BR004,andheri,Mumbai,West,2023-07-31,Online,Salary,Yes,26863.93,Active
+CUST00637,635574905748,Aarav Khan,1983-10-14,user637@example.com,Self-employed,2490000,BR001,MG Road,Bengaluru,South,2021-03-02,Online,Savings,Yes,31965.07,Active
+CUST00638,130586292150,  MANOJ NAIK ,1988-08-21,user638@example.com,Self-employed,570000,BR003,Shivamogga Main,Shivamogga,South,2025-08-14,Offline,Salary,Yes,75567.48,Active
+CUST00639,795669368396,Lakshmi Shetty,1983-08-06,user639@example.com,Farmer,2260000,BR001,MG Road,Bengaluru,South,2024-12-11,Offline,Savings,No,687449.85,Active
+CUST00640,978788412279,Vikram Patil,1955-08-21,user640@example.com,Self-employed,800000,BR006,Connaught Place,Delhi,North,2026-07-31,Offline,Savings,Yes,10074.16,Active
+CUST00641,878416855356,Ganesh Reddy,1983-07-01,user641@example.com,Self-employed,340000,BR007,Salt Lake,Kolkata,East,2018-11-17,Offline,Salary,Yes,44866.82,Active
+CUST00642,439982645429,  BHAVANA GOWDA ,1963-04-30,user642@example.com,Self-employed,750000,BR003,Shivamogga Main,Shivamogga,South,2016-12-08,Offline,Current,Yes,12921.4,Active
+CUST00643,115250737438,Farhan Nair,1972-01-06,user643@example.com,Business,875000,BR005,Kothrud,Pune,West,2016-03-12,Offline,Savings,Yes,17384.31,Active
+CUST00644,549048500534,Arjun Naik,1970-08-25,user644@example.com,Business,1495000,BR006,Connaught Place,Delhi,North,2023-02-26,Offline,Savings,Yes,26355.66,Active
+CUST00645,345213466367,Priya Hegde,1986-05-21,user645@example.com,Farmer,200000,BR004,Andheri,Mumbai,West,2022-09-04,Offline,Current,Yes,162538.97,Active
+CUST00646,228475055567,  SURESH PATIL ,1975-12-17,user646@example.com,Salaried,525000,BR008,Anna Nagar,Chennai,South,2018-02-19,Offline,Savings,Yes,29653.64,Active
+CUST00647,809174117091,Suresh Shetty,1968-09-27,user647@example.com,Self-employed,1140000,BR003,Shivamogga Main,Shivamogga,South,2023-01-11,Online,Savings,Yes,34202.77,Active
+CUST00648,271077752281,Joseph Das,1985-06-09,user648@example.com,Student,2100000,BR006,Connaught Place,Delhi,North,2025-10-28,Online,Savings,No,14236.08,Active
+CUST00649,420905367754,Rahul Rao,1962-06-19,user649@example.com,Business,1815000,BR003,Shivamogga Main,Shivamogga,South,2026-06-27,Offline,Salary,No,116789.26,Dormant
+CUST00650,875279701940,Chetan Das,1962-06-01,user650@example.com,Student,350000,BR008,Anna Nagar,Chennai,South,2023-11-18,Online,Current,Yes,57215.28,Active
+CUST00651,556440884355,Pooja Das,1962-02-23,user651@example.com,Self-employed,740000,BR001,MG Road,Bengaluru,South,2025-09-15,Online,Savings,Yes,59820.7,Active
+CUST00652,631866089440,Chetan Kulkarni,1989-09-08,user652@example.com,Self-employed,2015000,BR003,Shivamogga Main,Shivamogga,South,2023-12-20,Online,Savings,Yes,81217.46,Dormant
+CUST00653,619606194160,Divya Das,1977-06-29,user653@example.com,Business,890000,BR006,Connaught Place,Delhi,North,2022-08-16,Offline,Current,Yes,30705.37,Dormant
+CUST00654,599263022595,Suresh Patil,1967-10-13,user654@example.com,Retired,2255000,BR007,Salt Lake,Kolkata,East,2018-05-19,Offline,Current,Yes,13542.38,Active
+CUST00655,261281455424,Suresh Fernandes,1969-04-23,user655@example.com,Salaried,895000,BR001,MG Road,Bengaluru,South,2018-08-10,Online,Savings,Yes,22049.59,Active
+CUST00656,307805919610,Bhavana Bhat,1986-12-09,user656@example.com,Self-employed,320000,BR006,Connaught Place,Delhi,North,2025-08-15,Online,Savings,Yes,14694.24,Active
+CUST00657,761089389845,  VIKRAM KHAN ,1991-06-18,user657@example.com,Salaried,2395000,BR004,Andheri,Mumbai,West,2026-07-20,Online,Salary,Yes,47580.34,Active
+CUST00658,922521631542,Lakshmi Kulkarni,1979-05-07,user658@example.com,Self-employed,210000,BR005,kothrud,Pune,West,2015-07-12,Online,Savings,Yes,39689.54,Active
+CUST00659,249805565581,Deepa Gowda,1987-08-08,user659@example.com,Self-employed,2220000,BR002,Jayanagar,Bengaluru,South,2017-10-29,Online,Savings,No,39129.25,Active
+CUST00660,176725411465,Arjun Kulkarni,1961-08-01,user660@example.com,Self-employed,2035000,BR006,Connaught Place,Delhi,North,2015-11-10,Offline,Salary,Yes,20601.87,Active
+CUST00661,947295030873,Deepa Khan,1960-03-22,user661@example.com,Salaried,1075000,BR002,Jayanagar,Bengaluru,South,2024-09-20,Offline,Current,No,42629.86,Active
+CUST00662,475444318886,Lakshmi Khan,1977-07-01,,Student,1800000,BR003,Shivamogga Main,Shivamogga,South,2021-03-17,Online,Current,No,15266.81,Active
+CUST00663,967300992787,Sneha Kulkarni,1965-01-31,user663@example.com,Self-employed,1640000,BR002,Jayanagar,Bengaluru,South,2019-12-19,Online,Savings,Yes,22452.33,Active
+CUST00664,394238492851,Pooja Rao,1969-05-04,user664@example.com,Farmer,1150000,BR006,Connaught Place,Delhi,North,2022-08-22,Online,Savings,Yes,42646.19,Active
+CUST00665,103524233168,Farhan Das,1988-09-06,user665@example.com,Salaried,2040000,BR005,Kothrud,Pune,West,2021-07-18,Online,Current,Yes,35570.78,Active
+CUST00666,895783733945,Pooja Nair,1959-05-08,user666@example.com,Student,1525000,BR007,Salt Lake,Kolkata,East,2017-10-08,Offline,Savings,Yes,19321.91,Active
+CUST00667,738176038125,Lakshmi Khan,1983-04-10,user667@example.com,Student,1385000,BR006,Connaught Place,Delhi,North,2023-02-23,Online,Salary,No,67327.64,Active
+CUST00668,825844758573,Manoj Patil,1967-12-09,user668@example.com,Student,1190000,BR003,Shivamogga Main,Shivamogga,South,2023-12-22,Online,Salary,Yes,23783.11,Active
+CUST00669,590264484194,Sneha Iyer,1958-08-12,user669@example.com,Salaried,1065000,BR003,Shivamogga Main,Shivamogga,South,2026-04-16,Online,Salary,No,81990.53,Active
+CUST00670,630594163379,Naveen Reddy,1971-07-22,user670@example.com,Salaried,645000,BR003,Shivamogga Main,Shivamogga,South,2025-04-08,Offline,Savings,Yes,46451.63,Active
+CUST00671,466554516218,Priya Bhat,1975-09-12,user671@example.com,Salaried,135000,BR004,Andheri,Mumbai,West,2018-12-19,Offline,Savings,Yes,138867.91,Active
+CUST00672,939889089976,Lakshmi Naik,1990-02-15,user672@example.com,Salaried,1240000,BR007,Salt Lake,Kolkata,East,2016-07-30,Offline,Savings,Yes,32203.21,Active
+CUST00673,514650874781,Harini Fernandes,1972-12-01,user673@example.com,Retired,2045000,BR001,MG Road,Bengaluru,South,2023-02-24,Offline,Savings,Yes,219592.72,Active
+CUST00674,364988738014,Kavya Gupta,1995-12-15,user674@example.com,Business,2055000,BR006,Connaught Place,Delhi,North,2018-03-08,Online,Savings,Yes,20246.71,Active
+CUST00675,523362647197,  MANOJ KULKARNI ,1980-06-27,user675@example.com,Self-employed,865000,BR008,Anna Nagar,Chennai,South,2020-10-13,Online,Savings,Yes,11302.73,Active
+CUST00676,554302504239,Rahul Hegde,1985-03-14,user676@example.com,Salaried,2295000,BR008,Anna Nagar,Chennai,South,2024-11-12,Online,Salary,Yes,17860.69,Active
+CUST00677,448079814698,Rahul Rao,1987-05-08,user677@example.com,Retired,2300000,BR005,Kothrud,Pune,West,2023-03-03,Online,Salary,Yes,36458.94,Active
+CUST00678,622889527089,Kiran Naik,1976-08-15,user678@example.com,Farmer,1675000,BR003,Shivamogga Main,Shivamogga,South,2026-10-12,Online,Salary,Yes,349174.58,Dormant
+CUST00679,520096802415,Suresh Reddy,1975-08-09,user679@example.com,Self-employed,635000,BR006,Connaught Place,Delhi,North,2026-03-10,Online,Current,Yes,28509.31,Active
+CUST00680,970433915604,Suresh Shetty,1958-01-05,user680@example.com,Retired,750000,BR006,Connaught Place,Delhi,North,2026-05-19,Online,Fixed Deposit,Yes,4186.22,Active
+CUST00681,816489655032,Deepa Iyer,1962-12-17,user681@example.com,Business,1455000,BR004,Andheri,Mumbai,West,2025-03-25,Online,Current,Yes,23692.42,Active
+CUST00682,267421339099,Divya Naik,1979-02-01,user682@example.com,Salaried,1505000,BR008,Anna Nagar,Chennai,South,2017-03-16,Offline,Savings,Yes,53193.36,Active
+CUST00683,237597951504,Harini Rao,1987-04-19,,Student,1655000,BR007,Salt Lake,Kolkata,East,2017-07-02,Offline,Salary,Yes,12503.77,Active
+CUST00684,463312058510,Imran Naik,1966-11-07,user684@example.com,Business,1365000,BR005,Kothrud,Pune,West,2021-09-20,Offline,Savings,Yes,37514.61,Active
+CUST00685,211109516823,Deepa Gowda,1959-03-30,user685@example.com,Business,905000,BR007,Salt Lake,Kolkata,East,2021-10-31,Offline,Savings,Yes,36478.92,Active
+CUST00686,209265283176,Naveen Naik,1996-08-10,user686@example.com,Retired,1815000,BR002,Jayanagar,Bengaluru,South,2021-09-24,Online,Current,Yes,344246.74,Active
+CUST00687,114847393047,Ganesh Iyer,1996-11-29,user687@example.com,Student,1560000,BR005,Kothrud,Pune,West,2025-08-02,Offline,Savings,Yes,26547.01,Active
+CUST00688,257721695267,Kiran Sharma,1983-12-20,user688@example.com,Farmer,2250000,BR007,Salt Lake,Kolkata,East,2022-12-06,Offline,Fixed Deposit,Yes,26368.62,Active
+CUST00689,182267355023,Kiran Kulkarni,1982-09-14,user689@example.com,Student,235000,BR004,Andheri,Mumbai,West,2019-10-28,Offline,Salary,Yes,80096.74,Active
+CUST00690,961009905968,Vikram Naik,1982-03-20,user690@example.com,Student,460000,BR004,Andheri,Mumbai,West,2021-04-13,Online,Savings,Yes,52142.64,Active
+CUST00691,391925506721,Pooja Gowda,1969-09-15,user691@example.com,Salaried,2345000,BR008,anna nagar,Chennai,South,2020-07-01,Offline,Salary,Yes,198689.42,Active
+CUST00692,784353909489,Imran Das,1963-04-05,user692@example.com,Salaried,475000,BR008,Anna Nagar,Chennai,South,2019-10-26,Offline,Savings,Yes,11983.26,Active
+CUST00693,536766840508,  KIRAN NAIK ,1957-09-14,user693@example.com,Retired,1375000,BR001,MG Road,Bengaluru,South,2026-11-07,Offline,Savings,Yes,20750.67,Active
+CUST00694,188690373106,Arjun Gowda,1978-11-08,user694@example.com,Salaried,2080000,BR002,Jayanagar,Bengaluru,South,2017-07-09,Online,Savings,No,205174.14,Active
+CUST00695,464435556959,Manoj Bhat,1958-04-11,user695@example.com,Student,1590000,BR003,Shivamogga Main,Shivamogga,South,2022-05-30,Online,Current,Yes,14186.35,Active
+CUST00696,842395153057,Kiran Rao,1969-06-17,user696@example.com,Retired,2485000,BR001,MG Road,Bengaluru,South,2020-01-20,Offline,Savings,Yes,4521.45,Active
+CUST00697,687806398846,  RAHUL NAIR ,1964-03-31,user697@example.com,Salaried,955000,BR004,Andheri,Mumbai,West,2018-04-29,Offline,Savings,Yes,51016.17,Dormant
+CUST00698,788554816658,Deepa Gupta,1996-12-31,user698@example.com,Salaried,1255000,BR005,Kothrud,Pune,West,2020-03-23,Offline,Salary,Yes,31838.87,Dormant
+CUST00699,635837550654,Kiran Shetty,1977-09-23,user699@example.com,Self-employed,930000,BR002,Jayanagar,Bengaluru,South,2018-12-05,Offline,Salary,Yes,30200.66,Active
+CUST00700,696452343376,Arjun Das,1977-10-27,user700@example.com,Farmer,2260000,BR008,Anna Nagar,Chennai,South,2020-09-22,Online,Savings,Yes,50938.38,Active
+CUST00701,778759018230,Vikram Gowda,1955-09-17,user701@example.com,Business,1445000,BR007,Salt Lake,Kolkata,East,2025-07-28,Offline,Savings,Yes,5235.95,Active
+CUST00702,357991902637,Ananya Sharma,1971-09-03,user702@example.com,Self-employed,580000,BR004,Andheri,Mumbai,West,2021-07-28,Online,Salary,Yes,1661.5,Active
+CUST00703,854330092722,  DEEPA RAO ,1968-09-23,,Student,205000,BR008,anna nagar,Chennai,South,2019-07-30,Offline,Savings,Yes,58166.07,Active
+CUST00704,417487972975,Lakshmi Sharma,1962-08-13,user704@example.com,Student,2310000,BR007,Salt Lake,Kolkata,East,2026-10-12,Online,Savings,No,123080.73,Active
+CUST00705,353392014891,Sneha Rao,1976-01-23,user705@example.com,Student,2035000,BR005,Kothrud,Pune,West,2025-09-06,Offline,Savings,Yes,136589.13,Active
+CUST00706,201991584928,Chetan Iyer,1965-02-12,user706@example.com,Self-employed,1805000,BR003,Shivamogga Main,Shivamogga,South,2018-03-14,Offline,Salary,Yes,11176.42,Active
+CUST00707,933646465420,Manoj Khan,1973-12-06,user707@example.com,Business,585000,BR003,Shivamogga Main,Shivamogga,South,2022-05-10,Online,Savings,Yes,77256.49,Dormant
+CUST00708,875816039471,Kiran Kulkarni,1976-09-14,user708@example.com,Farmer,1515000,BR001,MG Road,Bengaluru,South,2025-10-13,Offline,Savings,No,24233.41,Closed
+CUST00709,211121881692,Suresh Kulkarni,1966-06-14,user709@example.com,Farmer,280000,BR006,Connaught Place,Delhi,North,2019-03-07,Offline,Salary,Yes,84409.87,Active
+CUST00710,282294211298,Aarav Nair,1975-07-09,user710@example.com,Salaried,2335000,BR002,Jayanagar,Bengaluru,South,2020-02-04,Offline,Savings,Yes,37115.72,Active
+CUST00711,429398226794,Priya Iyer,1987-11-25,user711@example.com,Retired,705000,BR001,mg road,Bengaluru,South,2019-06-16,Offline,Savings,Yes,18405.85,Active
+CUST00712,133944947897,Priya Patil,1979-04-05,user712@example.com,Retired,1195000,BR004,Andheri,Mumbai,West,2018-05-30,Offline,Current,No,129276.45,Active
+CUST00713,456679815270,Chetan Hegde,1966-04-10,user713@example.com,Business,485000,BR001,MG Road,Bengaluru,South,2016-09-05,Offline,Current,Yes,34928.07,Active
+CUST00714,163548952306,Divya Fernandes,1972-07-16,user714@example.com,Self-employed,2010000,BR003,Shivamogga Main,Shivamogga,South,2024-05-25,Online,Savings,Yes,56946.68,Active
+CUST00715,492102028955,Farhan Bhat,1989-02-12,user715@example.com,Student,880000,BR003,Shivamogga Main,Shivamogga,South,2021-03-06,Online,Current,Yes,121184.0,Active
+CUST00716,574056332778,Sneha Bhat,1994-06-26,user716@example.com,Salaried,1720000,BR003,Shivamogga Main,Shivamogga,South,2016-07-30,Offline,Fixed Deposit,Yes,31622.71,Active
+CUST00717,366913189856,Vikram Naik,1978-06-15,user717@example.com,Self-employed,1225000,BR005,Kothrud,Pune,West,2020-01-15,Online,Fixed Deposit,Yes,25053.03,Active
+CUST00718,553252908058,Ganesh Khan,1969-10-01,user718@example.com,Student,685000,BR005,Kothrud,Pune,West,2026-05-23,Online,Salary,No,57948.98,Active
+CUST00719,849754952027,Bhavana Naik,1994-01-16,user719@example.com,Salaried,2075000,BR007,Salt Lake,Kolkata,East,2026-08-22,Offline,Savings,Yes,12481.92,Active
+CUST00720,300972340838,  VIKRAM GUPTA ,1970-07-31,user720@example.com,Self-employed,2110000,BR007,Salt Lake,Kolkata,East,2015-11-23,Offline,Savings,Yes,10168.98,Dormant
+CUST00721,289708635239,Farhan Patil,1959-06-07,user721@example.com,Farmer,755000,BR001,MG Road,Bengaluru,South,2022-05-18,Online,Savings,Yes,6175.45,Active
+CUST00722,770354064649,Imran Bhat,1964-05-23,user722@example.com,Student,2310000,BR005,Kothrud,Pune,West,2018-08-08,Offline,Salary,Yes,12233.01,Active
+CUST00723,520352055311,Pooja Iyer,1959-07-18,user723@example.com,Self-employed,1360000,BR006,Connaught Place,Delhi,North,2021-11-10,Offline,Savings,Yes,9696.41,Active
+CUST00724,849985945258,Kavya Patil,1955-09-18,user724@example.com,Student,1700000,BR003,Shivamogga Main,Shivamogga,South,2022-03-29,Online,Current,No,55204.58,Active
+CUST00725,646495202679,Arjun Fernandes,1987-02-11,user725@example.com,Farmer,1690000,BR005,Kothrud,Pune,West,2018-04-09,Offline,Savings,Yes,41400.3,Active
+CUST00726,743870697885,Divya Bhat,1979-08-01,user726@example.com,Student,1775000,BR001,MG Road,Bengaluru,South,2020-07-07,Online,Fixed Deposit,Yes,67869.38,Active
+CUST00727,354017756402,Harini Iyer,1992-08-02,user727@example.com,Retired,2390000,BR001,MG Road,Bengaluru,South,2025-11-02,Online,Current,No,111991.44,Active
+CUST00728,802060293051,Ganesh Das,1971-08-10,user728@example.com,Self-employed,750000,BR005,Kothrud,Pune,West,2024-09-03,Online,Fixed Deposit,Yes,121084.4,Active
+CUST00729,603601998005,Bhavana Naik,1991-03-19,user729@example.com,Farmer,1590000,BR006,Connaught Place,Delhi,North,2017-05-08,Offline,Savings,Yes,105858.81,Active
+CUST00730,831241060170,Manoj Naik,1962-09-08,user730@example.com,Farmer,285000,BR007,Salt Lake,Kolkata,East,2016-06-13,Online,Savings,Yes,106684.75,Dormant
+CUST00731,614556980960,Ganesh Rao,1986-08-03,user731@example.com,Business,1575000,BR008,Anna Nagar,Chennai,South,2024-08-30,Offline,Savings,Yes,102789.27,Active
+CUST00732,417403277612,Lakshmi Nair,1982-05-06,user732@example.com,Business,1995000,BR006,Connaught Place,Delhi,North,2015-02-25,Online,Salary,Yes,26408.33,Active
+CUST00733,699910770735,Kiran Fernandes,1986-03-29,user733@example.com,Salaried,590000,BR007,Salt Lake,Kolkata,East,2023-07-21,Online,Salary,Yes,21721.02,Active
+CUST00734,177987911475,Kavya Gowda,1988-09-21,user734@example.com,Salaried,1470000,BR006,Connaught Place,Delhi,North,2025-02-17,Online,Savings,No,10485.88,Active
+CUST00735,428941115748,Harini Rao,1962-09-25,user735@example.com,Retired,1075000,BR006,Connaught Place,Delhi,North,2016-07-22,Online,Current,Yes,116905.25,Active
+CUST00736,857736637113,Vikram Patil,1956-05-12,user736@example.com,Salaried,1010000,BR003,Shivamogga Main,Shivamogga,South,2024-12-25,Online,Fixed Deposit,No,78123.33,Active
+CUST00737,599290370034,Deepa Shetty,1982-01-26,user737@example.com,Salaried,1830000,BR008,Anna Nagar,Chennai,South,2019-05-02,Online,Current,Yes,41823.24,Active
+CUST00738,434343034522,Kavya Nair,1963-06-13,user738@example.com,Retired,370000,BR004,Andheri,Mumbai,West,2026-01-03,Offline,Savings,Yes,739179.92,Closed
+CUST00739,218039479813,Rahul Fernandes,1969-05-15,user739@example.com,Student,385000,BR004,Andheri,Mumbai,West,2021-05-03,Online,Salary,Yes,20059.84,Active
+CUST00740,517630618448,Kiran Hegde,1989-07-30,user740@example.com,Retired,1505000,BR008,Anna Nagar,Chennai,South,2021-06-10,Online,Savings,Yes,16051.5,Active
+CUST00741,493298413208,Ananya Rao,1972-04-07,user741@example.com,Business,1420000,BR001,MG Road,Bengaluru,South,2021-10-17,Online,Fixed Deposit,Yes,17384.29,Active
+CUST00742,424591345661,Farhan Shetty,1995-01-11,user742@example.com,Student,645000,BR008,Anna Nagar,Chennai,South,2019-03-02,Online,Savings,Yes,25518.99,Active
+CUST00743,873062725840,Kiran Iyer,1957-01-03,user743@example.com,Self-employed,910000,BR006,Connaught Place,Delhi,North,2024-01-06,Online,Current,Yes,63455.68,Active
+CUST00744,122742842928,Vikram Rao,1971-12-01,user744@example.com,Self-employed,2080000,BR007,Salt Lake,Kolkata,East,2024-04-11,Online,Fixed Deposit,Yes,28030.85,Active
+CUST00745,536618772435,Divya Gowda,1962-02-16,user745@example.com,Self-employed,1135000,BR002,Jayanagar,Bengaluru,South,2017-08-02,Offline,Savings,Yes,21647.33,Active
+CUST00746,109768818868,Rahul Khan,1972-09-18,user746@example.com,Student,1345000,BR002,Jayanagar,Bengaluru,South,2017-09-05,Offline,Salary,No,15232.15,Active
+CUST00747,957643978300,Kiran Patil,1965-11-04,user747@example.com,Business,2085000,BR002,Jayanagar,Bengaluru,South,2016-07-06,Offline,Savings,Yes,17530.41,Active
+CUST00748,918648282301,Rahul Rao,1993-07-21,user748@example.com,Farmer,1410000,BR003,Shivamogga Main,Shivamogga,South,2022-08-28,Offline,Fixed Deposit,Yes,7837.7,Active
+CUST00749,951632719131,Manoj Rao,1992-10-31,user749@example.com,Student,1445000,BR008,Anna Nagar,Chennai,South,2016-07-22,Online,Savings,Yes,42368.35,Active
+CUST00750,352539181274,Deepa Kulkarni,1961-06-08,user750@example.com,Business,2070000,BR006,Connaught Place,Delhi,North,2015-11-11,Offline,Current,Yes,60135.22,Active
+CUST00751,983075619976,Arjun Rao,1967-09-02,user751@example.com,Self-employed,1280000,BR008,Anna Nagar,Chennai,South,2023-08-29,Online,Savings,No,25513.88,Active
+CUST00752,342031375564,Manoj Das,1967-11-13,,Farmer,485000,BR004,Andheri,Mumbai,West,2018-03-28,Offline,Savings,No,9595.61,Closed
+CUST00753,308892683171,Pooja Iyer,1992-09-07,user753@example.com,Student,1050000,BR007,Salt Lake,Kolkata,East,2017-10-21,Offline,Savings,Yes,15810.94,Dormant
+CUST00754,377544614206,Chetan Reddy,1986-12-19,user754@example.com,Student,1075000,BR004,Andheri,Mumbai,West,2019-11-13,Online,Savings,No,49716.94,Active
+CUST00755,931839664317,Chetan Naik,1968-06-21,user755@example.com,Self-employed,1100000,BR002,Jayanagar,Bengaluru,South,2025-02-22,Offline,Fixed Deposit,No,135908.23,Active
+CUST00756,944909953816,Manoj Rao,1980-06-14,user756@example.com,Business,505000,BR004,Andheri,Mumbai,West,2023-08-28,Online,Savings,Yes,27272.28,Active
+CUST00757,850155472645,Joseph Nair,1982-05-19,user757@example.com,Salaried,2475000,BR008,Anna Nagar,Chennai,South,2022-02-03,Offline,Current,Yes,87628.97,Dormant
+CUST00758,253924485873,Kavya Reddy,1968-10-18,user758@example.com,Farmer,895000,BR003,Shivamogga Main,Shivamogga,South,2019-10-11,Offline,Savings,No,7628.01,Active
+CUST00759,205777520189,Chetan Patil,1978-11-17,user759@example.com,Business,410000,BR007,Salt Lake,Kolkata,East,2017-08-28,Offline,Savings,Yes,50485.02,Active
+CUST00760,791074856708,Manoj Shetty,1994-06-26,user760@example.com,Retired,1580000,BR001,MG Road,Bengaluru,South,2018-01-15,Offline,Savings,Yes,98864.28,Active
+CUST00761,145725684753,Arjun Das,1961-01-19,user761@example.com,Self-employed,940000,BR002,Jayanagar,Bengaluru,South,2018-12-22,Offline,Current,No,6508.68,Active
+CUST00762,964615283104,Arjun Das,1982-11-23,user762@example.com,Salaried,1370000,BR008,Anna Nagar,Chennai,South,2015-05-11,Offline,Savings,Yes,24994.24,Dormant
+CUST00763,136253059576,Suresh Iyer,1975-02-20,user763@example.com,Salaried,450000,BR005,Kothrud,Pune,West,2020-11-25,Offline,Savings,Yes,23792.35,Closed
+CUST00764,501921209060,Meera Fernandes,1986-03-10,user764@example.com,Farmer,455000,BR007,Salt Lake,Kolkata,East,2015-10-22,Offline,Current,Yes,43295.35,Active
+CUST00765,244879382019,Ganesh Gowda,1991-02-17,user765@example.com,Salaried,570000,BR008,Anna Nagar,Chennai,South,2016-11-25,Offline,Savings,Yes,28092.38,Active
+CUST00766,457749775324,Divya Gowda,1987-06-09,user766@example.com,Student,1735000,BR002,Jayanagar,Bengaluru,South,2015-03-21,Online,Salary,No,56247.36,Active
+CUST00767,558476939238,  JOSEPH GOWDA ,1987-03-21,user767@example.com,Retired,610000,BR003,Shivamogga Main,Shivamogga,South,2017-01-21,Offline,Savings,Yes,34503.0,Active
+CUST00768,319797700469,  MEERA PATIL ,1987-10-25,user768@example.com,Business,2365000,BR008,Anna Nagar,Chennai,South,2021-06-17,Online,Salary,Yes,509645.11,Active
+CUST00769,963856048497,Vikram Shetty,1963-05-23,user769@example.com,Self-employed,850000,BR002,Jayanagar,Bengaluru,South,2019-03-22,Offline,Salary,Yes,19048.34,Active
+CUST00770,503604474507,Kavya Iyer,1967-08-17,user770@example.com,Salaried,1845000,BR001,MG Road,Bengaluru,South,2020-08-23,Offline,Savings,Yes,179504.17,Active
+CUST00771,652035807486,Aarav Gowda,1986-04-25,user771@example.com,Student,1065000,BR006,Connaught Place,Delhi,North,2023-02-09,Online,Current,Yes,36235.26,Active
+CUST00772,400276140106,Imran Reddy,1956-11-30,user772@example.com,Student,1275000,BR004,Andheri,Mumbai,West,2018-10-29,Offline,Savings,No,3740.84,Active
+CUST00773,283955479193,  KIRAN GUPTA ,1990-05-11,user773@example.com,Business,505000,BR001,MG Road,Bengaluru,South,2018-02-16,Offline,Fixed Deposit,Yes,44150.78,Active
+CUST00774,425586388909,Bhavana Rao,1961-09-21,user774@example.com,Business,1365000,BR007,Salt Lake,Kolkata,East,2025-08-04,Online,Savings,Yes,52359.62,Active
+CUST00775,981923066620,Lakshmi Patil,1970-11-07,user775@example.com,Business,1185000,BR008,Anna Nagar,Chennai,South,2016-05-04,Offline,Savings,Yes,24897.44,Active
+CUST00776,611595758355,Suresh Patil,1985-09-07,user776@example.com,Business,1065000,BR006,Connaught Place,Delhi,North,2021-12-19,Online,Current,Yes,44930.43,Active
+CUST00777,185739973851,Aarav Bhat,1966-01-15,user777@example.com,Farmer,1540000,BR006,Connaught Place,Delhi,North,2024-05-09,Online,Savings,Yes,9653.05,Dormant
+CUST00778,929533234908,Vikram Reddy,1990-01-22,user778@example.com,Student,2395000,BR003,Shivamogga Main,Shivamogga,South,2022-03-21,Online,Fixed Deposit,Yes,6728.24,Active
+CUST00779,348964222686,Bhavana Fernandes,1958-08-25,user779@example.com,Business,2145000,BR003,Shivamogga Main,Shivamogga,South,2022-03-19,Online,Savings,No,181220.2,Dormant
+CUST00780,846723617943,Kavya Sharma,1965-01-07,user780@example.com,Farmer,1665000,BR008,Anna Nagar,Chennai,South,2020-07-13,Offline,Savings,Yes,82605.1,Active
+CUST00781,841844861994,Suresh Reddy,1987-11-25,user781@example.com,Salaried,880000,BR002,Jayanagar,Bengaluru,South,2021-08-18,Online,Salary,Yes,22492.95,Active
+CUST00782,538000516771,Aarav Rao,1971-07-15,user782@example.com,Salaried,820000,BR007,Salt Lake,Kolkata,East,2016-10-06,Offline,Fixed Deposit,Yes,33050.29,Active
+CUST00783,713341033639,Sneha Bhat,1981-04-22,user783@example.com,Self-employed,1080000,BR005,Kothrud,Pune,West,2018-08-27,Online,Fixed Deposit,Yes,45785.49,Dormant
+CUST00784,200355239707,Suresh Kulkarni,1969-08-26,user784@example.com,Self-employed,1955000,BR007,salt lake,Kolkata,East,2018-12-29,Offline,Salary,Yes,75226.06,Active
+CUST00785,537187650084,Arjun Nair,1978-06-14,user785@example.com,Salaried,1380000,BR003,Shivamogga Main,Shivamogga,South,2017-04-17,Online,Salary,Yes,30275.76,Active
+CUST00786,387822589021,Lakshmi Fernandes,1991-07-13,user786@example.com,Salaried,250000,BR003,Shivamogga Main,Shivamogga,South,2017-01-02,Online,Savings,Yes,81622.15,Dormant
+CUST00787,235448546713,Meera Sharma,1989-01-09,user787@example.com,Salaried,1425000,BR001,MG Road,Bengaluru,South,2019-11-30,Online,Savings,No,89065.28,Active
+CUST00788,505680216951,Priya Gupta,1963-12-23,user788@example.com,Business,1135000,BR002,Jayanagar,Bengaluru,South,2015-11-25,Offline,Savings,Yes,12550.81,Active
+CUST00789,923228529421,Suresh Hegde,1977-12-01,user789@example.com,Self-employed,850000,BR005,Kothrud,Pune,West,2023-05-25,Online,Salary,Yes,31269.58,Active
+CUST00790,390650490584,Suresh Fernandes,1960-01-21,user790@example.com,Self-employed,1845000,BR004,Andheri,Mumbai,West,2019-02-23,Online,Salary,Yes,10885.35,Dormant
+CUST00791,519122494202,Harini Das,1984-01-23,user791@example.com,Business,2320000,BR008,Anna Nagar,Chennai,South,2016-03-21,Offline,Current,No,20551.21,Active
+CUST00792,803611924651,Joseph Fernandes,1972-07-12,user792@example.com,Business,315000,BR006,Connaught Place,Delhi,North,2025-04-08,Online,Savings,Yes,204258.98,Active
+CUST00793,512060416063,Aarav Sharma,1996-09-21,user793@example.com,Student,2015000,BR001,MG Road,Bengaluru,South,2021-02-24,Online,Savings,Yes,31420.13,Closed
+CUST00794,839199717879,Ananya Shetty,1966-10-14,user794@example.com,Salaried,2370000,BR005,Kothrud,Pune,West,2018-03-07,Offline,Fixed Deposit,No,149127.38,Dormant
+CUST00795,616400332958,Aarav Shetty,1975-06-03,user795@example.com,Business,670000,BR002,Jayanagar,Bengaluru,South,2020-04-07,Offline,Current,Yes,7297.77,Active
+CUST00796,778712312814,Manoj Gupta,1980-11-14,user796@example.com,Farmer,180000,BR003,Shivamogga Main,Shivamogga,South,2015-04-19,Offline,Current,No,6474.31,Dormant
+CUST00797,458893511908,Aarav Sharma,1990-07-11,user797@example.com,Business,1075000,BR007,Salt Lake,Kolkata,East,2025-12-16,Online,Salary,Yes,55980.29,Active
+CUST00798,773945892375,Pooja Nair,1973-04-04,user798@example.com,Student,1845000,BR006,Connaught Place,Delhi,North,2022-10-11,Online,Savings,Yes,40674.63,Active
+CUST00799,809620368716,Lakshmi Gowda,1969-12-05,user799@example.com,Self-employed,490000,BR005,Kothrud,Pune,West,2018-02-01,Offline,Current,Yes,52502.02,Active
+CUST00800,796056217061,Joseph Patil,1991-12-29,user800@example.com,Salaried,770000,BR003,shivamogga main,Shivamogga,South,2019-08-14,Offline,Savings,Yes,17258.82,Active
+CUST00801,610344572728,Vikram Kulkarni,1969-08-07,user801@example.com,Self-employed,1160000,BR008,Anna Nagar,Chennai,South,2017-08-15,Offline,Salary,Yes,9692.35,Active
+CUST00802,872704936140,Chetan Reddy,1990-11-19,user802@example.com,Retired,1750000,BR001,MG Road,Bengaluru,South,2026-04-25,Online,Savings,Yes,16345.15,Dormant
+CUST00803,814262468039,Priya Gowda,1975-04-21,user803@example.com,Business,895000,BR002,Jayanagar,Bengaluru,South,2020-09-07,Offline,Savings,Yes,26934.25,Active
+CUST00804,226307668955,Meera Sharma,1977-06-05,user804@example.com,Self-employed,1620000,BR008,Anna Nagar,Chennai,South,2015-09-16,Offline,Savings,Yes,49903.19,Dormant
+CUST00805,147844977968,Priya Naik,1956-09-25,user805@example.com,Self-employed,2480000,BR001,MG Road,Bengaluru,South,2023-07-10,Offline,Salary,Yes,11812.24,Active
+CUST00806,142718868029,Imran Iyer,1969-06-25,user806@example.com,Self-employed,2115000,BR008,anna nagar,Chennai,South,2015-10-09,Offline,Salary,No,7049.51,Active
+CUST00807,226669858209,Arjun Patil,1986-04-09,user807@example.com,Business,2425000,BR008,Anna Nagar,Chennai,South,2021-02-28,Online,Salary,Yes,20629.84,Active
+CUST00808,358115474225,Ananya Hegde,1959-12-02,user808@example.com,Self-employed,2435000,BR006,Connaught Place,Delhi,North,2024-07-27,Online,Fixed Deposit,Yes,14912.5,Active
+CUST00809,692221269274,Harini Patil,1993-10-29,user809@example.com,Business,455000,BR004,Andheri,Mumbai,West,2022-08-17,Online,Salary,Yes,43986.74,Active
+CUST00810,525784434958,Kavya Gupta,1995-04-08,user810@example.com,Salaried,340000,BR001,MG Road,Bengaluru,South,2026-10-12,Online,Current,Yes,24150.68,Active
+CUST00811,505675310918,Divya Nair,1962-04-08,user811@example.com,Self-employed,590000,BR002,Jayanagar,Bengaluru,South,2015-07-17,Online,Savings,Yes,42588.5,Active
+CUST00812,867695941207,Ananya Iyer,1968-06-21,user812@example.com,Retired,1475000,BR004,Andheri,Mumbai,West,2018-04-22,Online,Salary,Yes,13136.26,Active
+CUST00813,696768414616,Meera Reddy,1972-05-25,user813@example.com,Salaried,1340000,BR002,Jayanagar,Bengaluru,South,2018-11-13,Offline,Current,No,223425.06,Active
+CUST00814,746045230097,Rahul Patil,1992-09-01,user814@example.com,Student,190000,BR004,andheri,Mumbai,West,2024-04-10,Online,Fixed Deposit,Yes,5281.17,Active
+CUST00815,902051938183,Kavya Fernandes,1988-07-31,user815@example.com,Business,1650000,BR008,Anna Nagar,Chennai,South,2020-01-15,Offline,Savings,No,39047.08,Active
+CUST00816,819041453913,  ARJUN GUPTA ,1957-12-22,user816@example.com,Self-employed,2185000,BR001,MG Road,Bengaluru,South,2024-05-11,Online,Salary,Yes,129038.37,Active
+CUST00817,776411594991,Pooja Kulkarni,1977-12-10,user817@example.com,Retired,470000,BR005,Kothrud,Pune,West,2025-07-16,Online,Salary,Yes,34273.05,Active
+CUST00818,409029431863,Meera Kulkarni,1983-03-22,user818@example.com,Retired,605000,BR002,Jayanagar,Bengaluru,South,2020-08-23,Online,Savings,Yes,24967.89,Active
+CUST00819,856054759475,Imran Gupta,1981-10-24,user819@example.com,Self-employed,1875000,BR005,Kothrud,Pune,West,2020-12-01,Offline,Current,Yes,21596.62,Dormant
+CUST00820,337814615356,Imran Reddy,1962-10-12,user820@example.com,Self-employed,2190000,BR008,Anna Nagar,Chennai,South,2026-08-31,Online,Salary,Yes,36064.95,Active
+CUST00821,587235620303,Meera Khan,1961-07-25,user821@example.com,Farmer,2495000,BR008,Anna Nagar,Chennai,South,2022-08-28,Online,Savings,Yes,31888.54,Active
+CUST00822,361780641120,Pooja Khan,1966-12-02,user822@example.com,Business,430000,BR007,Salt Lake,Kolkata,East,2019-06-20,Online,Savings,No,10968.7,Active
+CUST00823,498811121833,Ananya Sharma,1959-10-27,user823@example.com,Retired,270000,BR002,Jayanagar,Bengaluru,South,2021-03-22,Online,Savings,Yes,10204.47,Dormant
+CUST00824,506671900140,Sneha Khan,1965-10-18,user824@example.com,Retired,1615000,BR005,Kothrud,Pune,West,2024-08-21,Online,Current,Yes,24269.02,Active
+CUST00825,812869405517,Kiran Reddy,1959-02-02,user825@example.com,Business,1295000,BR001,MG Road,Bengaluru,South,2018-08-06,Offline,Current,No,206738.17,Active
+CUST00826,165965001880,Divya Khan,1965-09-17,user826@example.com,Student,1940000,BR002,Jayanagar,Bengaluru,South,2015-01-26,Offline,Savings,No,32441.52,Active
+CUST00827,402357707469,Kiran Fernandes,1964-03-14,user827@example.com,Student,1670000,BR001,MG Road,Bengaluru,South,2021-02-03,Offline,Savings,Yes,20117.99,Active
+CUST00828,200737244056,Arjun Fernandes,1964-04-16,user828@example.com,Salaried,1875000,BR003,Shivamogga Main,Shivamogga,South,2024-01-23,Online,Savings,Yes,97519.44,Active
+CUST00829,334774804042,Vikram Gowda,1972-06-11,user829@example.com,Farmer,705000,BR008,Anna Nagar,Chennai,South,2015-06-29,Offline,Savings,Yes,22262.73,Active
+CUST00830,802835768946,Divya Reddy,1971-05-10,user830@example.com,Retired,770000,BR001,MG Road,Bengaluru,South,2023-07-22,Online,Savings,Yes,32408.47,Active
+CUST00831,151631337129,Lakshmi Khan,1973-05-14,user831@example.com,Self-employed,570000,BR003,Shivamogga Main,Shivamogga,South,2020-02-20,Offline,Savings,Yes,18292.64,Active
+CUST00832,468451477211,Lakshmi Patil,1991-03-26,user832@example.com,Student,1535000,BR004,Andheri,Mumbai,West,2015-05-21,Offline,Current,Yes,182916.96,Active
+CUST00833,963829265445,Chetan Patil,1969-08-07,user833@example.com,Salaried,1320000,BR004,Andheri,Mumbai,West,2015-03-13,Offline,Salary,Yes,18392.65,Active
+CUST00834,325763143343,Sneha Das,1966-01-10,user834@example.com,Business,120000,BR005,kothrud,Pune,West,2025-05-16,Online,Salary,Yes,16732.39,Active
+CUST00835,708876714629,Meera Fernandes,1975-12-07,user835@example.com,Retired,1160000,BR007,Salt Lake,Kolkata,East,2026-10-11,Offline,Fixed Deposit,Yes,70491.46,Active
+CUST00836,745134828528,Lakshmi Fernandes,1971-10-05,user836@example.com,Retired,2140000,BR007,Salt Lake,Kolkata,East,2021-09-19,Online,Savings,Yes,60844.33,Active
+CUST00837,994280701567,Harini Fernandes,1955-09-26,user837@example.com,Business,1180000,BR004,Andheri,Mumbai,West,2018-03-11,Offline,Fixed Deposit,Yes,103245.15,Active
+CUST00838,357138383897,Chetan Shetty,1957-05-20,user838@example.com,Retired,1340000,BR005,Kothrud,Pune,West,2023-05-23,Online,Fixed Deposit,No,23878.58,Dormant
+CUST00839,951814677126,Naveen Patil,1961-07-19,user839@example.com,Farmer,2160000,BR001,MG Road,Bengaluru,South,2017-04-09,Offline,Current,Yes,48856.35,Active
+CUST00840,963922166853,Imran Hegde,1990-12-10,user840@example.com,Self-employed,2035000,BR006,connaught place,Delhi,North,2016-02-22,Offline,Savings,Yes,41029.15,Active
+CUST00841,756702780329,Chetan Fernandes,1987-10-24,user841@example.com,Salaried,230000,BR006,Connaught Place,Delhi,North,2024-11-12,Offline,Savings,Yes,10755.22,Dormant
+CUST00842,400659889315,Lakshmi Nair,1996-02-03,user842@example.com,Business,2485000,BR007,Salt Lake,Kolkata,East,2020-09-21,Online,Fixed Deposit,Yes,50731.94,Active
+CUST00843,693263798805,Priya Bhat,1993-02-26,user843@example.com,Farmer,1465000,BR006,Connaught Place,Delhi,North,2023-05-07,Online,Fixed Deposit,Yes,5666.3,Active
+CUST00844,977249879964,Vikram Khan,1991-07-22,user844@example.com,Retired,885000,BR004,Andheri,Mumbai,West,2020-01-28,Online,Savings,Yes,72921.83,Active
+CUST00845,221008543719,Chetan Iyer,1975-10-30,user845@example.com,Farmer,325000,BR004,Andheri,Mumbai,West,2020-07-30,Offline,Fixed Deposit,Yes,11249.13,Active
+CUST00846,241844645681,Priya Gowda,1974-07-17,user846@example.com,Student,2370000,BR006,Connaught Place,Delhi,North,2016-04-11,Offline,Savings,Yes,28962.38,Closed
+CUST00847,490905848547,Lakshmi Iyer,1982-05-22,user847@example.com,Self-employed,140000,BR005,Kothrud,Pune,West,2020-06-15,Offline,Savings,Yes,12700.94,Active
+CUST00848,966681384799,Arjun Nair,1976-02-20,user848@example.com,Retired,340000,BR001,MG Road,Bengaluru,South,2015-01-18,Online,Savings,No,26817.13,Active
+CUST00849,745267002855,Rahul Gowda,1991-11-06,user849@example.com,Retired,300000,BR001,MG Road,Bengaluru,South,2015-01-02,Offline,Salary,No,80457.84,Active
+CUST00850,118570457049,Arjun Bhat,1983-11-12,user850@example.com,Business,1895000,BR005,Kothrud,Pune,West,2018-07-13,Offline,Savings,Yes,33333.99,Active
+CUST00851,388511190574,Naveen Hegde,1973-10-01,user851@example.com,Business,210000,BR005,Kothrud,Pune,West,2023-12-30,Offline,Savings,No,6312.14,Active
+CUST00852,237664005555,Bhavana Nair,1960-08-28,user852@example.com,Salaried,1765000,BR002,Jayanagar,Bengaluru,South,2025-01-25,Online,Savings,Yes,87476.95,Active
+CUST00853,562747155483,  JOSEPH HEGDE ,1984-06-07,user853@example.com,Business,2200000,BR004,Andheri,Mumbai,West,2025-08-12,Online,Savings,Yes,35883.56,Active
+CUST00854,226813571724,Kiran Kulkarni,1991-08-05,user854@example.com,Salaried,2345000,BR008,Anna Nagar,Chennai,South,2017-12-24,Offline,Fixed Deposit,Yes,27405.19,Active
+CUST00855,171922084729,Imran Nair,1965-10-07,,Farmer,1940000,BR001,mg road,Bengaluru,South,2018-02-23,Offline,Savings,Yes,18042.4,Active
+CUST00856,591671732584,Imran Rao,1989-08-11,user856@example.com,Retired,1120000,BR002,Jayanagar,Bengaluru,South,2025-10-30,Offline,Savings,Yes,59727.18,Active
+CUST00857,498478548963,Lakshmi Sharma,1979-03-03,user857@example.com,Student,2495000,BR008,Anna Nagar,Chennai,South,2021-07-05,Offline,Savings,Yes,21144.23,Active
+CUST00858,750744401927,Rahul Iyer,1975-02-25,user858@example.com,Salaried,1475000,BR006,Connaught Place,Delhi,North,2019-12-31,Online,Salary,No,19991.68,Active
+CUST00859,594389622444,Manoj Iyer,1974-04-16,,Self-employed,2150000,BR007,Salt Lake,Kolkata,East,2015-01-19,Online,Savings,Yes,314501.72,Active
+CUST00860,342682139286,Sneha Sharma,1978-12-16,user860@example.com,Retired,1795000,BR008,Anna Nagar,Chennai,South,2019-10-15,Offline,Savings,Yes,7094.88,Active
+CUST00861,778370394729,Arjun Kulkarni,1955-12-05,user861@example.com,Student,640000,BR004,Andheri,Mumbai,West,2025-10-06,Online,Fixed Deposit,Yes,67214.63,Active
+CUST00862,899050168462,Harini Hegde,1961-12-23,user862@example.com,Business,410000,BR002,Jayanagar,Bengaluru,South,2016-09-16,Offline,Salary,Yes,72112.58,Active
+CUST00863,825278160363,Naveen Bhat,1984-12-18,user863@example.com,Farmer,1975000,BR002,Jayanagar,Bengaluru,South,2025-10-17,Online,Salary,Yes,17612.3,Active
+CUST00864,432952097715,Vikram Reddy,1956-05-03,user864@example.com,Business,1705000,BR008,Anna Nagar,Chennai,South,2022-11-18,Online,Savings,Yes,102866.29,Active
+CUST00865,806341914182,  JOSEPH GOWDA ,1980-01-03,,Farmer,160000,BR004,Andheri,Mumbai,West,2026-02-01,Offline,Savings,Yes,56191.13,Active
+CUST00866,134205232011,Aarav Kulkarni,1961-01-05,user866@example.com,Self-employed,2065000,BR008,Anna Nagar,Chennai,South,2016-11-29,Offline,Current,Yes,17524.64,Active
+CUST00867,569876368241,Ananya Kulkarni,1979-02-03,user867@example.com,Farmer,2205000,BR004,Andheri,Mumbai,West,2021-12-31,Offline,Savings,No,28455.34,Active
+CUST00868,218910883301,Imran Gupta,1971-04-27,user868@example.com,Business,1460000,BR002,Jayanagar,Bengaluru,South,2026-11-28,Online,Savings,Yes,119297.22,Active
+CUST00869,883789736548,Kavya Shetty,1989-06-13,user869@example.com,Retired,2050000,BR002,Jayanagar,Bengaluru,South,2020-12-04,Offline,Salary,Yes,60082.29,Active
+CUST00870,589238439747,Vikram Hegde,1995-03-01,user870@example.com,Business,295000,BR005,Kothrud,Pune,West,2017-04-02,Offline,Fixed Deposit,Yes,30315.62,Dormant
+CUST00871,452534310748,Deepa Iyer,1962-07-21,user871@example.com,Business,550000,BR002,Jayanagar,Bengaluru,South,2022-06-29,Online,Fixed Deposit,Yes,360312.36,Active
+CUST00872,261526407509,Priya Iyer,1985-07-26,user872@example.com,Business,1685000,BR007,Salt Lake,Kolkata,East,2015-02-13,Offline,Savings,Yes,51768.02,Active
+CUST00873,237721056529,Naveen Hegde,1973-02-22,user873@example.com,Farmer,1775000,BR006,Connaught Place,Delhi,North,2018-01-20,Offline,Savings,Yes,7219.52,Active
+CUST00874,784080984782,  JOSEPH KHAN ,1991-07-14,user874@example.com,Self-employed,300000,BR003,Shivamogga Main,Shivamogga,South,2019-02-19,Offline,Savings,Yes,52271.09,Active
+CUST00875,742669170937,Farhan Khan,1984-03-28,user875@example.com,Self-employed,2130000,BR002,Jayanagar,Bengaluru,South,2015-01-24,Online,Savings,Yes,13044.11,Active
+CUST00876,884039220820,Lakshmi Fernandes,1984-09-29,user876@example.com,Student,1370000,BR005,Kothrud,Pune,West,2024-12-11,Online,Current,Yes,142869.77,Active
+CUST00877,518008488562,Ganesh Rao,1962-02-11,user877@example.com,Business,845000,BR007,Salt Lake,Kolkata,East,2025-05-25,Online,Salary,Yes,18775.3,Active
+CUST00878,757106922666,Aarav Naik,1970-08-09,user878@example.com,Student,680000,BR002,Jayanagar,Bengaluru,South,2025-03-11,Online,Savings,Yes,32128.8,Dormant
+CUST00879,424401271462,Divya Naik,1979-10-01,user879@example.com,Self-employed,1440000,BR007,Salt Lake,Kolkata,East,2019-11-29,Offline,Fixed Deposit,Yes,275347.53,Active
+CUST00880,655999474067,Aarav Gowda,1995-04-26,user880@example.com,Retired,2475000,BR002,Jayanagar,Bengaluru,South,2020-05-30,Online,Salary,Yes,12315.13,Active
+CUST00881,575046690837,Naveen Rao,1969-09-07,user881@example.com,Self-employed,2075000,BR003,Shivamogga Main,Shivamogga,South,2015-06-10,Offline,Salary,Yes,23762.64,Active
+CUST00882,972304329325,Ganesh Reddy,1959-04-24,user882@example.com,Retired,970000,BR007,Salt Lake,Kolkata,East,2023-01-02,Online,Current,No,35573.47,Active
+CUST00883,227568171232,Pooja Rao,1980-05-08,user883@example.com,Self-employed,1520000,BR002,Jayanagar,Bengaluru,South,2017-04-25,Offline,Savings,No,32320.2,Active
+CUST00884,820922255341,Joseph Reddy,1959-05-06,user884@example.com,Business,355000,BR004,Andheri,Mumbai,West,2023-04-27,Online,Savings,Yes,25392.86,Active
+CUST00885,708893058523,Bhavana Gowda,1956-12-24,user885@example.com,Business,2155000,BR005,Kothrud,Pune,West,2020-05-29,Offline,Savings,Yes,28967.7,Active
+CUST00886,573369919587,Arjun Iyer,1974-02-27,user886@example.com,Retired,170000,BR005,Kothrud,Pune,West,2015-01-01,Offline,Fixed Deposit,Yes,51815.48,Active
+CUST00887,551952938516,Deepa Iyer,1963-10-14,,Self-employed,2455000,BR001,MG Road,Bengaluru,South,2019-01-09,Offline,Savings,Yes,66629.29,Active
+CUST00888,540034427145,Harini Gupta,1992-05-24,user888@example.com,Salaried,335000,BR003,Shivamogga Main,Shivamogga,South,2016-06-02,Offline,Savings,Yes,64569.5,Active
+CUST00889,900650578998,Chetan Gupta,1965-04-14,user889@example.com,Retired,2420000,BR002,Jayanagar,Bengaluru,South,2024-09-30,Online,Savings,Yes,21310.15,Active
+CUST00890,444005774255,Sneha Reddy,1962-09-21,user890@example.com,Salaried,620000,BR008,Anna Nagar,Chennai,South,2024-07-12,Online,Salary,Yes,28036.49,Active
+CUST00891,445430321140,Pooja Bhat,1990-09-25,user891@example.com,Self-employed,1605000,BR002,Jayanagar,Bengaluru,South,2017-08-02,Offline,Fixed Deposit,Yes,265238.28,Active
+CUST00892,382029490777,Ananya Patil,1965-10-15,user892@example.com,Retired,355000,BR004,Andheri,Mumbai,West,2017-11-01,Offline,Savings,Yes,19588.44,Dormant
+CUST00893,852274855980,Chetan Patil,1977-01-01,user893@example.com,Salaried,1200000,BR001,MG Road,Bengaluru,South,2024-08-04,Offline,Savings,Yes,83794.81,Active
+CUST00894,623655233365,Joseph Kulkarni,1985-07-25,user894@example.com,Self-employed,195000,BR008,Anna Nagar,Chennai,South,2018-09-10,Online,Salary,Yes,114090.21,Active
+CUST00895,199072583186,Arjun Gowda,1991-02-16,user895@example.com,Self-employed,500000,BR004,Andheri,Mumbai,West,2025-10-13,Online,Salary,Yes,122924.83,Active
+CUST00896,193766746282,Priya Shetty,1966-09-13,user896@example.com,Salaried,505000,BR005,Kothrud,Pune,West,2021-07-21,Online,Savings,Yes,3464.99,Active
+CUST00897,572846822785,  NAVEEN SHARMA ,1976-01-13,user897@example.com,Farmer,1745000,BR006,Connaught Place,Delhi,North,2023-07-06,Online,Savings,Yes,23721.42,Active
+CUST00898,916458527301,Naveen Khan,1971-12-11,user898@example.com,Farmer,910000,BR003,Shivamogga Main,Shivamogga,South,2024-02-02,Online,Savings,Yes,29049.89,Active
+CUST00899,511194997777,Vikram Sharma,1973-03-30,,Retired,2110000,BR008,Anna Nagar,Chennai,South,2016-03-10,Online,Savings,No,88751.13,Active
+CUST00900,245220443325,Arjun Sharma,1996-08-19,,Self-employed,1995000,BR005,Kothrud,Pune,West,2016-01-20,Online,Savings,Yes,34942.17,Active
+CUST00901,166814103555,Naveen Reddy,1978-09-13,user901@example.com,Self-employed,555000,BR007,Salt Lake,Kolkata,East,2019-03-18,Offline,Savings,Yes,40337.35,Active
+CUST00902,716592318610,Priya Hegde,1962-02-11,user902@example.com,Salaried,910000,BR007,Salt Lake,Kolkata,East,2021-09-03,Online,Salary,Yes,104460.69,Active
+CUST00903,835855226311,Manoj Sharma,1983-05-02,user903@example.com,Business,1965000,BR007,salt lake,Kolkata,East,2021-07-16,Online,Savings,Yes,57341.43,Active
+CUST00904,551496545441,Priya Patil,1993-10-27,user904@example.com,Retired,2205000,BR005,Kothrud,Pune,West,2019-04-20,Offline,Savings,Yes,67641.0,Active
+CUST00905,567078914303,Aarav Iyer,1965-10-30,user905@example.com,Self-employed,275000,BR002,Jayanagar,Bengaluru,South,2023-04-06,Online,Savings,Yes,57033.23,Closed
+CUST00906,158931506885,Harini Sharma,1964-03-06,user906@example.com,Self-employed,430000,BR005,Kothrud,Pune,West,2020-05-10,Offline,Savings,Yes,28793.03,Active
+CUST00907,417691853029,Chetan Shetty,1986-11-28,user907@example.com,Retired,350000,BR002,Jayanagar,Bengaluru,South,2017-02-13,Offline,Savings,Yes,48047.4,Active
+CUST00908,441881158100,Farhan Nair,1965-02-15,user908@example.com,Student,2060000,BR007,Salt Lake,Kolkata,East,2022-03-31,Online,Savings,Yes,80395.5,Active
+CUST00909,213179458577,Aarav Rao,1991-10-19,user909@example.com,Retired,2485000,BR003,Shivamogga Main,Shivamogga,South,2019-09-06,Online,Salary,Yes,16566.69,Active
+CUST00910,656532922316,Meera Khan,1987-07-06,user910@example.com,Salaried,315000,BR005,Kothrud,Pune,West,2017-09-07,Offline,Fixed Deposit,No,25627.95,Active
+CUST00911,268417430757,Bhavana Hegde,1965-02-17,user911@example.com,Self-employed,520000,BR002,Jayanagar,Bengaluru,South,2021-07-22,Online,Savings,Yes,249088.27,Active
+CUST00912,631101638339,  NAVEEN NAIR ,1975-03-30,user912@example.com,Business,1450000,BR002,Jayanagar,Bengaluru,South,2020-05-21,Online,Savings,Yes,103149.79,Active
+CUST00913,482716883762,  ANANYA DAS ,1965-08-29,user913@example.com,Business,1210000,BR001,MG Road,Bengaluru,South,2022-07-27,Online,Savings,Yes,15747.54,Active
+CUST00914,713516207200,Sneha Gowda,1961-11-28,user914@example.com,Farmer,1030000,BR001,MG Road,Bengaluru,South,2023-08-31,Online,Savings,No,9436.12,Active
+CUST00915,226132714276,Pooja Patil,1976-10-09,user915@example.com,Farmer,860000,BR007,Salt Lake,Kolkata,East,2017-06-10,Offline,Savings,Yes,32470.85,Active
+CUST00916,408218044268,Harini Iyer,1961-02-14,user916@example.com,Self-employed,1895000,BR008,Anna Nagar,Chennai,South,2026-11-09,Online,Savings,Yes,234253.88,Active
+CUST00917,347278876628,Rahul Gowda,1980-10-01,user917@example.com,Self-employed,1585000,BR005,Kothrud,Pune,West,2021-05-29,Online,Savings,No,64067.86,Closed
+CUST00918,571618424652,Sneha Fernandes,1959-01-08,user918@example.com,Farmer,1565000,BR005,Kothrud,Pune,West,2025-03-26,Offline,Savings,Yes,36355.08,Active
+CUST00919,717810237117,Sneha Reddy,1959-11-11,user919@example.com,Retired,260000,BR003,Shivamogga Main,Shivamogga,South,2019-04-09,Online,Salary,Yes,21449.06,Active
+CUST00920,945999235805,Pooja Naik,1983-09-20,user920@example.com,Self-employed,700000,BR003,Shivamogga Main,Shivamogga,South,2023-12-05,Online,Salary,No,37948.93,Active
+CUST00921,786414916665,Priya Das,1961-03-19,user921@example.com,Student,2390000,BR004,andheri,Mumbai,West,2026-09-01,Online,Current,Yes,178260.53,Active
+CUST00922,841369652067,Lakshmi Kulkarni,1973-03-22,user922@example.com,Student,1000000,BR001,MG Road,Bengaluru,South,2018-04-21,Offline,Savings,Yes,30570.46,Active
+CUST00923,712645727915,Farhan Rao,1959-05-29,user923@example.com,Salaried,760000,BR008,Anna Nagar,Chennai,South,2024-07-21,Online,Current,Yes,29606.28,Active
+CUST00924,765832690225,  RAHUL HEGDE ,1993-05-03,user924@example.com,Student,2440000,BR005,Kothrud,Pune,West,2015-11-29,Online,Fixed Deposit,Yes,90249.95,Active
+CUST00925,825544892360,Arjun Gowda,1991-12-11,user925@example.com,Farmer,1730000,BR004,Andheri,Mumbai,West,2022-07-06,Offline,Salary,Yes,131344.04,Active
+CUST00926,863771718361,Imran Sharma,1989-09-14,user926@example.com,Self-employed,1060000,BR008,Anna Nagar,Chennai,South,2024-02-23,Online,Current,Yes,18662.14,Active
+CUST00927,131213450306,Aarav Naik,1981-11-11,user927@example.com,Self-employed,450000,BR008,Anna Nagar,Chennai,South,2024-12-05,Online,Savings,Yes,46727.14,Active
+CUST00928,397127624567,Pooja Gowda,1996-05-24,user928@example.com,Student,1460000,BR008,Anna Nagar,Chennai,South,2025-08-20,Online,Savings,Yes,54523.34,Active
+CUST00929,940536690954,Farhan Reddy,1965-05-30,user929@example.com,Student,395000,BR004,Andheri,Mumbai,West,2025-03-07,Online,Savings,No,16768.41,Active
+CUST00930,483711625145,Manoj Rao,1985-05-31,user930@example.com,Self-employed,930000,BR004,Andheri,Mumbai,West,2018-09-07,Online,Current,Yes,10396.56,Active
+CUST00931,297594719776,Rahul Das,1963-07-17,user931@example.com,Retired,945000,BR007,salt lake,Kolkata,East,2017-09-20,Online,Savings,Yes,25103.22,Active
+CUST00932,258354854541,Bhavana Gupta,1957-05-16,user932@example.com,Student,2015000,BR005,Kothrud,Pune,West,2021-05-21,Online,Savings,Yes,162766.89,Active
+CUST00933,823986836311,Deepa Patil,1992-05-29,user933@example.com,Farmer,1445000,BR002,Jayanagar,Bengaluru,South,2015-04-25,Online,Savings,Yes,129741.37,Active
+CUST00934,174735799705,Rahul Kulkarni,1965-06-28,user934@example.com,Retired,1860000,BR008,Anna Nagar,Chennai,South,2024-10-27,Offline,Salary,Yes,152988.92,Active
+CUST00935,912358165924,Imran Iyer,1977-02-08,user935@example.com,Self-employed,275000,BR008,Anna Nagar,Chennai,South,2015-07-07,Offline,Current,Yes,2436.05,Active
+CUST00936,198915919054,Divya Fernandes,1971-05-18,user936@example.com,Self-employed,525000,BR003,Shivamogga Main,Shivamogga,South,2015-05-07,Offline,Savings,Yes,11268.69,Active
+CUST00937,683025110578,Priya Das,1979-03-08,user937@example.com,Business,305000,BR001,MG Road,Bengaluru,South,2022-07-07,Offline,Fixed Deposit,Yes,44886.63,Active
+CUST00938,513240849105,Priya Khan,1982-12-19,,Farmer,2160000,BR004,Andheri,Mumbai,West,2024-08-23,Online,Savings,Yes,116612.27,Active
+CUST00939,600019373152,Pooja Gupta,1968-02-03,user939@example.com,Salaried,845000,BR005,Kothrud,Pune,West,2026-05-19,Online,Savings,Yes,17980.76,Active
+CUST00940,273262828950,Naveen Bhat,1959-02-10,user940@example.com,Self-employed,595000,BR001,MG Road,Bengaluru,South,2024-11-24,Online,Savings,No,6264.93,Active
+CUST00941,440891782309,Sneha Gowda,1982-05-20,user941@example.com,Business,2260000,BR008,Anna Nagar,Chennai,South,2026-02-06,Online,Savings,Yes,84372.2,Active
+CUST00942,459581516648,Rahul Reddy,1990-06-18,user942@example.com,Salaried,1900000,BR008,Anna Nagar,Chennai,South,2015-11-09,Offline,Savings,Yes,104676.92,Active
+CUST00943,755272824750,Kiran Fernandes,1980-07-13,user943@example.com,Farmer,760000,BR006,Connaught Place,Delhi,North,2025-03-29,Online,Current,Yes,11578.59,Dormant
+CUST00944,267729677728,Manoj Fernandes,1970-11-01,user944@example.com,Farmer,2140000,BR004,Andheri,Mumbai,West,2018-02-23,Offline,Current,Yes,9005.46,Active
+CUST00945,929604758482,Farhan Shetty,1962-05-17,user945@example.com,Business,2455000,BR006,Connaught Place,Delhi,North,2024-01-30,Online,Current,No,126711.52,Active
+CUST00946,154193202348,Rahul Patil,1993-12-13,user946@example.com,Salaried,1550000,BR007,Salt Lake,Kolkata,East,2019-12-21,Offline,Savings,Yes,64396.8,Active
+CUST00947,188794019516,Aarav Naik,1993-02-18,user947@example.com,Business,900000,BR005,Kothrud,Pune,West,2023-08-31,Online,Savings,Yes,46619.49,Active
+CUST00948,586499977257,Priya Gowda,1981-11-14,,Farmer,655000,BR002,Jayanagar,Bengaluru,South,2025-10-17,Online,Savings,Yes,29779.06,Active
+CUST00949,566699473017,Harini Bhat,1992-02-15,user949@example.com,Retired,365000,BR002,Jayanagar,Bengaluru,South,2022-04-30,Online,Savings,Yes,16598.34,Active
+CUST00950,767805832031,Imran Sharma,1992-12-22,user950@example.com,Business,1285000,BR001,MG Road,Bengaluru,South,2020-12-17,Online,Salary,Yes,23704.29,Active
+CUST00951,557165098695,Bhavana Naik,1988-12-28,user951@example.com,Business,2395000,BR001,MG Road,Bengaluru,South,2017-12-14,Offline,Savings,Yes,14312.9,Active
+CUST00952,337396443949,Lakshmi Gupta,1993-10-04,user952@example.com,Student,1925000,BR001,MG Road,Bengaluru,South,2022-04-11,Offline,Savings,Yes,23869.51,Active
+CUST00953,665883171878,Joseph Khan,1971-04-26,user953@example.com,Salaried,330000,BR006,Connaught Place,Delhi,North,2024-06-18,Offline,Savings,Yes,92704.43,Active
+CUST00954,478445964518,Imran Rao,1994-08-02,user954@example.com,Business,455000,BR003,Shivamogga Main,Shivamogga,South,2015-02-21,Online,Savings,Yes,148000.04,Active
+CUST00955,222105549288,Bhavana Kulkarni,1964-05-06,user955@example.com,Salaried,845000,BR006,Connaught Place,Delhi,North,2016-07-21,Online,Savings,Yes,3763.04,Active
+CUST00956,844245876540,Naveen Fernandes,1961-06-18,user956@example.com,Farmer,1765000,BR007,Salt Lake,Kolkata,East,2026-01-02,Online,Salary,No,20175.06,Active
+CUST00957,751454137968,Chetan Das,1967-12-01,user957@example.com,Self-employed,460000,BR003,Shivamogga Main,Shivamogga,South,2023-04-10,Online,Fixed Deposit,Yes,19923.97,Active
+CUST00958,677615689420,Suresh Rao,1957-08-24,user958@example.com,Student,1000000,BR005,Kothrud,Pune,West,2017-01-28,Offline,Savings,Yes,32826.54,Active
+CUST00959,437872761622,Arjun Bhat,1995-05-14,user959@example.com,Business,2325000,BR003,Shivamogga Main,Shivamogga,South,2019-01-20,Offline,Savings,Yes,41204.69,Closed
+CUST00960,340713234664,Chetan Gowda,1995-05-10,user960@example.com,Self-employed,1320000,BR008,Anna Nagar,Chennai,South,2023-07-30,Online,Savings,Yes,13025.06,Active
+CUST00961,162703623248,  FARHAN REDDY ,1996-07-12,user961@example.com,Retired,2445000,BR008,Anna Nagar,Chennai,South,2019-11-15,Offline,Current,Yes,77686.84,Active
+CUST00962,323371315180,Deepa Shetty,1984-06-25,user962@example.com,Farmer,1915000,BR007,Salt Lake,Kolkata,East,2022-05-02,Offline,Savings,Yes,136901.71,Active
+CUST00963,942720833045,Imran Hegde,1960-06-24,user963@example.com,Salaried,1580000,BR005,Kothrud,Pune,West,2024-05-16,Online,Current,Yes,4299.29,Dormant
+CUST00964,938108041697,Rahul Naik,1995-01-26,user964@example.com,Salaried,965000,BR002,Jayanagar,Bengaluru,South,2019-01-18,Offline,Salary,No,32396.07,Active
+CUST00965,418925027836,Meera Shetty,1986-10-03,user965@example.com,Self-employed,2045000,BR004,Andheri,Mumbai,West,2025-12-30,Offline,Savings,Yes,15373.06,Active
+CUST00966,230258293666,Joseph Sharma,1956-09-08,user966@example.com,Retired,2330000,BR004,Andheri,Mumbai,West,2018-11-20,Offline,Savings,Yes,43551.97,Active
+CUST00967,645494046286,Farhan Das,1965-08-15,user967@example.com,Business,160000,BR006,Connaught Place,Delhi,North,2019-02-21,Offline,Savings,Yes,21049.09,Active
+CUST00968,575654803776,Kiran Gowda,1975-08-24,user968@example.com,Salaried,2110000,BR006,Connaught Place,Delhi,North,2017-06-15,Online,Salary,Yes,8749.19,Active
+CUST00969,242488524208,Joseph Das,1968-07-31,user969@example.com,Retired,1180000,BR001,MG Road,Bengaluru,South,2017-01-27,Online,Savings,No,68916.97,Active
+CUST00970,685748530791,Sneha Shetty,1957-03-04,user970@example.com,Student,1310000,BR003,Shivamogga Main,Shivamogga,South,2023-12-03,Online,Salary,Yes,60101.62,Active
+CUST00971,352130348254,Bhavana Gowda,1972-02-29,user971@example.com,Self-employed,2020000,BR002,Jayanagar,Bengaluru,South,2017-07-12,Offline,Savings,Yes,91571.88,Active
+CUST00972,716328933739,Sneha Reddy,1980-08-26,user972@example.com,Farmer,2105000,BR001,MG Road,Bengaluru,South,2021-08-02,Online,Savings,Yes,37886.52,Active
+CUST00973,838018636669,Harini Patil,1967-10-05,user973@example.com,Farmer,460000,BR002,Jayanagar,Bengaluru,South,2017-01-08,Online,Current,Yes,15654.64,Active
+CUST00974,490009660086,Chetan Rao,1970-09-12,user974@example.com,Self-employed,1575000,BR004,Andheri,Mumbai,West,2023-03-24,Offline,Salary,Yes,43884.15,Active
+CUST00975,534101258787,Vikram Naik,1965-04-07,user975@example.com,Farmer,2070000,BR001,MG Road,Bengaluru,South,2017-03-07,Offline,Savings,Yes,91412.2,Active
+CUST00976,915450068702,Aarav Khan,1956-02-25,user976@example.com,Farmer,270000,BR002,Jayanagar,Bengaluru,South,2018-07-03,Online,Savings,Yes,8070.79,Active
+CUST00977,576923056688,Manoj Gowda,1993-08-31,user977@example.com,Farmer,785000,BR007,Salt Lake,Kolkata,East,2024-07-23,Online,Savings,Yes,211845.27,Dormant
+CUST00978,602591667934,Aarav Iyer,1966-03-15,user978@example.com,Student,1060000,BR005,Kothrud,Pune,West,2015-09-23,Online,Savings,Yes,19571.34,Dormant
+CUST00979,185560741164,Sneha Gowda,1981-06-21,user979@example.com,Salaried,470000,BR006,Connaught Place,Delhi,North,2024-12-06,Online,Fixed Deposit,Yes,78546.74,Active
+CUST00980,447300118003,Lakshmi Rao,1979-11-23,user980@example.com,Student,1535000,BR002,Jayanagar,Bengaluru,South,2015-12-28,Online,Savings,Yes,15652.7,Active
+CUST00981,570624302032,Ganesh Gowda,1974-01-04,user981@example.com,Salaried,2340000,BR008,Anna Nagar,Chennai,South,2018-08-19,Offline,Savings,Yes,69789.11,Active
+CUST00982,544844364378,  FARHAN SHARMA ,1959-07-24,user982@example.com,Retired,825000,BR007,Salt Lake,Kolkata,East,2025-02-27,Online,Savings,Yes,35700.73,Active
+CUST00983,803126944073,Kiran Patil,1956-02-11,user983@example.com,Retired,765000,BR002,Jayanagar,Bengaluru,South,2019-05-30,Online,Savings,Yes,36017.09,Dormant
+CUST00984,419621561799,Pooja Rao,1985-02-06,user984@example.com,Student,2395000,BR006,Connaught Place,Delhi,North,2019-06-18,Offline,Salary,Yes,12937.07,Active
+CUST00985,542876297368,Arjun Das,1965-10-16,user985@example.com,Farmer,965000,BR002,Jayanagar,Bengaluru,South,2026-10-07,Offline,Current,Yes,45395.01,Active
+CUST00986,286078462460,Arjun Shetty,1981-05-26,user986@example.com,Retired,290000,BR001,MG Road,Bengaluru,South,2025-01-09,Online,Savings,No,127789.89,Active
+CUST00987,605166001421,Vikram Khan,1966-03-08,,Retired,880000,BR001,MG Road,Bengaluru,South,2022-01-24,Online,Salary,Yes,67876.23,Active
+CUST00988,859487768166,Meera Fernandes,1984-01-26,user988@example.com,Salaried,1170000,BR008,Anna Nagar,Chennai,South,2020-01-07,Online,Savings,Yes,11260.0,Active
+CUST00989,499087372233,Ananya Naik,1966-02-19,user989@example.com,Retired,860000,BR008,Anna Nagar,Chennai,South,2020-12-20,Online,Savings,Yes,182561.96,Active
+CUST00990,577119884818,Sneha Bhat,1986-12-01,user990@example.com,Salaried,1435000,BR001,MG Road,Bengaluru,South,2016-07-02,Offline,Savings,No,17995.8,Active
+CUST00991,219591149697,Deepa Shetty,1957-06-18,user991@example.com,Retired,2165000,BR002,Jayanagar,Bengaluru,South,2024-03-18,Offline,Current,Yes,11701.57,Active
+CUST00992,577786406153,Vikram Bhat,1958-09-30,user992@example.com,Retired,195000,BR003,Shivamogga Main,Shivamogga,South,2017-07-06,Offline,Fixed Deposit,Yes,95962.13,Active
+CUST00993,540615847120,Chetan Patil,1994-06-25,user993@example.com,Salaried,1500000,BR002,Jayanagar,Bengaluru,South,2025-02-13,Offline,Savings,Yes,23556.33,Active
+CUST00994,188149747921,Meera Kulkarni,1992-03-06,user994@example.com,Salaried,520000,BR008,Anna Nagar,Chennai,South,2017-02-06,Offline,Salary,Yes,37698.25,Active
+CUST00995,917376405323,Rahul Khan,1980-02-08,user995@example.com,Self-employed,1745000,BR003,Shivamogga Main,Shivamogga,South,2024-07-01,Offline,Savings,Yes,15213.94,Active
+CUST00996,341976367027,Ganesh Gowda,1970-11-27,user996@example.com,Retired,1545000,BR007,Salt Lake,Kolkata,East,2017-07-10,Offline,Savings,Yes,6583.39,Active
+CUST00997,956129010748,Kavya Shetty,1963-02-25,user997@example.com,Retired,755000,BR008,Anna Nagar,Chennai,South,2023-12-06,Online,Savings,Yes,30787.28,Active
+CUST00998,182326503133,Naveen Hegde,1974-11-30,user998@example.com,Self-employed,1160000,BR003,Shivamogga Main,Shivamogga,South,2016-06-14,Online,Current,Yes,15510.62,Active
+CUST00999,797977210972,Aarav Iyer,1978-11-23,user999@example.com,Retired,1255000,BR005,Kothrud,Pune,West,2023-12-22,Online,Savings,Yes,43812.53,Active
+CUST01000,680310325648,Aarav Gowda,1958-04-25,user1000@example.com,Retired,1755000,BR002,Jayanagar,Bengaluru,South,2021-09-22,Online,Salary,Yes,15445.09,Active

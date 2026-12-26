@@ -1,0 +1,874 @@
+month,region,branch_name,account_type,channel,txn_type,kyc_done,txn_count,total_amount
+2025-01-01,East,Salt Lake,Savings,ATM,Withdrawal,Yes,1,74529.43
+2025-01-01,North,Connaught Place,Salary,Net Banking,Transfer,Yes,1,60109.59
+2025-01-01,North,Connaught Place,Savings,ATM,Deposit,Yes,1,3916.73
+2025-01-01,North,Connaught Place,Savings,UPI,Deposit,Yes,1,8124.56
+2025-01-01,North,Connaught Place,Savings,UPI,Transfer,Yes,1,62182.71
+2025-01-01,North,Connaught Place,Savings,UPI,Withdrawal,Yes,1,70764.38
+2025-01-01,South,Anna Nagar,Current,ATM,Withdrawal,Yes,1,27884.08
+2025-01-01,South,Anna Nagar,Current,Branch,Deposit,Yes,1,20782.68
+2025-01-01,South,Anna Nagar,Current,Branch,Withdrawal,Yes,1,36222.66
+2025-01-01,South,Anna Nagar,Current,UPI,Deposit,Yes,1,8348.13
+2025-01-01,South,Anna Nagar,Current,UPI,Withdrawal,Yes,1,839.74
+2025-01-01,South,Anna Nagar,Savings,ATM,Deposit,Yes,1,16292.47
+2025-01-01,South,Anna Nagar,Savings,UPI,Deposit,Yes,1,22077.3
+2025-01-01,South,Anna Nagar,Savings,UPI,Withdrawal,No,1,55674.87
+2025-01-01,South,Jayanagar,Fixed Deposit,UPI,Deposit,Yes,1,27400.7
+2025-01-01,South,Jayanagar,Salary,Net Banking,Transfer,Yes,1,42868.03
+2025-01-01,South,Jayanagar,Savings,ATM,Withdrawal,Yes,1,39731.16
+2025-01-01,South,Jayanagar,Savings,Branch,Transfer,Yes,1,40413.15
+2025-01-01,South,Jayanagar,Savings,Net Banking,Transfer,Yes,1,8419.01
+2025-01-01,South,Jayanagar,Savings,UPI,Withdrawal,Yes,1,18441.39
+2025-01-01,South,MG Road,Current,UPI,Deposit,Yes,1,34439.87
+2025-01-01,South,MG Road,Fixed Deposit,UPI,Transfer,Yes,1,71106.59
+2025-01-01,South,MG Road,Salary,UPI,Deposit,No,1,73904.08
+2025-01-01,South,MG Road,Salary,UPI,Withdrawal,Yes,1,72405.53
+2025-01-01,South,MG Road,Savings,ATM,Withdrawal,Yes,1,51199.8
+2025-01-01,South,MG Road,Savings,Net Banking,Withdrawal,Yes,1,24565.15
+2025-01-01,South,Shivamogga Main,Salary,ATM,Transfer,Yes,2,80657.33
+2025-01-01,South,Shivamogga Main,Salary,Net Banking,Withdrawal,Yes,1,71543.23
+2025-01-01,South,Shivamogga Main,Savings,UPI,Withdrawal,Yes,1,31535.41
+2025-01-01,West,Andheri,Salary,ATM,Transfer,Yes,1,62774.19
+2025-01-01,West,Andheri,Savings,ATM,Transfer,Yes,1,59931.62
+2025-01-01,West,Andheri,Savings,ATM,Withdrawal,No,1,36284.38
+2025-01-01,West,Andheri,Savings,UPI,Deposit,No,1,866.19
+2025-01-01,West,Andheri,Savings,UPI,Transfer,Yes,1,72577.7
+2025-01-01,West,Kothrud,Savings,ATM,Withdrawal,Yes,1,57039.64
+2025-01-01,West,Kothrud,Savings,Branch,Transfer,Yes,1,6940.17
+2025-01-01,West,Kothrud,Savings,Net Banking,Deposit,Yes,1,50217.81
+2025-02-01,East,Salt Lake,Fixed Deposit,Net Banking,Transfer,Yes,1,19426.27
+2025-02-01,East,Salt Lake,Savings,UPI,Deposit,Yes,2,58439.799999999996
+2025-02-01,East,Salt Lake,Savings,UPI,Withdrawal,Yes,2,43927.03999999999
+2025-02-01,North,Connaught Place,Current,UPI,Deposit,Yes,1,27827.61
+2025-02-01,North,Connaught Place,Current,UPI,Transfer,Yes,1,12102.55
+2025-02-01,North,Connaught Place,Salary,ATM,Withdrawal,No,1,54279.04
+2025-02-01,North,Connaught Place,Savings,ATM,Transfer,Yes,1,43027.77
+2025-02-01,North,Connaught Place,Savings,UPI,Deposit,Yes,1,48246.9
+2025-02-01,South,Anna Nagar,Current,Net Banking,Deposit,Yes,1,16544.84
+2025-02-01,South,Anna Nagar,Salary,Branch,Transfer,Yes,1,30978.75
+2025-02-01,South,Anna Nagar,Salary,UPI,Deposit,Yes,1,25360.82
+2025-02-01,South,Anna Nagar,Savings,UPI,Deposit,Yes,1,44708.75
+2025-02-01,South,Anna Nagar,Savings,UPI,Withdrawal,Yes,1,50040.12
+2025-02-01,South,Jayanagar,Current,UPI,Deposit,Yes,1,55323.52
+2025-02-01,South,Jayanagar,Current,UPI,Transfer,Yes,1,5993.55
+2025-02-01,South,Jayanagar,Salary,Branch,Deposit,Yes,1,21659.64
+2025-02-01,South,Jayanagar,Salary,Net Banking,Deposit,No,1,41060.03
+2025-02-01,South,Jayanagar,Salary,UPI,Deposit,Yes,1,20774.08
+2025-02-01,South,Jayanagar,Savings,ATM,Transfer,Yes,1,43161.57
+2025-02-01,South,Jayanagar,Savings,UPI,Deposit,Yes,1,56284.01
+2025-02-01,South,Jayanagar,Savings,UPI,Withdrawal,Yes,1,35638.61
+2025-02-01,South,MG Road,Current,ATM,Withdrawal,Yes,1,69533.2
+2025-02-01,South,MG Road,Current,UPI,Transfer,Yes,1,8485.14
+2025-02-01,South,MG Road,Salary,Branch,Transfer,Yes,2,135289.29
+2025-02-01,South,Shivamogga Main,Fixed Deposit,Net Banking,Withdrawal,No,1,16578.8
+2025-02-01,South,Shivamogga Main,Savings,UPI,Deposit,Yes,1,72526.87
+2025-02-01,West,Andheri,Current,Branch,Withdrawal,No,1,69889.14
+2025-02-01,West,Andheri,Current,UPI,Deposit,No,1,47219.88
+2025-02-01,West,Andheri,Salary,UPI,Withdrawal,Yes,1,2800.42
+2025-02-01,West,Andheri,Savings,UPI,Transfer,Yes,1,30552.26
+2025-02-01,West,Andheri,Savings,UPI,Withdrawal,Yes,1,63493.17
+2025-03-01,East,Salt Lake,Current,Branch,Deposit,No,1,8928.68
+2025-03-01,East,Salt Lake,Current,Branch,Transfer,Yes,1,55815.73
+2025-03-01,East,Salt Lake,Fixed Deposit,ATM,Withdrawal,Yes,1,8462.29
+2025-03-01,East,Salt Lake,Savings,UPI,Transfer,Yes,1,32886.53
+2025-03-01,North,Connaught Place,Current,UPI,Withdrawal,Yes,1,48962.62
+2025-03-01,North,Connaught Place,Savings,ATM,Deposit,Yes,1,70728.54
+2025-03-01,North,Connaught Place,Savings,ATM,Withdrawal,Yes,1,36369.55
+2025-03-01,North,Connaught Place,Savings,Branch,Withdrawal,Yes,1,33479.05
+2025-03-01,North,Connaught Place,Savings,Net Banking,Transfer,Yes,1,3647.61
+2025-03-01,North,Connaught Place,Savings,UPI,Deposit,Yes,1,53626.06
+2025-03-01,North,Connaught Place,Savings,UPI,Transfer,Yes,1,25106.37
+2025-03-01,South,Anna Nagar,Salary,ATM,Deposit,Yes,1,13171.16
+2025-03-01,South,Anna Nagar,Salary,Net Banking,Withdrawal,Yes,1,66181.88
+2025-03-01,South,Anna Nagar,Salary,UPI,Transfer,Yes,1,61929.82
+2025-03-01,South,Anna Nagar,Savings,ATM,Withdrawal,Yes,1,48878.54
+2025-03-01,South,Anna Nagar,Savings,UPI,Deposit,Yes,1,17224.62
+2025-03-01,South,Jayanagar,Current,ATM,Withdrawal,Yes,1,54193.7
+2025-03-01,South,Jayanagar,Fixed Deposit,UPI,Transfer,No,1,67137.76
+2025-03-01,South,Jayanagar,Fixed Deposit,UPI,Withdrawal,No,1,20223.25
+2025-03-01,South,Jayanagar,Salary,ATM,Deposit,No,1,40382.53
+2025-03-01,South,Jayanagar,Salary,UPI,Transfer,No,1,19476.02
+2025-03-01,South,Jayanagar,Savings,Net Banking,Deposit,No,1,53622.57
+2025-03-01,South,Jayanagar,Savings,Net Banking,Deposit,Yes,1,29752.76
+2025-03-01,South,Jayanagar,Savings,Net Banking,Withdrawal,Yes,1,51068.36
+2025-03-01,South,Jayanagar,Savings,UPI,Withdrawal,Yes,3,156730.21
+2025-03-01,South,MG Road,Savings,Branch,Deposit,Yes,1,25620.39
+2025-03-01,South,Shivamogga Main,Current,Branch,Deposit,Yes,1,46222.09
+2025-03-01,South,Shivamogga Main,Current,UPI,Transfer,Yes,1,12248.96
+2025-03-01,South,Shivamogga Main,Salary,ATM,Withdrawal,No,1,38401.0
+2025-03-01,South,Shivamogga Main,Savings,Branch,Deposit,Yes,1,54428.93
+2025-03-01,South,Shivamogga Main,Savings,UPI,Deposit,Yes,1,45918.89
+2025-03-01,West,Andheri,Salary,UPI,Deposit,Yes,1,54541.28
+2025-03-01,West,Andheri,Salary,UPI,Withdrawal,Yes,1,21098.75
+2025-03-01,West,Andheri,Savings,ATM,Withdrawal,Yes,1,34760.78
+2025-03-01,West,Andheri,Savings,Net Banking,Transfer,Yes,1,70834.2
+2025-03-01,West,Andheri,Savings,UPI,Deposit,No,1,27947.93
+2025-03-01,West,Andheri,Savings,UPI,Deposit,Yes,1,14596.83
+2025-03-01,West,Andheri,Savings,UPI,Withdrawal,No,1,58138.06
+2025-03-01,West,Kothrud,Fixed Deposit,ATM,Transfer,Yes,1,51241.27
+2025-03-01,West,Kothrud,Salary,UPI,Transfer,Yes,1,71032.17
+2025-03-01,West,Kothrud,Salary,UPI,Withdrawal,Yes,1,66540.73
+2025-03-01,West,Kothrud,Savings,ATM,Withdrawal,Yes,1,60859.14
+2025-03-01,West,Kothrud,Savings,Branch,Transfer,Yes,1,61248.44
+2025-03-01,West,Kothrud,Savings,UPI,Withdrawal,Yes,1,27418.16
+2025-04-01,East,Salt Lake,Salary,Net Banking,Deposit,Yes,1,5819.37
+2025-04-01,East,Salt Lake,Savings,Branch,Deposit,Yes,1,57042.64
+2025-04-01,East,Salt Lake,Savings,UPI,Deposit,Yes,3,89949.32
+2025-04-01,North,Connaught Place,Current,ATM,Deposit,No,1,40582.9
+2025-04-01,North,Connaught Place,Current,Net Banking,Withdrawal,Yes,1,55629.55
+2025-04-01,North,Connaught Place,Savings,ATM,Withdrawal,Yes,1,30380.4
+2025-04-01,North,Connaught Place,Savings,Net Banking,Transfer,Yes,1,26921.2
+2025-04-01,North,Connaught Place,Savings,UPI,Deposit,Yes,1,59318.18
+2025-04-01,North,Connaught Place,Savings,UPI,Transfer,Yes,1,29821.8
+2025-04-01,North,Connaught Place,Savings,UPI,Withdrawal,Yes,1,73404.64
+2025-04-01,South,Anna Nagar,Salary,UPI,Withdrawal,Yes,1,16573.81
+2025-04-01,South,Anna Nagar,Savings,ATM,Withdrawal,No,1,70330.8
+2025-04-01,South,Anna Nagar,Savings,Net Banking,Deposit,Yes,1,57045.21
+2025-04-01,South,Anna Nagar,Savings,UPI,Withdrawal,Yes,1,25082.02
+2025-04-01,South,Jayanagar,Current,Branch,Deposit,Yes,1,16742.24
+2025-04-01,South,Jayanagar,Current,UPI,Withdrawal,Yes,1,67504.62
+2025-04-01,South,Jayanagar,Salary,Branch,Deposit,Yes,1,14321.41
+2025-04-01,South,Jayanagar,Salary,UPI,Deposit,No,1,71516.13
+2025-04-01,South,Jayanagar,Savings,ATM,Transfer,Yes,1,71486.61
+2025-04-01,South,Jayanagar,Savings,Net Banking,Transfer,Yes,1,69056.72
+2025-04-01,South,MG Road,Savings,Branch,Transfer,Yes,1,1530.34
+2025-04-01,South,MG Road,Savings,Net Banking,Withdrawal,Yes,1,3429.83
+2025-04-01,South,Shivamogga Main,Current,UPI,Deposit,Yes,1,50208.28
+2025-04-01,South,Shivamogga Main,Salary,ATM,Withdrawal,Yes,1,6698.0
+2025-04-01,South,Shivamogga Main,Savings,ATM,Deposit,Yes,1,4409.16
+2025-04-01,South,Shivamogga Main,Savings,ATM,Withdrawal,Yes,1,28985.7
+2025-04-01,South,Shivamogga Main,Savings,Branch,Withdrawal,Yes,1,33946.69
+2025-04-01,South,Shivamogga Main,Savings,UPI,Withdrawal,Yes,1,61960.26
+2025-04-01,West,Andheri,Fixed Deposit,UPI,Deposit,Yes,1,12158.74
+2025-04-01,West,Andheri,Salary,ATM,Deposit,Yes,1,6826.42
+2025-04-01,West,Andheri,Salary,ATM,Transfer,Yes,1,57168.38
+2025-04-01,West,Andheri,Savings,Branch,Withdrawal,Yes,1,45885.01
+2025-04-01,West,Andheri,Savings,UPI,Withdrawal,Yes,1,29527.27
+2025-04-01,West,Kothrud,Salary,UPI,Deposit,Yes,2,33363.24
+2025-04-01,West,Kothrud,Savings,ATM,Deposit,No,1,34664.17
+2025-04-01,West,Kothrud,Savings,Branch,Deposit,Yes,1,58457.04
+2025-04-01,West,Kothrud,Savings,UPI,Deposit,Yes,1,15390.09
+2025-05-01,East,Salt Lake,Current,Net Banking,Withdrawal,Yes,1,26118.27
+2025-05-01,East,Salt Lake,Salary,UPI,Withdrawal,No,1,12287.64
+2025-05-01,East,Salt Lake,Savings,ATM,Transfer,Yes,1,18353.07
+2025-05-01,East,Salt Lake,Savings,UPI,Transfer,Yes,1,49093.58
+2025-05-01,East,Salt Lake,Savings,UPI,Withdrawal,No,1,104.56
+2025-05-01,North,Connaught Place,Current,Branch,Deposit,Yes,1,34756.21
+2025-05-01,North,Connaught Place,Current,Net Banking,Deposit,Yes,1,73402.8
+2025-05-01,North,Connaught Place,Salary,UPI,Deposit,Yes,1,20463.45
+2025-05-01,North,Connaught Place,Savings,Net Banking,Deposit,Yes,1,19566.91
+2025-05-01,North,Connaught Place,Savings,UPI,Deposit,Yes,2,61733.22
+2025-05-01,North,Connaught Place,Savings,UPI,Transfer,Yes,1,25226.34
+2025-05-01,South,Anna Nagar,Savings,Branch,Withdrawal,Yes,1,61664.18
+2025-05-01,South,Anna Nagar,Savings,Net Banking,Deposit,No,1,40556.95
+2025-05-01,South,Anna Nagar,Savings,UPI,Deposit,Yes,1,13603.92
+2025-05-01,South,Jayanagar,Fixed Deposit,UPI,Withdrawal,Yes,1,7392.37
+2025-05-01,South,Jayanagar,Salary,UPI,Transfer,Yes,1,59616.47
+2025-05-01,South,Jayanagar,Savings,ATM,Deposit,Yes,1,72304.26
+2025-05-01,South,Jayanagar,Savings,ATM,Transfer,Yes,1,62249.39
+2025-05-01,South,Jayanagar,Savings,ATM,Withdrawal,Yes,1,27904.06
+2025-05-01,South,Jayanagar,Savings,UPI,Deposit,Yes,1,74934.63
+2025-05-01,South,MG Road,Salary,ATM,Withdrawal,Yes,1,33996.93
+2025-05-01,South,MG Road,Salary,UPI,Withdrawal,Yes,1,12412.19
+2025-05-01,South,MG Road,Savings,UPI,Deposit,Yes,1,11099.67
+2025-05-01,South,MG Road,Savings,UPI,Withdrawal,Yes,1,39716.44
+2025-05-01,South,Shivamogga Main,Current,Net Banking,Transfer,No,1,31049.01
+2025-05-01,South,Shivamogga Main,Fixed Deposit,Net Banking,Transfer,Yes,1,36713.59
+2025-05-01,South,Shivamogga Main,Salary,UPI,Transfer,Yes,1,70043.03
+2025-05-01,South,Shivamogga Main,Savings,ATM,Transfer,Yes,1,63209.77
+2025-05-01,South,Shivamogga Main,Savings,UPI,Deposit,Yes,1,24681.28
+2025-05-01,West,Andheri,Fixed Deposit,Net Banking,Withdrawal,Yes,1,59221.72
+2025-05-01,West,Andheri,Salary,UPI,Deposit,Yes,1,22270.78
+2025-05-01,West,Andheri,Savings,Branch,Withdrawal,Yes,1,57632.07
+2025-05-01,West,Andheri,Savings,Net Banking,Withdrawal,Yes,1,51191.4
+2025-05-01,West,Andheri,Savings,UPI,Deposit,Yes,2,53787.25
+2025-05-01,West,Kothrud,Fixed Deposit,UPI,Deposit,No,1,68928.16
+2025-05-01,West,Kothrud,Salary,ATM,Deposit,Yes,1,48687.44
+2025-05-01,West,Kothrud,Savings,Net Banking,Transfer,No,1,43501.08
+2025-05-01,West,Kothrud,Savings,UPI,Withdrawal,Yes,2,53918.78
+2025-06-01,East,Salt Lake,Fixed Deposit,Branch,Transfer,Yes,1,50744.84
+2025-06-01,East,Salt Lake,Salary,UPI,Withdrawal,No,1,38762.96
+2025-06-01,East,Salt Lake,Savings,Branch,Deposit,Yes,1,9623.7
+2025-06-01,North,Connaught Place,Current,UPI,Deposit,No,1,39071.52
+2025-06-01,North,Connaught Place,Fixed Deposit,ATM,Deposit,Yes,1,20032.8
+2025-06-01,North,Connaught Place,Fixed Deposit,Net Banking,Deposit,Yes,1,59373.99
+2025-06-01,North,Connaught Place,Salary,ATM,Deposit,Yes,1,9880.78
+2025-06-01,North,Connaught Place,Salary,ATM,Transfer,Yes,1,39863.36
+2025-06-01,North,Connaught Place,Salary,Branch,Withdrawal,Yes,1,28399.45
+2025-06-01,North,Connaught Place,Savings,Branch,Transfer,Yes,1,26011.77
+2025-06-01,North,Connaught Place,Savings,Net Banking,Withdrawal,Yes,2,63934.490000000005
+2025-06-01,South,Anna Nagar,Salary,Branch,Deposit,Yes,1,5179.72
+2025-06-01,South,Anna Nagar,Savings,Branch,Deposit,Yes,1,11127.16
+2025-06-01,South,Jayanagar,Current,UPI,Deposit,No,1,24731.13
+2025-06-01,South,Jayanagar,Current,UPI,Deposit,Yes,1,66448.09
+2025-06-01,South,Jayanagar,Current,UPI,Withdrawal,No,1,14452.95
+2025-06-01,South,Jayanagar,Salary,Branch,Deposit,Yes,1,50795.77
+2025-06-01,South,Jayanagar,Salary,UPI,Transfer,No,1,40843.49
+2025-06-01,South,Jayanagar,Salary,UPI,Withdrawal,Yes,1,56405.39
+2025-06-01,South,Jayanagar,Savings,Branch,Deposit,Yes,1,53795.53
+2025-06-01,South,Jayanagar,Savings,UPI,Deposit,Yes,1,18723.44
+2025-06-01,South,Jayanagar,Savings,UPI,Transfer,Yes,1,59600.85
+2025-06-01,South,MG Road,Fixed Deposit,Net Banking,Deposit,Yes,1,54716.07
+2025-06-01,South,MG Road,Salary,Branch,Deposit,Yes,1,49528.37
+2025-06-01,South,MG Road,Salary,Net Banking,Deposit,Yes,1,8865.22
+2025-06-01,South,MG Road,Salary,Net Banking,Withdrawal,Yes,1,46301.24
+2025-06-01,South,MG Road,Savings,Branch,Deposit,Yes,1,34763.65
+2025-06-01,South,MG Road,Savings,UPI,Deposit,Yes,1,26342.19
+2025-06-01,South,Shivamogga Main,Salary,ATM,Transfer,Yes,1,13283.17
+2025-06-01,South,Shivamogga Main,Salary,ATM,Withdrawal,Yes,1,46234.24
+2025-06-01,South,Shivamogga Main,Salary,Net Banking,Transfer,No,1,64378.9
+2025-06-01,South,Shivamogga Main,Salary,Net Banking,Transfer,Yes,1,41908.43
+2025-06-01,South,Shivamogga Main,Salary,UPI,Deposit,Yes,1,20386.91
+2025-06-01,South,Shivamogga Main,Salary,UPI,Withdrawal,Yes,1,58580.66
+2025-06-01,South,Shivamogga Main,Savings,UPI,Deposit,Yes,1,19557.09
+2025-06-01,West,Andheri,Current,UPI,Transfer,Yes,1,62017.44
+2025-06-01,West,Andheri,Salary,Branch,Transfer,Yes,1,73654.99
+2025-06-01,West,Andheri,Salary,Net Banking,Deposit,Yes,1,10016.97
+2025-06-01,West,Andheri,Savings,ATM,Withdrawal,Yes,1,41517.06
+2025-06-01,West,Andheri,Savings,UPI,Withdrawal,No,1,16425.67
+2025-06-01,West,Kothrud,Current,Net Banking,Deposit,Yes,1,17591.57
+2025-06-01,West,Kothrud,Current,UPI,Deposit,Yes,1,72249.59
+2025-06-01,West,Kothrud,Fixed Deposit,UPI,Transfer,Yes,1,503.16
+2025-06-01,West,Kothrud,Salary,ATM,Withdrawal,Yes,1,13445.79
+2025-07-01,East,Salt Lake,Current,Net Banking,Transfer,Yes,1,64504.94
+2025-07-01,East,Salt Lake,Current,Net Banking,Withdrawal,No,1,54804.13
+2025-07-01,East,Salt Lake,Fixed Deposit,Net Banking,Transfer,Yes,1,10171.71
+2025-07-01,East,Salt Lake,Savings,ATM,Transfer,Yes,1,51957.47
+2025-07-01,East,Salt Lake,Savings,Net Banking,Transfer,Yes,1,39886.61
+2025-07-01,North,Connaught Place,Salary,UPI,Deposit,Yes,1,41658.41
+2025-07-01,North,Connaught Place,Savings,Branch,Withdrawal,Yes,1,49135.26
+2025-07-01,North,Connaught Place,Savings,Net Banking,Withdrawal,Yes,1,28406.26
+2025-07-01,South,Anna Nagar,Current,ATM,Withdrawal,Yes,1,49810.25
+2025-07-01,South,Anna Nagar,Savings,ATM,Withdrawal,Yes,1,13847.13
+2025-07-01,South,Anna Nagar,Savings,UPI,Deposit,Yes,1,1148.01
+2025-07-01,South,Jayanagar,Current,Branch,Withdrawal,Yes,1,38522.19
+2025-07-01,South,Jayanagar,Current,UPI,Withdrawal,Yes,1,5559.91
+2025-07-01,South,Jayanagar,Salary,UPI,Transfer,No,1,53762.29
+2025-07-01,South,Jayanagar,Salary,UPI,Transfer,Yes,1,63846.02
+2025-07-01,South,Jayanagar,Savings,ATM,Deposit,Yes,1,30622.43
+2025-07-01,South,Jayanagar,Savings,ATM,Transfer,Yes,1,42987.7
+2025-07-01,South,Jayanagar,Savings,Branch,Transfer,Yes,1,19915.74
+2025-07-01,South,Jayanagar,Savings,Branch,Withdrawal,Yes,1,14367.98
+2025-07-01,South,Jayanagar,Savings,Net Banking,Transfer,Yes,2,104916.45999999999
+2025-07-01,South,Jayanagar,Savings,UPI,Deposit,Yes,1,34369.83
+2025-07-01,South,Jayanagar,Savings,UPI,Withdrawal,Yes,3,74780.98
+2025-07-01,South,MG Road,Savings,UPI,Transfer,Yes,2,80709.28
+2025-07-01,South,MG Road,Savings,UPI,Withdrawal,Yes,1,41181.89
+2025-07-01,South,Shivamogga Main,Current,UPI,Withdrawal,No,1,7061.24
+2025-07-01,South,Shivamogga Main,Fixed Deposit,Net Banking,Deposit,Yes,1,41351.83
+2025-07-01,South,Shivamogga Main,Salary,Branch,Withdrawal,Yes,1,32800.3
+2025-07-01,South,Shivamogga Main,Savings,UPI,Withdrawal,Yes,1,63516.47
+2025-07-01,West,Andheri,Salary,ATM,Deposit,Yes,1,28961.99
+2025-07-01,West,Andheri,Savings,Branch,Deposit,Yes,1,31480.25
+2025-07-01,West,Andheri,Savings,UPI,Transfer,Yes,1,9577.32
+2025-07-01,West,Andheri,Savings,UPI,Withdrawal,Yes,1,35293.14
+2025-07-01,West,Kothrud,Current,Net Banking,Deposit,Yes,1,24950.71
+2025-07-01,West,Kothrud,Current,Net Banking,Transfer,Yes,1,28963.8
+2025-07-01,West,Kothrud,Current,UPI,Deposit,Yes,1,74717.94
+2025-07-01,West,Kothrud,Salary,UPI,Deposit,Yes,1,71811.9
+2025-07-01,West,Kothrud,Savings,Net Banking,Withdrawal,Yes,1,70542.59
+2025-07-01,West,Kothrud,Savings,UPI,Transfer,Yes,1,2216.3
+2025-07-01,West,Kothrud,Savings,UPI,Withdrawal,No,1,73335.56
+2025-08-01,East,Salt Lake,Current,ATM,Withdrawal,Yes,1,10347.48
+2025-08-01,East,Salt Lake,Fixed Deposit,Net Banking,Deposit,Yes,1,28220.28
+2025-08-01,East,Salt Lake,Salary,UPI,Transfer,No,1,35173.58
+2025-08-01,East,Salt Lake,Savings,UPI,Transfer,Yes,1,44906.3
+2025-08-01,East,Salt Lake,Savings,UPI,Withdrawal,No,1,52134.64
+2025-08-01,East,Salt Lake,Savings,UPI,Withdrawal,Yes,1,33443.26
+2025-08-01,North,Connaught Place,Salary,ATM,Transfer,Yes,1,46974.03
+2025-08-01,North,Connaught Place,Savings,Branch,Withdrawal,Yes,1,1403.02
+2025-08-01,North,Connaught Place,Savings,Net Banking,Withdrawal,Yes,1,67526.34
+2025-08-01,North,Connaught Place,Savings,UPI,Transfer,Yes,1,58204.79
+2025-08-01,North,Connaught Place,Savings,UPI,Withdrawal,Yes,1,44196.79
+2025-08-01,South,Anna Nagar,Current,ATM,Deposit,Yes,1,17306.16
+2025-08-01,South,Anna Nagar,Current,UPI,Transfer,Yes,1,41701.02
+2025-08-01,South,Anna Nagar,Savings,UPI,Deposit,Yes,1,1461.21
+2025-08-01,South,Anna Nagar,Savings,UPI,Transfer,Yes,3,104756.26
+2025-08-01,South,Jayanagar,Current,Net Banking,Withdrawal,No,1,47103.23
+2025-08-01,South,Jayanagar,Current,UPI,Deposit,No,2,82616.97
+2025-08-01,South,Jayanagar,Salary,UPI,Withdrawal,Yes,1,64352.1
+2025-08-01,South,Jayanagar,Savings,UPI,Deposit,Yes,1,3631.26
+2025-08-01,South,Jayanagar,Savings,UPI,Transfer,Yes,1,29887.62
+2025-08-01,South,Jayanagar,Savings,UPI,Withdrawal,Yes,1,59736.48
+2025-08-01,South,MG Road,Current,UPI,Withdrawal,Yes,1,22440.42
+2025-08-01,South,MG Road,Salary,Net Banking,Deposit,Yes,1,60394.35
+2025-08-01,South,MG Road,Savings,Branch,Deposit,Yes,1,73687.12
+2025-08-01,South,MG Road,Savings,UPI,Withdrawal,Yes,2,76085.35
+2025-08-01,South,Shivamogga Main,Fixed Deposit,ATM,Transfer,Yes,1,8526.72
+2025-08-01,South,Shivamogga Main,Fixed Deposit,Net Banking,Transfer,Yes,1,70460.53
+2025-08-01,South,Shivamogga Main,Savings,UPI,Deposit,Yes,1,57097.47
+2025-08-01,West,Andheri,Savings,Branch,Transfer,Yes,1,70558.78
+2025-08-01,West,Andheri,Savings,Net Banking,Deposit,Yes,1,54339.67
+2025-08-01,West,Andheri,Savings,UPI,Transfer,Yes,1,557.39
+2025-08-01,West,Kothrud,Current,ATM,Deposit,Yes,1,73883.24
+2025-08-01,West,Kothrud,Savings,UPI,Deposit,Yes,1,16411.22
+2025-09-01,East,Salt Lake,Salary,UPI,Withdrawal,Yes,1,41430.53
+2025-09-01,East,Salt Lake,Savings,ATM,Deposit,Yes,1,45751.7
+2025-09-01,East,Salt Lake,Savings,ATM,Transfer,Yes,1,20053.44
+2025-09-01,East,Salt Lake,Savings,Branch,Withdrawal,Yes,1,37803.15
+2025-09-01,North,Connaught Place,Savings,ATM,Transfer,Yes,1,2263.96
+2025-09-01,North,Connaught Place,Savings,UPI,Deposit,Yes,1,41508.17
+2025-09-01,North,Connaught Place,Savings,UPI,Withdrawal,Yes,1,3894.6
+2025-09-01,South,Anna Nagar,Savings,ATM,Transfer,Yes,1,963.47
+2025-09-01,South,Anna Nagar,Savings,Branch,Transfer,Yes,1,53417.06
+2025-09-01,South,Anna Nagar,Savings,Net Banking,Deposit,Yes,2,123304.45999999999
+2025-09-01,South,Anna Nagar,Savings,Net Banking,Withdrawal,Yes,1,66184.67
+2025-09-01,South,Anna Nagar,Savings,UPI,Withdrawal,Yes,1,3545.66
+2025-09-01,South,Jayanagar,Current,UPI,Withdrawal,Yes,1,39927.1
+2025-09-01,South,MG Road,Fixed Deposit,UPI,Transfer,Yes,1,43090.19
+2025-09-01,South,MG Road,Salary,UPI,Transfer,Yes,1,57102.28
+2025-09-01,South,MG Road,Savings,Branch,Deposit,Yes,1,22727.15
+2025-09-01,South,MG Road,Savings,UPI,Deposit,Yes,1,34134.82
+2025-09-01,South,Shivamogga Main,Current,Net Banking,Deposit,No,1,73446.04
+2025-09-01,South,Shivamogga Main,Savings,Net Banking,Deposit,Yes,1,5595.75
+2025-09-01,South,Shivamogga Main,Savings,UPI,Transfer,Yes,1,6591.28
+2025-09-01,West,Andheri,Current,UPI,Deposit,Yes,1,5792.23
+2025-09-01,West,Andheri,Salary,UPI,Deposit,Yes,1,45273.88
+2025-09-01,West,Andheri,Salary,UPI,Transfer,Yes,2,73678.5
+2025-09-01,West,Andheri,Savings,UPI,Deposit,Yes,1,5865.39
+2025-09-01,West,Andheri,Savings,UPI,Withdrawal,Yes,2,86879.79000000001
+2025-09-01,West,Kothrud,Current,ATM,Transfer,Yes,1,49058.07
+2025-09-01,West,Kothrud,Current,UPI,Deposit,Yes,1,69991.08
+2025-09-01,West,Kothrud,Savings,Net Banking,Transfer,Yes,1,14736.46
+2025-09-01,West,Kothrud,Savings,UPI,Deposit,Yes,1,731.31
+2025-09-01,West,Kothrud,Savings,UPI,Transfer,Yes,1,61736.56
+2025-10-01,East,Salt Lake,Current,ATM,Transfer,Yes,1,30307.63
+2025-10-01,East,Salt Lake,Current,UPI,Deposit,Yes,1,28238.47
+2025-10-01,East,Salt Lake,Salary,Branch,Withdrawal,Yes,1,71733.81
+2025-10-01,East,Salt Lake,Savings,Net Banking,Withdrawal,No,1,59482.68
+2025-10-01,North,Connaught Place,Current,ATM,Deposit,Yes,1,63323.42
+2025-10-01,North,Connaught Place,Current,Net Banking,Transfer,Yes,1,40235.96
+2025-10-01,North,Connaught Place,Fixed Deposit,ATM,Transfer,Yes,1,37751.5
+2025-10-01,North,Connaught Place,Fixed Deposit,Net Banking,Withdrawal,No,1,74646.2
+2025-10-01,North,Connaught Place,Savings,Branch,Transfer,Yes,1,32527.62
+2025-10-01,North,Connaught Place,Savings,UPI,Transfer,Yes,2,33225.770000000004
+2025-10-01,South,Anna Nagar,Current,Net Banking,Transfer,No,1,54889.83
+2025-10-01,South,Anna Nagar,Current,UPI,Transfer,Yes,1,53206.85
+2025-10-01,South,Anna Nagar,Salary,Branch,Transfer,Yes,1,20573.03
+2025-10-01,South,Anna Nagar,Savings,ATM,Transfer,Yes,1,2730.1
+2025-10-01,South,Anna Nagar,Savings,Branch,Transfer,Yes,1,10781.05
+2025-10-01,South,Anna Nagar,Savings,UPI,Withdrawal,Yes,2,86430.33
+2025-10-01,South,Jayanagar,Current,UPI,Withdrawal,Yes,1,2454.31
+2025-10-01,South,Jayanagar,Fixed Deposit,UPI,Deposit,Yes,1,58291.28
+2025-10-01,South,Jayanagar,Salary,UPI,Withdrawal,Yes,1,18200.78
+2025-10-01,South,Jayanagar,Savings,ATM,Withdrawal,Yes,1,45826.13
+2025-10-01,South,Jayanagar,Savings,Net Banking,Deposit,Yes,2,73960.31
+2025-10-01,South,Jayanagar,Savings,UPI,Withdrawal,Yes,1,12549.14
+2025-10-01,South,MG Road,Current,ATM,Withdrawal,Yes,1,35556.27
+2025-10-01,South,MG Road,Salary,ATM,Deposit,Yes,1,10554.09
+2025-10-01,South,MG Road,Salary,Branch,Withdrawal,Yes,1,44165.64
+2025-10-01,South,MG Road,Savings,ATM,Withdrawal,No,1,2573.67
+2025-10-01,South,MG Road,Savings,UPI,Deposit,Yes,1,54485.86
+2025-10-01,South,MG Road,Savings,UPI,Transfer,No,1,42861.2
+2025-10-01,South,MG Road,Savings,UPI,Withdrawal,No,1,6130.92
+2025-10-01,South,Shivamogga Main,Savings,Net Banking,Withdrawal,Yes,1,72242.19
+2025-10-01,West,Andheri,Current,UPI,Deposit,Yes,1,70848.5
+2025-10-01,West,Andheri,Current,UPI,Withdrawal,Yes,1,3840.63
+2025-10-01,West,Andheri,Savings,Net Banking,Transfer,Yes,1,4684.37
+2025-10-01,West,Andheri,Savings,UPI,Deposit,Yes,1,12324.53
+2025-10-01,West,Kothrud,Current,UPI,Transfer,Yes,1,14066.71
+2025-10-01,West,Kothrud,Current,UPI,Withdrawal,Yes,1,50116.71
+2025-10-01,West,Kothrud,Savings,ATM,Transfer,No,1,67621.43
+2025-10-01,West,Kothrud,Savings,Branch,Withdrawal,No,1,37782.09
+2025-10-01,West,Kothrud,Savings,Net Banking,Withdrawal,Yes,1,60648.02
+2025-10-01,West,Kothrud,Savings,UPI,Deposit,Yes,1,59675.66
+2025-10-01,West,Kothrud,Savings,UPI,Withdrawal,Yes,1,65802.96
+2025-11-01,East,Salt Lake,Current,UPI,Deposit,No,1,38485.81
+2025-11-01,East,Salt Lake,Salary,ATM,Transfer,Yes,1,51801.03
+2025-11-01,East,Salt Lake,Savings,Net Banking,Deposit,Yes,1,24364.52
+2025-11-01,East,Salt Lake,Savings,UPI,Transfer,Yes,1,45098.81
+2025-11-01,North,Connaught Place,Current,UPI,Transfer,Yes,1,58951.6
+2025-11-01,North,Connaught Place,Fixed Deposit,Branch,Deposit,Yes,1,57915.6
+2025-11-01,North,Connaught Place,Salary,Net Banking,Withdrawal,Yes,1,18498.97
+2025-11-01,North,Connaught Place,Savings,Branch,Transfer,Yes,1,25173.68
+2025-11-01,North,Connaught Place,Savings,UPI,Transfer,Yes,1,51783.2
+2025-11-01,North,Connaught Place,Savings,UPI,Withdrawal,Yes,1,11187.76
+2025-11-01,South,Anna Nagar,Current,ATM,Withdrawal,Yes,1,1983.98
+2025-11-01,South,Anna Nagar,Current,UPI,Deposit,Yes,1,20249.26
+2025-11-01,South,Anna Nagar,Savings,ATM,Transfer,Yes,1,52464.6
+2025-11-01,South,Anna Nagar,Savings,ATM,Withdrawal,Yes,1,19534.53
+2025-11-01,South,Anna Nagar,Savings,Branch,Transfer,Yes,1,59362.15
+2025-11-01,South,Jayanagar,Current,UPI,Transfer,Yes,1,16992.82
+2025-11-01,South,Jayanagar,Fixed Deposit,UPI,Deposit,Yes,1,1147.76
+2025-11-01,South,Jayanagar,Salary,Branch,Withdrawal,Yes,1,11213.79
+2025-11-01,South,Jayanagar,Salary,UPI,Deposit,Yes,1,73314.63
+2025-11-01,South,Jayanagar,Salary,UPI,Transfer,No,1,15018.57
+2025-11-01,South,Jayanagar,Savings,Net Banking,Deposit,Yes,1,16501.89
+2025-11-01,South,Jayanagar,Savings,Net Banking,Transfer,Yes,1,17089.48
+2025-11-01,South,Jayanagar,Savings,Net Banking,Withdrawal,Yes,1,13446.81
+2025-11-01,South,Jayanagar,Savings,UPI,Deposit,Yes,1,72092.34
+2025-11-01,South,Jayanagar,Savings,UPI,Transfer,Yes,1,42746.97
+2025-11-01,South,MG Road,Savings,ATM,Withdrawal,Yes,1,21567.18
+2025-11-01,South,MG Road,Savings,Net Banking,Deposit,No,1,3797.77
+2025-11-01,South,MG Road,Savings,Net Banking,Withdrawal,Yes,1,7695.75
+2025-11-01,South,MG Road,Savings,UPI,Deposit,Yes,1,6967.99
+2025-11-01,South,Shivamogga Main,Fixed Deposit,UPI,Deposit,Yes,1,42888.92
+2025-11-01,South,Shivamogga Main,Salary,ATM,Deposit,Yes,1,33669.81
+2025-11-01,South,Shivamogga Main,Salary,Net Banking,Deposit,Yes,1,55366.21
+2025-11-01,South,Shivamogga Main,Savings,UPI,Deposit,Yes,3,104670.59
+2025-11-01,South,Shivamogga Main,Savings,UPI,Transfer,Yes,2,98937.3
+2025-11-01,West,Andheri,Current,UPI,Transfer,Yes,1,74259.45
+2025-11-01,West,Andheri,Salary,ATM,Transfer,Yes,1,55786.77
+2025-11-01,West,Andheri,Salary,UPI,Withdrawal,Yes,2,88273.03
+2025-11-01,West,Andheri,Savings,Net Banking,Transfer,Yes,1,30105.56
+2025-11-01,West,Andheri,Savings,UPI,Transfer,No,1,13661.99
+2025-11-01,West,Kothrud,Current,ATM,Deposit,Yes,1,9553.7
+2025-11-01,West,Kothrud,Current,Net Banking,Transfer,Yes,1,41605.37
+2025-11-01,West,Kothrud,Current,UPI,Withdrawal,No,1,34136.21
+2025-11-01,West,Kothrud,Fixed Deposit,Net Banking,Transfer,Yes,1,7125.26
+2025-11-01,West,Kothrud,Savings,ATM,Transfer,Yes,1,2711.7
+2025-11-01,West,Kothrud,Savings,UPI,Deposit,Yes,1,14409.78
+2025-11-01,West,Kothrud,Savings,UPI,Transfer,Yes,1,21601.2
+2025-12-01,East,Salt Lake,Current,UPI,Deposit,Yes,1,6963.69
+2025-12-01,East,Salt Lake,Current,UPI,Transfer,Yes,1,71804.53
+2025-12-01,East,Salt Lake,Savings,Net Banking,Deposit,Yes,1,38495.96
+2025-12-01,East,Salt Lake,Savings,UPI,Deposit,Yes,1,44461.42
+2025-12-01,North,Connaught Place,Salary,UPI,Deposit,Yes,1,33712.75
+2025-12-01,South,Anna Nagar,Salary,UPI,Deposit,Yes,1,6553.46
+2025-12-01,South,Anna Nagar,Salary,UPI,Withdrawal,Yes,1,40079.86
+2025-12-01,South,Anna Nagar,Savings,Net Banking,Withdrawal,Yes,1,48016.05
+2025-12-01,South,Anna Nagar,Savings,UPI,Transfer,Yes,1,29649.52
+2025-12-01,South,Jayanagar,Current,UPI,Transfer,Yes,1,24956.68
+2025-12-01,South,Jayanagar,Salary,ATM,Withdrawal,Yes,1,18128.57
+2025-12-01,South,Jayanagar,Salary,Branch,Transfer,Yes,1,64369.02
+2025-12-01,South,Jayanagar,Salary,Net Banking,Deposit,Yes,1,55167.88
+2025-12-01,South,Jayanagar,Savings,ATM,Transfer,Yes,1,32236.92
+2025-12-01,South,Jayanagar,Savings,Branch,Deposit,Yes,1,3551.18
+2025-12-01,South,Jayanagar,Savings,UPI,Transfer,Yes,1,47369.84
+2025-12-01,South,Jayanagar,Savings,UPI,Withdrawal,Yes,1,54637.2
+2025-12-01,South,MG Road,Current,ATM,Withdrawal,No,1,4547.53
+2025-12-01,South,MG Road,Current,UPI,Deposit,No,1,72933.67
+2025-12-01,South,MG Road,Fixed Deposit,UPI,Deposit,Yes,1,6465.33
+2025-12-01,South,MG Road,Savings,Net Banking,Transfer,Yes,1,62001.23
+2025-12-01,South,MG Road,Savings,UPI,Deposit,Yes,1,25324.38
+2025-12-01,South,MG Road,Savings,UPI,Transfer,Yes,1,50944.0
+2025-12-01,West,Andheri,Savings,UPI,Withdrawal,Yes,1,57359.65
+2025-12-01,West,Kothrud,Fixed Deposit,ATM,Transfer,Yes,1,29431.31
+2025-12-01,West,Kothrud,Fixed Deposit,UPI,Transfer,No,1,2564.07
+2025-12-01,West,Kothrud,Savings,ATM,Deposit,No,1,59630.9
+2025-12-01,West,Kothrud,Savings,ATM,Transfer,Yes,2,46128.03
+2025-12-01,West,Kothrud,Savings,Branch,Deposit,No,1,27161.86
+2025-12-01,West,Kothrud,Savings,Net Banking,Withdrawal,Yes,2,65486.36
+2026-01-01,East,Salt Lake,Current,ATM,Withdrawal,Yes,1,9568.79
+2026-01-01,East,Salt Lake,Current,UPI,Transfer,Yes,1,38247.78
+2026-01-01,East,Salt Lake,Current,UPI,Withdrawal,Yes,1,5546.84
+2026-01-01,East,Salt Lake,Salary,Net Banking,Withdrawal,Yes,1,66967.47
+2026-01-01,East,Salt Lake,Savings,ATM,Withdrawal,Yes,1,47366.37
+2026-01-01,East,Salt Lake,Savings,Branch,Withdrawal,Yes,1,51212.39
+2026-01-01,East,Salt Lake,Savings,UPI,Transfer,Yes,2,79493.66
+2026-01-01,North,Connaught Place,Savings,Branch,Transfer,Yes,1,30110.84
+2026-01-01,North,Connaught Place,Savings,UPI,Deposit,Yes,1,59028.91
+2026-01-01,North,Connaught Place,Savings,UPI,Transfer,Yes,1,18489.64
+2026-01-01,South,Anna Nagar,Current,Branch,Transfer,No,1,11559.0
+2026-01-01,South,Anna Nagar,Current,Branch,Transfer,Yes,1,30927.78
+2026-01-01,South,Anna Nagar,Current,Branch,Withdrawal,Yes,1,17940.93
+2026-01-01,South,Anna Nagar,Salary,UPI,Transfer,Yes,1,17371.91
+2026-01-01,South,Jayanagar,Fixed Deposit,ATM,Withdrawal,No,1,29341.28
+2026-01-01,South,Jayanagar,Savings,UPI,Transfer,Yes,2,99664.46
+2026-01-01,South,Jayanagar,Savings,UPI,Withdrawal,Yes,1,53277.41
+2026-01-01,South,MG Road,Current,Branch,Withdrawal,Yes,1,67082.74
+2026-01-01,South,MG Road,Salary,Branch,Withdrawal,Yes,1,67305.18
+2026-01-01,South,MG Road,Salary,Net Banking,Transfer,Yes,1,14488.7
+2026-01-01,South,MG Road,Salary,Net Banking,Withdrawal,Yes,1,49405.57
+2026-01-01,South,MG Road,Savings,Branch,Withdrawal,Yes,1,42271.72
+2026-01-01,South,MG Road,Savings,UPI,Deposit,Yes,1,60738.1
+2026-01-01,South,MG Road,Savings,UPI,Transfer,No,1,35919.79
+2026-01-01,South,MG Road,Savings,UPI,Withdrawal,Yes,1,54814.27
+2026-01-01,South,Shivamogga Main,Savings,ATM,Deposit,Yes,1,46625.63
+2026-01-01,South,Shivamogga Main,Savings,ATM,Transfer,Yes,1,65822.64
+2026-01-01,South,Shivamogga Main,Savings,Net Banking,Withdrawal,Yes,1,26497.7
+2026-01-01,South,Shivamogga Main,Savings,UPI,Deposit,Yes,3,37274.2
+2026-01-01,South,Shivamogga Main,Savings,UPI,Transfer,Yes,1,5550.92
+2026-01-01,South,Shivamogga Main,Savings,UPI,Withdrawal,Yes,2,66513.38
+2026-01-01,West,Andheri,Fixed Deposit,UPI,Withdrawal,Yes,1,33581.87
+2026-01-01,West,Andheri,Salary,Branch,Withdrawal,Yes,1,13194.65
+2026-01-01,West,Andheri,Salary,UPI,Deposit,Yes,1,35471.36
+2026-01-01,West,Andheri,Savings,ATM,Transfer,Yes,1,64511.72
+2026-01-01,West,Andheri,Savings,UPI,Withdrawal,Yes,2,36702.450000000004
+2026-01-01,West,Kothrud,Current,Net Banking,Transfer,Yes,1,40308.04
+2026-01-01,West,Kothrud,Salary,ATM,Withdrawal,Yes,1,45363.49
+2026-01-01,West,Kothrud,Salary,UPI,Deposit,Yes,1,29858.62
+2026-01-01,West,Kothrud,Savings,UPI,Deposit,No,1,998.74
+2026-02-01,East,Salt Lake,Current,Net Banking,Withdrawal,No,1,9788.15
+2026-02-01,East,Salt Lake,Savings,Net Banking,Transfer,Yes,1,53287.66
+2026-02-01,North,Connaught Place,Current,Branch,Deposit,Yes,1,6007.06
+2026-02-01,North,Connaught Place,Current,UPI,Deposit,No,1,4683.3
+2026-02-01,North,Connaught Place,Savings,Branch,Withdrawal,Yes,1,34505.93
+2026-02-01,North,Connaught Place,Savings,UPI,Deposit,Yes,1,58123.77
+2026-02-01,South,Anna Nagar,Current,ATM,Transfer,Yes,1,26956.84
+2026-02-01,South,Anna Nagar,Current,UPI,Deposit,Yes,1,73577.85
+2026-02-01,South,Anna Nagar,Salary,UPI,Deposit,Yes,2,72294.73
+2026-02-01,South,Anna Nagar,Savings,Branch,Deposit,Yes,1,4656.34
+2026-02-01,South,Anna Nagar,Savings,Net Banking,Deposit,No,1,45240.57
+2026-02-01,South,Jayanagar,Savings,ATM,Deposit,Yes,1,19194.25
+2026-02-01,South,Jayanagar,Savings,UPI,Transfer,Yes,1,53497.34
+2026-02-01,South,Jayanagar,Savings,UPI,Withdrawal,Yes,2,26235.32
+2026-02-01,South,MG Road,Savings,ATM,Withdrawal,Yes,1,3309.74
+2026-02-01,South,MG Road,Savings,Branch,Transfer,Yes,1,59633.61
+2026-02-01,South,MG Road,Savings,UPI,Deposit,Yes,2,91668.89
+2026-02-01,South,MG Road,Savings,UPI,Transfer,Yes,1,45657.19
+2026-02-01,South,MG Road,Savings,UPI,Withdrawal,No,1,67307.7
+2026-02-01,South,Shivamogga Main,Current,UPI,Withdrawal,Yes,1,5899.67
+2026-02-01,South,Shivamogga Main,Fixed Deposit,UPI,Transfer,Yes,1,55927.15
+2026-02-01,South,Shivamogga Main,Salary,ATM,Transfer,Yes,1,34212.58
+2026-02-01,South,Shivamogga Main,Savings,ATM,Deposit,No,1,54355.81
+2026-02-01,South,Shivamogga Main,Savings,Net Banking,Transfer,No,1,73259.64
+2026-02-01,South,Shivamogga Main,Savings,UPI,Deposit,Yes,2,77299.9
+2026-02-01,West,Andheri,Current,Net Banking,Deposit,Yes,1,61612.24
+2026-02-01,West,Andheri,Salary,Net Banking,Withdrawal,Yes,1,48580.24
+2026-02-01,West,Andheri,Salary,UPI,Deposit,Yes,1,73828.65
+2026-02-01,West,Andheri,Salary,UPI,Withdrawal,Yes,1,55081.34
+2026-02-01,West,Andheri,Savings,ATM,Withdrawal,Yes,1,1469.66
+2026-02-01,West,Andheri,Savings,Branch,Deposit,Yes,1,72058.69
+2026-02-01,West,Andheri,Savings,UPI,Transfer,Yes,1,14203.69
+2026-02-01,West,Andheri,Savings,UPI,Withdrawal,Yes,1,9084.28
+2026-02-01,West,Kothrud,Current,UPI,Transfer,Yes,1,1144.44
+2026-02-01,West,Kothrud,Fixed Deposit,UPI,Deposit,Yes,1,44396.79
+2026-02-01,West,Kothrud,Salary,UPI,Deposit,Yes,1,61596.86
+2026-02-01,West,Kothrud,Savings,Branch,Withdrawal,Yes,1,7888.19
+2026-02-01,West,Kothrud,Savings,UPI,Transfer,Yes,1,32701.93
+2026-02-01,West,Kothrud,Savings,UPI,Withdrawal,Yes,1,20794.23
+2026-03-01,East,Salt Lake,Current,Net Banking,Transfer,No,1,35691.24
+2026-03-01,East,Salt Lake,Current,UPI,Withdrawal,Yes,1,10294.4
+2026-03-01,East,Salt Lake,Salary,ATM,Deposit,No,1,14698.22
+2026-03-01,East,Salt Lake,Salary,UPI,Deposit,Yes,1,14578.76
+2026-03-01,East,Salt Lake,Savings,UPI,Deposit,Yes,1,23823.44
+2026-03-01,East,Salt Lake,Savings,UPI,Withdrawal,Yes,1,48577.02
+2026-03-01,North,Connaught Place,Savings,ATM,Deposit,Yes,1,33640.57
+2026-03-01,North,Connaught Place,Savings,ATM,Transfer,Yes,1,42873.6
+2026-03-01,North,Connaught Place,Savings,Net Banking,Transfer,Yes,1,67300.48
+2026-03-01,North,Connaught Place,Savings,UPI,Deposit,Yes,2,82290.06
+2026-03-01,South,Anna Nagar,Current,UPI,Withdrawal,Yes,1,61202.3
+2026-03-01,South,Anna Nagar,Salary,UPI,Transfer,Yes,2,62117.84
+2026-03-01,South,Jayanagar,Current,UPI,Transfer,Yes,1,65271.9
+2026-03-01,South,Jayanagar,Savings,ATM,Transfer,Yes,1,35428.37
+2026-03-01,South,Jayanagar,Savings,ATM,Withdrawal,Yes,1,65703.83
+2026-03-01,South,Jayanagar,Savings,UPI,Transfer,Yes,1,56121.7
+2026-03-01,South,Jayanagar,Savings,UPI,Withdrawal,Yes,1,39030.42
+2026-03-01,South,MG Road,Current,UPI,Withdrawal,Yes,1,33287.89
+2026-03-01,South,MG Road,Savings,UPI,Deposit,Yes,1,29947.79
+2026-03-01,South,Shivamogga Main,Salary,Branch,Withdrawal,Yes,1,63696.07
+2026-03-01,South,Shivamogga Main,Savings,Net Banking,Transfer,Yes,1,13152.26
+2026-03-01,West,Andheri,Fixed Deposit,ATM,Deposit,Yes,1,10298.7
+2026-03-01,West,Andheri,Salary,Net Banking,Deposit,Yes,1,5426.94
+2026-03-01,West,Andheri,Salary,UPI,Deposit,Yes,1,32750.89
+2026-03-01,West,Andheri,Salary,UPI,Withdrawal,Yes,1,61532.33
+2026-03-01,West,Andheri,Savings,ATM,Deposit,Yes,1,41754.03
+2026-03-01,West,Andheri,Savings,UPI,Withdrawal,Yes,1,8172.83
+2026-03-01,West,Kothrud,Fixed Deposit,Net Banking,Transfer,Yes,1,36383.9
+2026-03-01,West,Kothrud,Salary,UPI,Withdrawal,Yes,1,51052.7
+2026-03-01,West,Kothrud,Savings,Net Banking,Transfer,Yes,1,6733.95
+2026-03-01,West,Kothrud,Savings,UPI,Deposit,Yes,1,2834.22
+2026-04-01,East,Salt Lake,Current,Net Banking,Transfer,Yes,1,57047.75
+2026-04-01,East,Salt Lake,Salary,UPI,Withdrawal,Yes,1,59136.69
+2026-04-01,East,Salt Lake,Savings,ATM,Transfer,Yes,1,50524.96
+2026-04-01,East,Salt Lake,Savings,Branch,Transfer,Yes,1,2346.08
+2026-04-01,East,Salt Lake,Savings,Net Banking,Withdrawal,Yes,1,69691.51
+2026-04-01,East,Salt Lake,Savings,UPI,Withdrawal,Yes,1,58326.67
+2026-04-01,North,Connaught Place,Salary,Branch,Transfer,Yes,1,21745.05
+2026-04-01,North,Connaught Place,Savings,UPI,Withdrawal,Yes,1,33251.96
+2026-04-01,South,Anna Nagar,Salary,ATM,Withdrawal,Yes,1,74702.09
+2026-04-01,South,Anna Nagar,Salary,UPI,Transfer,No,1,68926.97
+2026-04-01,South,Anna Nagar,Savings,ATM,Deposit,Yes,1,40898.2
+2026-04-01,South,Anna Nagar,Savings,ATM,Withdrawal,No,1,56604.47
+2026-04-01,South,Anna Nagar,Savings,UPI,Deposit,No,1,64247.92
+2026-04-01,South,Anna Nagar,Savings,UPI,Transfer,Yes,2,127177.75
+2026-04-01,South,Jayanagar,Salary,Net Banking,Deposit,Yes,1,29242.84
+2026-04-01,South,Jayanagar,Savings,ATM,Withdrawal,Yes,1,17001.17
+2026-04-01,South,Jayanagar,Savings,Net Banking,Deposit,Yes,1,9543.57
+2026-04-01,South,MG Road,Savings,ATM,Withdrawal,Yes,1,64566.71
+2026-04-01,South,MG Road,Savings,Branch,Withdrawal,Yes,1,64348.81
+2026-04-01,South,Shivamogga Main,Current,UPI,Transfer,No,1,51536.65
+2026-04-01,South,Shivamogga Main,Savings,Branch,Deposit,Yes,1,49304.6
+2026-04-01,South,Shivamogga Main,Savings,Branch,Transfer,Yes,1,25817.86
+2026-04-01,South,Shivamogga Main,Savings,UPI,Deposit,Yes,1,52561.92
+2026-04-01,South,Shivamogga Main,Savings,UPI,Transfer,Yes,1,27412.93
+2026-04-01,South,Shivamogga Main,Savings,UPI,Withdrawal,Yes,1,27770.96
+2026-04-01,West,Kothrud,Current,UPI,Deposit,Yes,1,69205.58
+2026-04-01,West,Kothrud,Fixed Deposit,Branch,Deposit,Yes,1,30700.3
+2026-05-01,East,Salt Lake,Salary,Net Banking,Transfer,Yes,1,23365.16
+2026-05-01,East,Salt Lake,Savings,ATM,Withdrawal,Yes,1,70020.3
+2026-05-01,East,Salt Lake,Savings,Net Banking,Withdrawal,Yes,1,1505.35
+2026-05-01,North,Connaught Place,Current,UPI,Deposit,Yes,1,20879.08
+2026-05-01,North,Connaught Place,Fixed Deposit,Net Banking,Transfer,Yes,1,34806.67
+2026-05-01,North,Connaught Place,Fixed Deposit,UPI,Withdrawal,Yes,1,33642.17
+2026-05-01,North,Connaught Place,Salary,Net Banking,Deposit,Yes,1,61154.92
+2026-05-01,North,Connaught Place,Salary,UPI,Transfer,Yes,1,61416.02
+2026-05-01,North,Connaught Place,Salary,UPI,Withdrawal,Yes,2,49654.14
+2026-05-01,North,Connaught Place,Savings,ATM,Deposit,Yes,1,52843.42
+2026-05-01,North,Connaught Place,Savings,Branch,Transfer,Yes,1,74125.71
+2026-05-01,North,Connaught Place,Savings,Net Banking,Transfer,Yes,1,58230.0
+2026-05-01,North,Connaught Place,Savings,UPI,Transfer,Yes,1,50429.93
+2026-05-01,South,Anna Nagar,Current,ATM,Withdrawal,Yes,1,3119.85
+2026-05-01,South,Anna Nagar,Savings,UPI,Deposit,Yes,2,73837.28
+2026-05-01,South,Anna Nagar,Savings,UPI,Transfer,Yes,1,67884.72
+2026-05-01,South,Jayanagar,Current,Branch,Transfer,Yes,1,10203.14
+2026-05-01,South,Jayanagar,Fixed Deposit,UPI,Deposit,Yes,1,64215.26
+2026-05-01,South,Jayanagar,Salary,UPI,Transfer,Yes,1,44981.6
+2026-05-01,South,MG Road,Current,Net Banking,Transfer,Yes,1,63796.47
+2026-05-01,South,MG Road,Savings,UPI,Withdrawal,Yes,1,39378.86
+2026-05-01,West,Andheri,Current,UPI,Deposit,No,1,1793.04
+2026-05-01,West,Andheri,Current,UPI,Withdrawal,Yes,2,61083.21
+2026-05-01,West,Andheri,Fixed Deposit,UPI,Transfer,Yes,1,65608.95
+2026-05-01,West,Andheri,Savings,Branch,Withdrawal,Yes,1,14080.76
+2026-05-01,West,Andheri,Savings,UPI,Deposit,Yes,1,65214.8
+2026-05-01,West,Kothrud,Salary,UPI,Deposit,No,1,71715.5
+2026-05-01,West,Kothrud,Savings,Branch,Withdrawal,Yes,1,24408.98
+2026-05-01,West,Kothrud,Savings,Net Banking,Transfer,Yes,1,52841.17
+2026-06-01,North,Connaught Place,Current,UPI,Deposit,Yes,1,26341.55
+2026-06-01,North,Connaught Place,Fixed Deposit,UPI,Transfer,Yes,1,60122.67
+2026-06-01,North,Connaught Place,Savings,UPI,Transfer,Yes,1,56356.08
+2026-06-01,South,Anna Nagar,Savings,UPI,Withdrawal,Yes,1,19485.46
+2026-06-01,South,Jayanagar,Current,UPI,Withdrawal,Yes,1,28517.24
+2026-06-01,South,Jayanagar,Savings,Branch,Withdrawal,Yes,1,3638.52
+2026-06-01,South,Jayanagar,Savings,UPI,Deposit,No,1,42382.93
+2026-06-01,South,Jayanagar,Savings,UPI,Transfer,Yes,1,43880.11
+2026-06-01,South,Jayanagar,Savings,UPI,Withdrawal,Yes,1,34332.03
+2026-06-01,South,MG Road,Fixed Deposit,ATM,Transfer,Yes,1,71041.86
+2026-06-01,South,MG Road,Savings,Net Banking,Deposit,No,1,41386.74
+2026-06-01,South,MG Road,Savings,Net Banking,Deposit,Yes,1,243.13
+2026-06-01,South,MG Road,Savings,Net Banking,Withdrawal,Yes,1,36304.61
+2026-06-01,South,MG Road,Savings,UPI,Deposit,No,1,26064.51
+2026-06-01,South,MG Road,Savings,UPI,Deposit,Yes,2,69239.08
+2026-06-01,South,MG Road,Savings,UPI,Withdrawal,Yes,1,48636.26
+2026-06-01,South,Shivamogga Main,Current,UPI,Deposit,No,1,19191.07
+2026-06-01,South,Shivamogga Main,Fixed Deposit,UPI,Deposit,Yes,1,19511.31
+2026-06-01,South,Shivamogga Main,Savings,Net Banking,Transfer,Yes,1,63601.51
+2026-06-01,West,Andheri,Fixed Deposit,ATM,Transfer,Yes,1,36138.47
+2026-06-01,West,Andheri,Fixed Deposit,Branch,Transfer,Yes,1,21071.89
+2026-06-01,West,Andheri,Salary,Branch,Deposit,Yes,1,15243.63
+2026-06-01,West,Andheri,Salary,Net Banking,Withdrawal,Yes,1,38079.3
+2026-06-01,West,Andheri,Salary,UPI,Withdrawal,Yes,1,70953.01
+2026-06-01,West,Andheri,Savings,UPI,Deposit,Yes,1,59446.92
+2026-06-01,West,Andheri,Savings,UPI,Transfer,Yes,1,23842.44
+2026-06-01,West,Andheri,Savings,UPI,Withdrawal,Yes,1,12456.53
+2026-06-01,West,Kothrud,Salary,Branch,Transfer,No,2,75089.78
+2026-06-01,West,Kothrud,Savings,UPI,Transfer,Yes,1,27866.34
+2026-07-01,East,Salt Lake,Current,UPI,Withdrawal,Yes,1,52212.65
+2026-07-01,East,Salt Lake,Fixed Deposit,ATM,Transfer,Yes,1,37809.36
+2026-07-01,North,Connaught Place,Fixed Deposit,UPI,Deposit,Yes,1,25081.09
+2026-07-01,North,Connaught Place,Salary,Net Banking,Deposit,Yes,1,64312.26
+2026-07-01,North,Connaught Place,Savings,ATM,Deposit,Yes,1,53816.7
+2026-07-01,North,Connaught Place,Savings,UPI,Deposit,Yes,1,56021.92
+2026-07-01,North,Connaught Place,Savings,UPI,Withdrawal,Yes,1,15762.73
+2026-07-01,South,Anna Nagar,Current,ATM,Transfer,Yes,1,20080.72
+2026-07-01,South,Anna Nagar,Salary,ATM,Withdrawal,Yes,1,45911.5
+2026-07-01,South,Anna Nagar,Salary,Net Banking,Deposit,No,1,63066.33
+2026-07-01,South,Anna Nagar,Salary,UPI,Deposit,Yes,1,44465.99
+2026-07-01,South,Anna Nagar,Savings,UPI,Deposit,Yes,1,10058.53
+2026-07-01,South,Anna Nagar,Savings,UPI,Transfer,Yes,1,28623.47
+2026-07-01,South,Jayanagar,Current,Branch,Deposit,No,1,41914.86
+2026-07-01,South,Jayanagar,Fixed Deposit,Net Banking,Transfer,Yes,1,33751.0
+2026-07-01,South,Jayanagar,Salary,Net Banking,Withdrawal,No,1,40426.44
+2026-07-01,South,Jayanagar,Savings,UPI,Transfer,Yes,1,23683.15
+2026-07-01,South,Jayanagar,Savings,UPI,Withdrawal,Yes,1,41340.02
+2026-07-01,South,MG Road,Savings,ATM,Withdrawal,Yes,1,68131.74
+2026-07-01,South,MG Road,Savings,Net Banking,Deposit,No,1,38575.18
+2026-07-01,South,Shivamogga Main,Current,UPI,Withdrawal,No,1,64925.48
+2026-07-01,South,Shivamogga Main,Fixed Deposit,UPI,Deposit,Yes,1,68741.03
+2026-07-01,South,Shivamogga Main,Fixed Deposit,UPI,Withdrawal,Yes,1,23258.09
+2026-07-01,South,Shivamogga Main,Salary,Net Banking,Withdrawal,No,1,25456.59
+2026-07-01,South,Shivamogga Main,Savings,UPI,Deposit,Yes,1,29075.62
+2026-07-01,West,Andheri,Current,Net Banking,Deposit,Yes,1,62917.33
+2026-07-01,West,Andheri,Fixed Deposit,Net Banking,Withdrawal,Yes,1,26216.2
+2026-07-01,West,Andheri,Fixed Deposit,UPI,Deposit,Yes,1,73449.44
+2026-07-01,West,Andheri,Salary,UPI,Transfer,Yes,1,37363.01
+2026-07-01,West,Andheri,Savings,ATM,Transfer,Yes,1,16863.05
+2026-07-01,West,Andheri,Savings,Branch,Transfer,Yes,1,59183.83
+2026-07-01,West,Andheri,Savings,Net Banking,Withdrawal,Yes,1,28026.35
+2026-07-01,West,Andheri,Savings,UPI,Deposit,No,1,65651.24
+2026-07-01,West,Andheri,Savings,UPI,Transfer,No,1,40624.03
+2026-07-01,West,Andheri,Savings,UPI,Withdrawal,Yes,1,55696.98
+2026-07-01,West,Kothrud,Salary,ATM,Withdrawal,Yes,1,23166.28
+2026-07-01,West,Kothrud,Salary,UPI,Deposit,Yes,1,51499.41
+2026-07-01,West,Kothrud,Savings,ATM,Deposit,Yes,1,43401.36
+2026-07-01,West,Kothrud,Savings,Branch,Deposit,Yes,1,65008.4
+2026-07-01,West,Kothrud,Savings,Branch,Transfer,Yes,1,25549.84
+2026-07-01,West,Kothrud,Savings,UPI,Transfer,Yes,1,20172.04
+2026-08-01,East,Salt Lake,Current,Net Banking,Withdrawal,Yes,1,41261.45
+2026-08-01,East,Salt Lake,Current,UPI,Transfer,Yes,1,47312.54
+2026-08-01,East,Salt Lake,Savings,ATM,Deposit,No,1,64740.61
+2026-08-01,East,Salt Lake,Savings,ATM,Transfer,Yes,1,68803.62
+2026-08-01,East,Salt Lake,Savings,Branch,Withdrawal,Yes,1,70561.81
+2026-08-01,East,Salt Lake,Savings,Net Banking,Deposit,Yes,1,36040.94
+2026-08-01,East,Salt Lake,Savings,Net Banking,Withdrawal,Yes,1,26844.42
+2026-08-01,East,Salt Lake,Savings,UPI,Deposit,Yes,3,137556.72
+2026-08-01,East,Salt Lake,Savings,UPI,Transfer,Yes,2,45243.58
+2026-08-01,East,Salt Lake,Savings,UPI,Withdrawal,Yes,1,29703.58
+2026-08-01,North,Connaught Place,Current,UPI,Transfer,Yes,1,55662.82
+2026-08-01,North,Connaught Place,Salary,Net Banking,Withdrawal,No,1,3463.28
+2026-08-01,North,Connaught Place,Salary,UPI,Withdrawal,Yes,1,13391.46
+2026-08-01,North,Connaught Place,Savings,Branch,Transfer,Yes,1,12666.97
+2026-08-01,North,Connaught Place,Savings,Branch,Withdrawal,Yes,1,60288.09
+2026-08-01,North,Connaught Place,Savings,Net Banking,Deposit,Yes,1,17623.05
+2026-08-01,North,Connaught Place,Savings,Net Banking,Withdrawal,Yes,1,19643.53
+2026-08-01,North,Connaught Place,Savings,UPI,Deposit,Yes,1,8953.84
+2026-08-01,North,Connaught Place,Savings,UPI,Withdrawal,Yes,1,46234.55
+2026-08-01,South,Anna Nagar,Current,Net Banking,Transfer,No,1,67603.81
+2026-08-01,South,Anna Nagar,Salary,Net Banking,Withdrawal,Yes,1,40039.75
+2026-08-01,South,Anna Nagar,Savings,ATM,Transfer,Yes,2,130117.07
+2026-08-01,South,Anna Nagar,Savings,ATM,Withdrawal,Yes,1,23208.25
+2026-08-01,South,Anna Nagar,Savings,UPI,Deposit,Yes,1,69305.94
+2026-08-01,South,Jayanagar,Current,ATM,Withdrawal,No,1,4558.13
+2026-08-01,South,Jayanagar,Current,ATM,Withdrawal,Yes,1,10994.97
+2026-08-01,South,Jayanagar,Savings,ATM,Transfer,Yes,1,44349.89
+2026-08-01,South,Jayanagar,Savings,UPI,Deposit,Yes,1,57982.91
+2026-08-01,South,Jayanagar,Savings,UPI,Withdrawal,Yes,2,34596.81
+2026-08-01,South,MG Road,Current,Net Banking,Transfer,Yes,1,35689.06
+2026-08-01,South,MG Road,Savings,Branch,Withdrawal,No,1,60297.57
+2026-08-01,South,MG Road,Savings,UPI,Deposit,Yes,1,1861.57
+2026-08-01,South,MG Road,Savings,UPI,Transfer,Yes,1,59505.3
+2026-08-01,South,MG Road,Savings,UPI,Withdrawal,Yes,1,56194.0
+2026-08-01,South,Shivamogga Main,Current,Branch,Deposit,Yes,1,38829.37
+2026-08-01,South,Shivamogga Main,Current,UPI,Transfer,No,1,71635.69
+2026-08-01,South,Shivamogga Main,Fixed Deposit,UPI,Transfer,Yes,1,63249.93
+2026-08-01,South,Shivamogga Main,Savings,ATM,Transfer,Yes,1,27217.6
+2026-08-01,South,Shivamogga Main,Savings,Branch,Deposit,Yes,1,16913.84
+2026-08-01,South,Shivamogga Main,Savings,Net Banking,Deposit,Yes,2,46789.93
+2026-08-01,South,Shivamogga Main,Savings,UPI,Deposit,Yes,2,123380.4
+2026-08-01,South,Shivamogga Main,Savings,UPI,Withdrawal,Yes,1,48509.24
+2026-08-01,West,Andheri,Current,Branch,Deposit,Yes,1,51483.25
+2026-08-01,West,Andheri,Current,UPI,Withdrawal,Yes,1,67594.89
+2026-08-01,West,Andheri,Fixed Deposit,UPI,Deposit,Yes,1,33530.76
+2026-08-01,West,Andheri,Fixed Deposit,UPI,Transfer,Yes,1,36002.66
+2026-08-01,West,Andheri,Salary,ATM,Transfer,Yes,1,35652.74
+2026-08-01,West,Andheri,Salary,UPI,Transfer,Yes,1,14266.87
+2026-08-01,West,Andheri,Savings,UPI,Transfer,Yes,1,28172.29
+2026-08-01,West,Andheri,Savings,UPI,Withdrawal,Yes,1,15547.89
+2026-08-01,West,Kothrud,Current,UPI,Transfer,Yes,1,59876.43
+2026-08-01,West,Kothrud,Salary,ATM,Deposit,No,1,69938.93
+2026-08-01,West,Kothrud,Savings,Branch,Withdrawal,Yes,1,32165.23
+2026-08-01,West,Kothrud,Savings,Net Banking,Transfer,No,1,66660.54
+2026-08-01,West,Kothrud,Savings,UPI,Deposit,Yes,1,52074.74
+2026-08-01,West,Kothrud,Savings,UPI,Transfer,No,1,20181.97
+2026-09-01,East,Salt Lake,Salary,Branch,Deposit,Yes,2,75098.81
+2026-09-01,East,Salt Lake,Salary,UPI,Withdrawal,Yes,1,74135.86
+2026-09-01,East,Salt Lake,Savings,Net Banking,Deposit,Yes,1,66825.07
+2026-09-01,East,Salt Lake,Savings,Net Banking,Transfer,Yes,1,9002.35
+2026-09-01,East,Salt Lake,Savings,UPI,Transfer,Yes,1,21742.36
+2026-09-01,East,Salt Lake,Savings,UPI,Withdrawal,Yes,1,49379.15
+2026-09-01,North,Connaught Place,Fixed Deposit,Branch,Withdrawal,Yes,1,12848.07
+2026-09-01,North,Connaught Place,Fixed Deposit,Net Banking,Deposit,Yes,1,12526.21
+2026-09-01,North,Connaught Place,Fixed Deposit,Net Banking,Transfer,Yes,1,37882.16
+2026-09-01,North,Connaught Place,Savings,ATM,Transfer,Yes,2,59390.96
+2026-09-01,North,Connaught Place,Savings,UPI,Deposit,Yes,2,74700.29
+2026-09-01,South,Anna Nagar,Current,Net Banking,Withdrawal,Yes,1,13872.64
+2026-09-01,South,Anna Nagar,Salary,UPI,Deposit,Yes,1,27887.58
+2026-09-01,South,Anna Nagar,Salary,UPI,Transfer,Yes,1,46434.17
+2026-09-01,South,Anna Nagar,Savings,Net Banking,Transfer,No,1,5157.63
+2026-09-01,South,Anna Nagar,Savings,Net Banking,Withdrawal,No,1,15753.04
+2026-09-01,South,Anna Nagar,Savings,UPI,Deposit,Yes,1,70750.77
+2026-09-01,South,Anna Nagar,Savings,UPI,Transfer,No,1,17564.54
+2026-09-01,South,Jayanagar,Current,ATM,Deposit,Yes,1,7333.24
+2026-09-01,South,Jayanagar,Current,UPI,Transfer,Yes,2,34232.28
+2026-09-01,South,Jayanagar,Salary,ATM,Deposit,No,1,50996.28
+2026-09-01,South,Jayanagar,Salary,ATM,Transfer,Yes,1,6456.52
+2026-09-01,South,Jayanagar,Salary,Branch,Withdrawal,Yes,1,57177.16
+2026-09-01,South,Jayanagar,Salary,UPI,Deposit,Yes,1,9541.5
+2026-09-01,South,Jayanagar,Savings,ATM,Transfer,No,1,28662.25
+2026-09-01,South,Jayanagar,Savings,UPI,Deposit,Yes,3,82446.23999999999
+2026-09-01,South,Jayanagar,Savings,UPI,Transfer,Yes,1,74850.6
+2026-09-01,South,Jayanagar,Savings,UPI,Withdrawal,Yes,2,52368.19
+2026-09-01,South,MG Road,Current,ATM,Transfer,Yes,1,8529.59
+2026-09-01,South,MG Road,Current,UPI,Deposit,Yes,1,44123.0
+2026-09-01,South,MG Road,Salary,UPI,Deposit,No,1,22980.36
+2026-09-01,South,MG Road,Salary,UPI,Withdrawal,Yes,1,51010.7
+2026-09-01,South,MG Road,Savings,ATM,Deposit,Yes,1,70861.77
+2026-09-01,South,MG Road,Savings,UPI,Transfer,No,1,46308.07
+2026-09-01,South,MG Road,Savings,UPI,Withdrawal,Yes,1,65604.98
+2026-09-01,South,Shivamogga Main,Current,ATM,Withdrawal,Yes,1,42744.29
+2026-09-01,South,Shivamogga Main,Current,Branch,Transfer,No,1,13797.47
+2026-09-01,South,Shivamogga Main,Salary,UPI,Withdrawal,Yes,1,60668.0
+2026-09-01,South,Shivamogga Main,Savings,Net Banking,Transfer,Yes,1,13015.42
+2026-09-01,West,Andheri,Salary,ATM,Deposit,Yes,1,69779.86
+2026-09-01,West,Andheri,Salary,ATM,Transfer,No,1,12355.66
+2026-09-01,West,Andheri,Salary,ATM,Withdrawal,Yes,1,2361.28
+2026-09-01,West,Andheri,Savings,UPI,Deposit,Yes,2,46993.67
+2026-09-01,West,Kothrud,Current,Net Banking,Transfer,Yes,1,74114.08
+2026-09-01,West,Kothrud,Fixed Deposit,ATM,Transfer,Yes,1,16911.27
+2026-09-01,West,Kothrud,Salary,UPI,Deposit,Yes,1,27332.93
+2026-09-01,West,Kothrud,Savings,ATM,Withdrawal,Yes,1,17809.78
+2026-09-01,West,Kothrud,Savings,UPI,Deposit,Yes,1,4199.96
+2026-09-01,West,Kothrud,Savings,UPI,Withdrawal,Yes,1,41291.3
+2026-10-01,East,Salt Lake,Current,ATM,Deposit,Yes,1,72480.38
+2026-10-01,East,Salt Lake,Current,UPI,Deposit,No,1,44986.55
+2026-10-01,East,Salt Lake,Salary,ATM,Withdrawal,No,1,71986.23
+2026-10-01,East,Salt Lake,Savings,ATM,Deposit,Yes,1,60926.15
+2026-10-01,East,Salt Lake,Savings,ATM,Withdrawal,Yes,1,14950.74
+2026-10-01,East,Salt Lake,Savings,Branch,Transfer,Yes,1,31969.62
+2026-10-01,East,Salt Lake,Savings,Net Banking,Deposit,Yes,1,51527.74
+2026-10-01,East,Salt Lake,Savings,UPI,Deposit,No,2,69425.89
+2026-10-01,East,Salt Lake,Savings,UPI,Deposit,Yes,1,69754.53
+2026-10-01,East,Salt Lake,Savings,UPI,Transfer,Yes,4,128290.17
+2026-10-01,East,Salt Lake,Savings,UPI,Withdrawal,Yes,1,66080.72
+2026-10-01,North,Connaught Place,Fixed Deposit,UPI,Transfer,Yes,1,33380.89
+2026-10-01,North,Connaught Place,Salary,Net Banking,Transfer,Yes,1,70038.44
+2026-10-01,North,Connaught Place,Savings,ATM,Transfer,Yes,1,72291.79
+2026-10-01,North,Connaught Place,Savings,Net Banking,Deposit,Yes,1,34802.25
+2026-10-01,South,Anna Nagar,Salary,Net Banking,Transfer,Yes,1,24151.51
+2026-10-01,South,Anna Nagar,Salary,UPI,Transfer,Yes,1,5277.36
+2026-10-01,South,Anna Nagar,Salary,UPI,Withdrawal,Yes,1,43961.82
+2026-10-01,South,Jayanagar,Current,Net Banking,Deposit,Yes,2,122032.08
+2026-10-01,South,Jayanagar,Current,UPI,Transfer,Yes,1,64441.36
+2026-10-01,South,Jayanagar,Savings,ATM,Deposit,Yes,1,25304.4
+2026-10-01,South,Jayanagar,Savings,Net Banking,Transfer,Yes,2,67925.86
+2026-10-01,South,Jayanagar,Savings,UPI,Transfer,No,1,7168.57
+2026-10-01,South,MG Road,Savings,Branch,Transfer,No,1,32917.75
+2026-10-01,South,MG Road,Savings,UPI,Deposit,Yes,1,53966.47
+2026-10-01,South,MG Road,Savings,UPI,Transfer,Yes,3,64175.36
+2026-10-01,South,MG Road,Savings,UPI,Withdrawal,Yes,1,54810.47
+2026-10-01,South,Shivamogga Main,Current,Net Banking,Withdrawal,Yes,1,1766.76
+2026-10-01,South,Shivamogga Main,Salary,UPI,Transfer,Yes,1,59925.48
+2026-10-01,South,Shivamogga Main,Salary,UPI,Withdrawal,Yes,1,25799.35
+2026-10-01,South,Shivamogga Main,Savings,ATM,Withdrawal,Yes,1,67299.26
+2026-10-01,West,Andheri,Current,UPI,Transfer,No,1,4486.16
+2026-10-01,West,Andheri,Current,UPI,Withdrawal,Yes,1,10428.69
+2026-10-01,West,Andheri,Savings,ATM,Deposit,Yes,1,7670.54
+2026-10-01,West,Kothrud,Savings,UPI,Withdrawal,Yes,1,36831.71
+2026-11-01,East,Salt Lake,Current,Net Banking,Deposit,No,1,12233.46
+2026-11-01,East,Salt Lake,Fixed Deposit,Branch,Withdrawal,Yes,1,6183.6
+2026-11-01,East,Salt Lake,Savings,Branch,Deposit,Yes,1,6623.64
+2026-11-01,East,Salt Lake,Savings,Branch,Withdrawal,No,1,18555.1
+2026-11-01,East,Salt Lake,Savings,UPI,Deposit,Yes,1,18760.35
+2026-11-01,East,Salt Lake,Savings,UPI,Transfer,Yes,1,17673.88
+2026-11-01,East,Salt Lake,Savings,UPI,Withdrawal,Yes,1,9439.22
+2026-11-01,North,Connaught Place,Current,ATM,Withdrawal,Yes,1,24567.36
+2026-11-01,North,Connaught Place,Current,Net Banking,Transfer,Yes,1,13891.52
+2026-11-01,North,Connaught Place,Fixed Deposit,UPI,Withdrawal,Yes,1,63143.19
+2026-11-01,North,Connaught Place,Savings,ATM,Withdrawal,No,1,51358.17
+2026-11-01,North,Connaught Place,Savings,Branch,Deposit,Yes,1,55439.41
+2026-11-01,North,Connaught Place,Savings,Net Banking,Deposit,No,1,56603.16
+2026-11-01,North,Connaught Place,Savings,Net Banking,Deposit,Yes,1,30878.07
+2026-11-01,North,Connaught Place,Savings,UPI,Deposit,No,1,40679.1
+2026-11-01,North,Connaught Place,Savings,UPI,Deposit,Yes,1,30218.13
+2026-11-01,South,Anna Nagar,Fixed Deposit,UPI,Deposit,No,1,10743.66
+2026-11-01,South,Anna Nagar,Salary,Net Banking,Withdrawal,Yes,1,18740.84
+2026-11-01,South,Anna Nagar,Salary,UPI,Withdrawal,Yes,1,44722.16
+2026-11-01,South,Anna Nagar,Savings,ATM,Withdrawal,Yes,1,40566.39
+2026-11-01,South,Anna Nagar,Savings,Branch,Transfer,Yes,1,43330.01
+2026-11-01,South,Anna Nagar,Savings,Net Banking,Transfer,No,1,65100.89
+2026-11-01,South,Jayanagar,Current,UPI,Deposit,Yes,3,92817.98999999999
+2026-11-01,South,Jayanagar,Current,UPI,Withdrawal,Yes,1,16978.51
+2026-11-01,South,Jayanagar,Salary,Net Banking,Withdrawal,Yes,1,25526.93
+2026-11-01,South,MG Road,Current,ATM,Deposit,Yes,1,68334.92
+2026-11-01,South,MG Road,Salary,ATM,Withdrawal,No,1,40430.73
+2026-11-01,South,MG Road,Savings,ATM,Deposit,Yes,1,69349.15
+2026-11-01,South,MG Road,Savings,UPI,Deposit,Yes,1,14938.86
+2026-11-01,South,MG Road,Savings,UPI,Transfer,Yes,2,57821.68
+2026-11-01,South,Shivamogga Main,Current,Net Banking,Transfer,Yes,1,51934.95
+2026-11-01,South,Shivamogga Main,Current,UPI,Deposit,Yes,1,32166.12
+2026-11-01,South,Shivamogga Main,Salary,UPI,Withdrawal,Yes,1,6992.86
+2026-11-01,South,Shivamogga Main,Savings,Net Banking,Deposit,Yes,1,24536.69
+2026-11-01,South,Shivamogga Main,Savings,Net Banking,Transfer,Yes,1,2613.5
+2026-11-01,South,Shivamogga Main,Savings,UPI,Deposit,Yes,1,48425.47
+2026-11-01,South,Shivamogga Main,Savings,UPI,Transfer,Yes,1,20442.63
+2026-11-01,West,Andheri,Current,ATM,Deposit,No,1,71735.61
+2026-11-01,West,Andheri,Current,UPI,Transfer,No,1,64233.82
+2026-11-01,West,Andheri,Current,UPI,Withdrawal,Yes,1,18402.84
+2026-11-01,West,Andheri,Salary,UPI,Withdrawal,Yes,1,47501.9
+2026-11-01,West,Andheri,Savings,UPI,Withdrawal,Yes,1,55856.55
+2026-11-01,West,Kothrud,Salary,ATM,Transfer,Yes,1,61518.13
+2026-11-01,West,Kothrud,Salary,UPI,Deposit,No,2,38663.98
+2026-11-01,West,Kothrud,Savings,ATM,Withdrawal,Yes,1,71887.26
+2026-11-01,West,Kothrud,Savings,Branch,Deposit,Yes,1,54697.5
+2026-11-01,West,Kothrud,Savings,Branch,Transfer,Yes,1,43900.14
